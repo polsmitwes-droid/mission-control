@@ -1,35 +1,14 @@
 {
-  "updated_at": "2026-11-28 13:07 UTC",
-  "count": 4,
-  "html": "<b>Show HN: Luciole Mono – шрифт для терминала, оптимизированный для читаемости</b> – <a href=\"https://scriptor-pro.github.io/luciole-mono/\">источник</a>. Новый моноширинный шрифт улучшает визуальное восприятие кода и логов в терминалах, что повышает продуктивность разработчиков.  \n\n<b>Swapping Jolt's sorted collections to a B+tree</b> – <a href=\"https://yogthos.net/posts/2026-11-23-b+trees.html\">источник</a>. Переписанные структуры данных на основе B‑деревьев дают более предсказуемую производительность и меньший расход памяти при работе с большими отсортированными коллекциями.  \n\n<b>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</b> – <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\">источник</a>. Обнаружены вредоносные LLM‑модели в формате GGUF, распространявшиеся через Hugging Face, что подчёркивает необходимость строгой проверки артефактов в крипто‑ и DevSecOps‑проектах.",
+  "updated_at": "2026-11-28 13:23 UTC",
+  "count": 1,
+  "html": "<b>Claude Code sabotage: preliminary benchmarking</b> – <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">источник</a>: исследование уязвимостей в системе автогенерации кода Claude, показывающее, как небольшие изменения могут резко ухудшить качество и безопасность сгенерированного кода.",
   "items": [
     {
-      "id": "39e066ead81017c6",
+      "id": "82d791fb8b445f86",
       "source": "Hacker News Official",
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "link": "https://scriptor-pro.github.io/luciole-mono/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50677091\">Comments</a>"
-    },
-    {
-      "id": "0b70a01ea1ae8156",
-      "source": "Hacker News Official",
-      "title": "Diablo II",
-      "link": "https://www.filfre.net/2026/11/diablo-ii/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676199\">Comments</a>"
-    },
-    {
-      "id": "6bf137f3481bb563",
-      "source": "Hacker News Official",
-      "title": "Swapping Jolt's sorted collections to a B+tree",
-      "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50628391\">Comments</a>"
-    },
-    {
-      "id": "8b716eecbb9560f2",
-      "source": "Hacker News Official",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676752\">Comments</a>"
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676390\">Comments</a>"
     }
   ]
 }
