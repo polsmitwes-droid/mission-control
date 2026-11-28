@@ -160,34 +160,49 @@ async function loadAll(manual = false) {
     };
     window._allSites = aud.sites;
     window._tierFilter = window._tierFilter || "ALL";
+    window._onlyContacts = window._onlyContacts || false;
     window._pageLimit = 30;
     window.renderLeads = function(resetLimit = true) {
       if (resetLimit) window._pageLimit = 30;
       const q = (document.getElementById("leadSearch")?.value || "").toLowerCase();
-      const fullList = (window._allSites || []).filter(s =>
-        !window._hiddenDomains.includes(s.domain) &&
-        (window._tierFilter === "ALL" ? s.lead_tier !== "DEAD" : s.lead_tier === window._tierFilter) &&
-        (!q || s.name.toLowerCase().includes(q) || s.domain.toLowerCase().includes(q))
-      );
+      const fullList = (window._allSites || []).filter(s => {
+        const c = s.contacts || {};
+        const hasC = Boolean(c.tg || c.wa || c.vk || c.email || c.phone);
+        if (window._onlyContacts && !hasC) return false;
+        return !window._hiddenDomains.includes(s.domain) &&
+          (window._tierFilter === "ALL" ? s.lead_tier !== "DEAD" : s.lead_tier === window._tierFilter) &&
+          (!q || s.name.toLowerCase().includes(q) || s.domain.toLowerCase().includes(q));
+      });
       const list = fullList.slice(0, window._pageLimit);
       const moreBtn = fullList.length > window._pageLimit
         ? `<button class="btn" style="width:100%;margin-top:6px" onclick="window._pageLimit+=30;renderLeads(false)">Показать ещё (${fullList.length - window._pageLimit} осталось)</button>`
         : "";
-      document.getElementById("leadsList").innerHTML = (list.map((s, idx) => `
+      document.getElementById("leadsList").innerHTML = (list.map((s, idx) => {
+        const c = s.contacts || {};
+        const cBtns = [
+          c.tg ? `<a class="btn" style="text-decoration:none;border-color:#38bdf8;color:#38bdf8" href="${c.tg}" target="_blank">TG</a>` : "",
+          c.wa ? `<a class="btn" style="text-decoration:none;border-color:#22c55e;color:#22c55e" href="${c.wa}" target="_blank">WA</a>` : "",
+          c.vk ? `<a class="btn" style="text-decoration:none" href="${c.vk}" target="_blank">VK</a>` : "",
+          c.email ? `<a class="btn" style="text-decoration:none" href="mailto:${c.email}">Email</a>` : "",
+          c.phone ? `<a class="btn" style="text-decoration:none" href="tel:${c.phone}">${c.phone}</a>` : ""
+        ].filter(Boolean).join("");
+        return `
         <div class="card">
           <div class="row">
             <b>${s.name}</b>
             <span class="badge ${s.lead_tier}">${s.lead_tier} · ${s.score}/100</span>
           </div>
-          <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} · Форма: ${s.has_form ? "да" : "нет"}</div>
+          <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} · Форма: ${s.has_form ? "да" : "нет"} · 152-ФЗ: ${s.has_privacy ? "да" : "нет"}</div>
           ${s.issues.length ? `<div class="meta" style="color:var(--warn)">Проблемы: ${s.issues.join(", ")}</div>` : ""}
           <div class="pitch" id="p-${idx}">${s.pitch}</div>
-          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
-            <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Скопировать оффер</button>
-            <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Открыть сайт</a>
+          <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+            <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Оффер</button>
+            ${cBtns}
+            <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Сайт</a>
             <button class="btn" onclick="hideDomain('${s.domain}')">Скрыть</button>
           </div>
-        </div>`).join("") + moreBtn) || '<div class="card">По фильтру компаний не найдено</div>';
+        </div>`;
+      }).join("") + moreBtn) || '<div class="card">По фильтру компаний не найдено</div>';
     };
     document.getElementById("t-leads").innerHTML = `
       <div class="meta" style="margin-bottom:8px">База: ${aud.total} компаний · Обновлено: ${aud.updated_at}</div>
@@ -195,7 +210,7 @@ async function loadAll(manual = false) {
         <button class="btn" onclick="window._tierFilter='ALL';renderLeads()">Все (${aud.total})</button>
         <button class="btn" onclick="window._tierFilter='HOT';renderLeads()">HOT (${aud.hot_leads})</button>
         <button class="btn" onclick="window._tierFilter='WARM';renderLeads()">WARM</button>
-        <button class="btn" onclick="window._tierFilter='OK';renderLeads()">OK</button>
+        <button class="btn" onclick="window._onlyContacts=!window._onlyContacts;this.classList.toggle('acc');renderLeads()">С контактами</button>
       </div>
       <input id="leadSearch" placeholder="Поиск по названию или домену..." oninput="renderLeads()" style="margin-bottom:10px">
       <div id="leadsList"></div>`;
