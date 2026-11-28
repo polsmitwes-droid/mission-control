@@ -271,9 +271,32 @@ function renderLeads(resetLimit = true) {
   if (box) box.innerHTML = (cards + moreBtn) || '<div class="card">По фильтру компаний не найдено</div>';
 }
 
+async function triggerAllCloud() {
+  if (!ghPat) return false;
+  const jobs = [
+    ["avito-sniper", "sniper.yml"],
+    ["site-watchdog", "monitor.yml"],
+    ["ton-paper-trader", "paper_trader.yml"],
+    ["ai-radar", "radar.yml"],
+    ["cloud-hub", "hub.yml"]
+  ];
+  const res = await Promise.allSettled(jobs.map(([r, w]) =>
+    fetch(`https://api.github.com/repos/polsmitwes-droid/${r}/actions/workflows/${w}/dispatches`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${ghPat}`, Accept: "application/vnd.github+json" },
+      body: JSON.stringify({ ref: "main" })
+    })
+  ));
+  return res.some(x => x.status === "fulfilled" && x.value && x.value.ok);
+}
+
 async function loadAll(manual = false) {
   const btn = document.getElementById("btnRefresh");
   if (btn) { btn.textContent = "Обновляю..."; btn.disabled = true; }
+  let cloudStarted = false;
+  if (manual) {
+    cloudStarted = await triggerAllCloud();
+  }
   const t = Date.now();
 
   try {
@@ -343,7 +366,7 @@ async function loadAll(manual = false) {
     document.getElementById("t-avito").innerHTML = '<div class="card">Ожидание первого среза Avito Sniper...</div>';
   }
   if (btn) { btn.textContent = "Обновить"; btn.disabled = false; }
-  if (manual) toast("Данные обновлены");
+  if (manual) toast(cloudStarted ? "Облако запущено! Свежие цифры через ~30с" : "Витрина обновлена (для запуска парсеров задайте GH_PAT в Пульте)");
 }
 
 loadAll();
