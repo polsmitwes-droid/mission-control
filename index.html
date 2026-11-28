@@ -105,6 +105,9 @@ if (tg && tg.CloudStorage) {
 let allSites = [];
 let tierFilter = "ALL";
 let onlyContacts = false;
+let onlyNew = false;
+let leadStatuses = {};
+try { leadStatuses = JSON.parse(localStorage.getItem("lead_statuses") || "{}"); } catch (e) {}
 let pageLimit = 30;
 let hiddenDomains = [];
 try { hiddenDomains = JSON.parse(localStorage.getItem("hidden_domains") || "[]"); } catch (e) {}
@@ -171,6 +174,21 @@ function addTarget(kind) {
   if (tg && tg.openTelegramLink) tg.openTelegramLink("https://t.me/ton_paper_alert_bot");
 }
 
+function cycleStatus(dom) {
+  const order = ["Новый", "Написал", "В работе"];
+  const cur = leadStatuses[dom] || "Новый";
+  const next = order[(order.indexOf(cur) + 1) % order.length];
+  leadStatuses[dom] = next;
+  try { localStorage.setItem("lead_statuses", JSON.stringify(leadStatuses)); } catch (e) {}
+  toast("Статус: " + next);
+  renderLeads(false);
+}
+function copyReportUrl(dom) {
+  const link = `https://polsmitwes-droid.github.io/site-watchdog/report.html?d=${encodeURIComponent(dom)}`;
+  if (navigator.clipboard) navigator.clipboard.writeText(link);
+  toast("Ссылка на отчёт скопирована");
+}
+function toggleNew(btn) { onlyNew = !onlyNew; btn.classList.toggle("acc"); renderLeads(true); }
 function setTier(t) { tierFilter = t; renderLeads(true); }
 function toggleContacts(btn) { onlyContacts = !onlyContacts; btn.classList.toggle("acc"); renderLeads(true); }
 function showMore() { pageLimit += 30; renderLeads(false); }
@@ -184,6 +202,7 @@ function renderLeads(resetLimit = true) {
     const c = s.contacts || {};
     const hasC = Boolean(c.tg || c.wa || c.vk || c.email || c.phone);
     if (onlyContacts && !hasC) return false;
+    if (onlyNew && (leadStatuses[s.domain] || "Новый") !== "Новый") return false;
     if (hiddenDomains.includes(s.domain)) return false;
     if (tierFilter === "ALL" && s.lead_tier === "DEAD") return false;
     if (tierFilter !== "ALL" && s.lead_tier !== tierFilter) return false;
@@ -222,6 +241,8 @@ function renderLeads(resetLimit = true) {
         <div class="pitch" id="p-${idx}">${s.pitch}</div>
         <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
           <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Оффер</button>
+          <button class="btn" onclick="copyReportUrl('${s.domain}')">Отчёт</button>
+          <button class="btn" style="border-color:var(--warn);color:var(--warn)" onclick="cycleStatus('${s.domain}')">${leadStatuses[s.domain] || "Новый"}</button>
           ${cBtns}
           <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Сайт</a>
           <button class="btn" onclick="hideDomain('${s.domain}')">Скрыть</button>
@@ -250,6 +271,7 @@ async function loadAll(manual = false) {
         <button class="btn" onclick="setTier('HOT')">HOT (${aud.hot_leads})</button>
         <button class="btn" onclick="setTier('WARM')">WARM</button>
         <button class="btn" onclick="toggleContacts(this)">С контактами</button>
+        <button class="btn" onclick="toggleNew(this)">Новые</button>
       </div>
       <input id="leadSearch" placeholder="Поиск по названию или домену..." oninput="renderLeads(true)" style="margin-bottom:10px">
       <div id="leadsList"></div>`;
