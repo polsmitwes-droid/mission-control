@@ -147,21 +147,40 @@ async function loadAll() {
   try {
     const aud = await (await fetch(`https://polsmitwes-droid.github.io/site-watchdog/audit.json?t=${t}`)).json();
     document.getElementById("kHot").textContent = `${aud.hot_leads} / ${aud.total}`;
-    document.getElementById("t-leads").innerHTML = `<div class="meta" style="margin-bottom:8px">Обновлено: ${aud.updated_at} · Сортировка по критичности</div>` +
-      aud.sites.map((s, idx) => `
+    window._allSites = aud.sites;
+    window._tierFilter = window._tierFilter || "ALL";
+    window.renderLeads = function() {
+      const q = (document.getElementById("leadSearch")?.value || "").toLowerCase();
+      const list = (window._allSites || []).filter(s =>
+        (window._tierFilter === "ALL" || s.lead_tier === window._tierFilter) &&
+        (!q || s.name.toLowerCase().includes(q) || s.domain.toLowerCase().includes(q))
+      );
+      document.getElementById("leadsList").innerHTML = list.map((s, idx) => `
         <div class="card">
           <div class="row">
             <b>${s.name}</b>
             <span class="badge ${s.lead_tier}">${s.lead_tier} · ${s.score}/100</span>
           </div>
-          <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} дн. · Форма: ${s.has_form ? "да" : "нет"}</div>
+          <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} · Форма: ${s.has_form ? "да" : "нет"}</div>
           ${s.issues.length ? `<div class="meta" style="color:var(--warn)">Проблемы: ${s.issues.join(", ")}</div>` : ""}
           <div class="pitch" id="p-${idx}">${s.pitch}</div>
           <div style="display:flex;gap:8px;margin-top:8px">
             <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Скопировать оффер</button>
             <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Открыть сайт</a>
           </div>
-        </div>`).join("");
+        </div>`).join("") || '<div class="card">По фильтру компаний не найдено</div>';
+    };
+    document.getElementById("t-leads").innerHTML = `
+      <div class="meta" style="margin-bottom:8px">База: ${aud.total} компаний · Обновлено: ${aud.updated_at}</div>
+      <div style="display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap">
+        <button class="btn" onclick="window._tierFilter='ALL';renderLeads()">Все (${aud.total})</button>
+        <button class="btn" onclick="window._tierFilter='HOT';renderLeads()">HOT (${aud.hot_leads})</button>
+        <button class="btn" onclick="window._tierFilter='WARM';renderLeads()">WARM</button>
+        <button class="btn" onclick="window._tierFilter='OK';renderLeads()">OK</button>
+      </div>
+      <input id="leadSearch" placeholder="Поиск по названию или домену..." oninput="renderLeads()" style="margin-bottom:10px">
+      <div id="leadsList"></div>`;
+    renderLeads();
   } catch (e) { document.getElementById("t-leads").innerHTML = `<div class="card">Ожидание audit.json...</div>`; }
 
   try {
