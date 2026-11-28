@@ -23,7 +23,7 @@ h1{font-size:16px;letter-spacing:.3px}
 .badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px}
 .HOT{background:rgba(239,68,68,.18);color:var(--hot)}
 .WARM{background:rgba(245,158,11,.18);color:var(--warn)}
-.OK{background:rgba(34,197,94,.18);color:var(--ok)}
+.OK{background:rgba(34,197,94,.18);color:var(--ok)}.DEAD{background:rgba(148,163,184,.18);color:var(--mut)}
 .pitch{background:#0b0f18;border:1px solid var(--bd);border-radius:8px;padding:8px;margin-top:8px;font-size:12px;color:#cbd5e1;white-space:pre-wrap}
 .meta{font-size:11px;color:var(--mut);margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:12px}
@@ -40,7 +40,7 @@ nav button.active{color:var(--acc);font-weight:600}
 <div id="toast">Скопировано</div>
 <header>
   <h1>MISSION CONTROL</h1>
-  <button class="btn" onclick="loadAll()">Обновить</button>
+  <button class="btn" id="btnRefresh" onclick="loadAll(true)">Обновить</button>
 </header>
 
 <div class="kpi">
@@ -142,17 +142,29 @@ function addTarget(kind) {
   tg?.openTelegramLink?.("https://t.me/ton_paper_alert_bot");
 }
 
-async function loadAll() {
+async function loadAll(manual = false) {
+  const btn = document.getElementById("btnRefresh");
+  if (btn) { btn.textContent = "Обновляю..."; btn.disabled = true; }
   const t = Date.now();
   try {
-    const aud = await (await fetch(`https://polsmitwes-droid.github.io/site-watchdog/audit.json?t=${t}`)).json();
+    const aud = await (await fetch(`https://polsmitwes-droid.github.io/site-watchdog/audit.json?t=${t}`, {cache: "no-store"})).json();
     document.getElementById("kHot").textContent = `${aud.hot_leads} / ${aud.total}`;
+    window._hiddenDomains = JSON.parse(localStorage.getItem("hidden_domains") || "[]");
+    window.hideDomain = function(dom) {
+      if (!window._hiddenDomains.includes(dom)) {
+        window._hiddenDomains.push(dom);
+        localStorage.setItem("hidden_domains", JSON.stringify(window._hiddenDomains));
+      }
+      toast("Компания скрыта");
+      renderLeads();
+    };
     window._allSites = aud.sites;
     window._tierFilter = window._tierFilter || "ALL";
     window.renderLeads = function() {
       const q = (document.getElementById("leadSearch")?.value || "").toLowerCase();
       const list = (window._allSites || []).filter(s =>
-        (window._tierFilter === "ALL" || s.lead_tier === window._tierFilter) &&
+        !window._hiddenDomains.includes(s.domain) &&
+        (window._tierFilter === "ALL" ? s.lead_tier !== "DEAD" : s.lead_tier === window._tierFilter) &&
         (!q || s.name.toLowerCase().includes(q) || s.domain.toLowerCase().includes(q))
       );
       document.getElementById("leadsList").innerHTML = list.map((s, idx) => `
@@ -164,9 +176,10 @@ async function loadAll() {
           <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} · Форма: ${s.has_form ? "да" : "нет"}</div>
           ${s.issues.length ? `<div class="meta" style="color:var(--warn)">Проблемы: ${s.issues.join(", ")}</div>` : ""}
           <div class="pitch" id="p-${idx}">${s.pitch}</div>
-          <div style="display:flex;gap:8px;margin-top:8px">
+          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
             <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Скопировать оффер</button>
             <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Открыть сайт</a>
+            <button class="btn" onclick="hideDomain('${s.domain}')">Скрыть</button>
           </div>
         </div>`).join("") || '<div class="card">По фильтру компаний не найдено</div>';
     };
@@ -184,7 +197,7 @@ async function loadAll() {
   } catch (e) { document.getElementById("t-leads").innerHTML = `<div class="card">Ожидание audit.json...</div>`; }
 
   try {
-    const m = await (await fetch(`https://polsmitwes-droid.github.io/ton-paper-trader/data/multi_state.json?t=${t}`)).json();
+    const m = await (await fetch(`https://polsmitwes-droid.github.io/ton-paper-trader/data/multi_state.json?t=${t}`, {cache: "no-store"})).json();
     document.getElementById("kTon").textContent = `$${Number(m.total_equity_usd).toFixed(2)}`;
     document.getElementById("t-ton").innerHTML = `
       <div class="card">
@@ -197,10 +210,13 @@ async function loadAll() {
   } catch (e) { document.getElementById("t-ton").innerHTML = `<div class="card">Ожидание данных TON...</div>`; }
 
   try {
-    const d = await (await fetch(`digest.json?t=${t}`)).json();
+    const d = await (await fetch(`digest.json?t=${t}`, {cache: "no-store"})).json();
     document.getElementById("kRad").textContent = `${d.count} нов.`;
     document.getElementById("t-radar").innerHTML = `<div class="card"><div class="meta" style="margin-bottom:8px">Срез: ${d.updated_at}</div><div style="font-size:13px;line-height:1.55">${d.html}</div></div>`;
   } catch (e) { document.getElementById("t-radar").innerHTML = `<div class="card">Выжимка появится после очередного прогона AI-Радара.</div>`; }
+}
+  if (btn) { btn.textContent = "Обновить"; btn.disabled = false; }
+  if (manual) toast("Данные обновлены");
 }
 loadAll();
 </script>
