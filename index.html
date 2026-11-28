@@ -160,14 +160,20 @@ async function loadAll(manual = false) {
     };
     window._allSites = aud.sites;
     window._tierFilter = window._tierFilter || "ALL";
-    window.renderLeads = function() {
+    window._pageLimit = 30;
+    window.renderLeads = function(resetLimit = true) {
+      if (resetLimit) window._pageLimit = 30;
       const q = (document.getElementById("leadSearch")?.value || "").toLowerCase();
-      const list = (window._allSites || []).filter(s =>
+      const fullList = (window._allSites || []).filter(s =>
         !window._hiddenDomains.includes(s.domain) &&
         (window._tierFilter === "ALL" ? s.lead_tier !== "DEAD" : s.lead_tier === window._tierFilter) &&
         (!q || s.name.toLowerCase().includes(q) || s.domain.toLowerCase().includes(q))
       );
-      document.getElementById("leadsList").innerHTML = list.map((s, idx) => `
+      const list = fullList.slice(0, window._pageLimit);
+      const moreBtn = fullList.length > window._pageLimit
+        ? `<button class="btn" style="width:100%;margin-top:6px" onclick="window._pageLimit+=30;renderLeads(false)">Показать ещё (${fullList.length - window._pageLimit} осталось)</button>`
+        : "";
+      document.getElementById("leadsList").innerHTML = (list.map((s, idx) => `
         <div class="card">
           <div class="row">
             <b>${s.name}</b>
@@ -181,7 +187,7 @@ async function loadAll(manual = false) {
             <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Открыть сайт</a>
             <button class="btn" onclick="hideDomain('${s.domain}')">Скрыть</button>
           </div>
-        </div>`).join("") || '<div class="card">По фильтру компаний не найдено</div>';
+        </div>`).join("") + moreBtn) || '<div class="card">По фильтру компаний не найдено</div>';
     };
     document.getElementById("t-leads").innerHTML = `
       <div class="meta" style="margin-bottom:8px">База: ${aud.total} компаний · Обновлено: ${aud.updated_at}</div>
