@@ -1,112 +1,35 @@
 {
-  "updated_at": "2026-11-28 12:15 UTC",
-  "count": 45,
-  "html": "<b>Куда я потратил грант Яндекса: C++/CUDA‑движок для LLM, обгоняющий llama.cpp</b> – <a href=\"https://habr.com/ru/articles/1110758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110758\">источник</a>. Проект np — open‑source C++‑аналог NumPy с поддержкой CUDA и SIMD‑оптимизаций, показывающий 2‑20× ускорение на RTX 2080 Ti.  \n\n<b>Unkernel: реальный Linux‑ядро, скомпилированное в WebAssembly</b> – <a href=\"https://unkernel.dev\">источник</a>. Позволяет запускать полноценный Linux‑ядро в браузере или любой WASM‑среде, открывая новые возможности для облачных и edge‑приложений.  \n\n<b>Google's DeepCrossAttention ускоряет трансформеры в 3 раза</b> – <a href=\"https://research.google/blog/supercharging-transformer-residual-connections/\">источник</a>. Новый тип residual‑соединения повышает пропускную способность без потери качества, что актуально для масштабных LLM и криптографических протоколов, использующих трансформеры.  \n\n<b>Credit card skimming scripts using WebRTC found on popular shopping sites</b> – <a href=\"https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer\">источник</a>. Обнаружены скрипты, крадущие данные карт через WebRTC, что важно для защиты платежных систем и разработки безопасных крипто‑приложений.  \n\n<b>Торвальдс: Скажите своему ИИ‑помощнику, чтобы он взялся за ум (EXT4‑AI‑patch)</b> – <a href=\"https://habr.com/ru/articles/1112210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112210\">источник</a>. Пул‑реквест добавляет AI‑ассистент в файловую систему EXT4, позволяя автоматизировать оптимизацию и диагностику хранилищ, что полезно для DevOps и инфраструктурных крипто‑проектов.",
+  "updated_at": "2026-11-28 13:07 UTC",
+  "count": 4,
+  "html": "<b>Show HN: Luciole Mono – шрифт для терминала, оптимизированный для читаемости</b> – <a href=\"https://scriptor-pro.github.io/luciole-mono/\">источник</a>. Новый моноширинный шрифт улучшает визуальное восприятие кода и логов в терминалах, что повышает продуктивность разработчиков.  \n\n<b>Swapping Jolt's sorted collections to a B+tree</b> – <a href=\"https://yogthos.net/posts/2026-11-23-b+trees.html\">источник</a>. Переписанные структуры данных на основе B‑деревьев дают более предсказуемую производительность и меньший расход памяти при работе с большими отсортированными коллекциями.  \n\n<b>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</b> – <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\">источник</a>. Обнаружены вредоносные LLM‑модели в формате GGUF, распространявшиеся через Hugging Face, что подчёркивает необходимость строгой проверки артефактов в крипто‑ и DevSecOps‑проектах.",
   "items": [
     {
-      "id": "404b43aa38a269da",
-      "source": "Habr Лучшее за сутки",
-      "title": "Яндекс Браузер официально отменил анонимность. Спойлер: похоже, её и не было",
-      "link": "https://habr.com/ru/articles/1111954/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111954",
-      "desc": "<img src=\"https://habrastorage.org/extt/bf/1f/be/bf1fbec57e41b21f9a64879aac5e3aed.png\" /><p>Я тут наткнулся на <a href=\"https://www.cnews.ru/news/top/2026-11-23_iz_litsenzionnogo_soglasheniya\" rel=\"noopener nofollow\">новость</a> в&nbsp;CNews: мол, Яндекс тихо выпилил из&nbsp;лицензионного соглашения своего браузера слово «анонимность». Все пять штук. И оба упоминания «обезличивания» прихватил до&n"
+      "id": "39e066ead81017c6",
+      "source": "Hacker News Official",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "link": "https://scriptor-pro.github.io/luciole-mono/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50677091\">Comments</a>"
     },
     {
-      "id": "fb75badc6db2c469",
-      "source": "Habr Лучшее за сутки",
-      "title": "Копроэкономика-2026: говно как услуга (GOVNaaS)",
-      "link": "https://habr.com/ru/articles/1113118/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113118",
-      "desc": "<img src=\"https://habrastorage.org/extt/01/0c/62/010c62b1583ed98bc4d29b1c62182591.png\" /><p><em>(конспект вводного курса копродинамики для&nbsp;тех, кто всё ещё платит)</em></p><p>Пришедшую на&nbsp;почту выписку по&nbsp;карте я открыл так, как&nbsp;открывают дверь собственного холодильника: да&nbsp;что&nbsp;там может быть нового, но&nbsp;— вдруг? Не&nbsp;вдруг. Между утренним кофе и аптекой значил"
+      "id": "0b70a01ea1ae8156",
+      "source": "Hacker News Official",
+      "title": "Diablo II",
+      "link": "https://www.filfre.net/2026/11/diablo-ii/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676199\">Comments</a>"
     },
     {
-      "id": "4c825853f6bc5834",
-      "source": "Habr Лучшее за сутки",
-      "title": "Рынок найма в ИТ ждет ренессанс",
-      "link": "https://habr.com/ru/articles/1110976/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110976",
-      "desc": "<img src=\"https://habrastorage.org/extt/6c/8a/e9/6c8ae95efb0cf0aa54c1d4fd4c25a31f.jpg\" /><p>Потребность в технологиях никуда не&nbsp;делась, но&nbsp;все почему‑то рисуют профессии айтишника сомнительные перспективы. Эти&nbsp;же «визионеры» ранее называли промпт‑инженера профессией будущего. И где она сейчас? Спустя год мы вспоминаем о&nbsp;ней с&nbsp;легкой улыбкой.</p><p>Не слушайте самоуверенных"
+      "id": "6bf137f3481bb563",
+      "source": "Hacker News Official",
+      "title": "Swapping Jolt's sorted collections to a B+tree",
+      "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50628391\">Comments</a>"
     },
     {
-      "id": "da1cd4155fddbaab",
-      "source": "Habr Лучшее за сутки",
-      "title": "Куда я потратил грант Яндекса: пишем с нуля C++/CUDA‑движок для LLM, который обгоняет llama.cpp на старой RTX 2080 Ti",
-      "link": "https://habr.com/ru/articles/1110758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110758",
-      "desc": "<p>В начале 2026 года Яндекс объявил грант на лучшие open-source проекты на своей новой платформе SourceCraft. Я подал заявку со своим проектом <strong><a href=\"https://github.com/mgorshkov/np\" rel=\"noopener nofollow\">np</a></strong> — это C++-аналог NumPy с поддержкой CUDA и ручными SIMD-оптимизациями (AVX2/AVX-512), который обходит оригинал по скорости в 2–20 раз и расходует в полтора раза меньш"
-    },
-    {
-      "id": "294de9ba7d5ab89b",
-      "source": "Habr Лучшее за сутки",
-      "title": "GigaChat 4: новые агентные навыки и первый миллион",
-      "link": "https://habr.com/ru/companies/sberbank/articles/1112118/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112118",
-      "desc": "<img src=\"https://habrastorage.org/extt/f9/9d/e9/f99de97c756bb565bc1b42288c6eea06.jpg\" /><p>Привет, Хабр!</p><p>Представляем GigaChat 4 — две новые модели: на 37 и 708 миллиардов параметров. Обе поддерживают контекст до миллиона токенов, работают с инструментами и предлагают два режима ответа: быстрый instant и reasoning с предварительным рассуждением.</p> <a href=\"https://habr.com/ru/articles/111"
-    },
-    {
-      "id": "e2b7ba6e41001573",
-      "source": "Habr Лучшее за сутки",
-      "title": "[Перевод] Как я случайно стала миллионером",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1109284/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109284",
-      "desc": "<img src=\"https://habrastorage.org/extt/10/67/af/1067af7bd408110862d6362e8e288516.png\" /><p>Всем привет! Меня зовут Лира. </p><p>Нет, я не миллионер и никогда им не была. Хотя, если спросить об этом Google, то может сложиться впечатление, что это так.</p><p>Но при этом я хакер, за плечами которого уже 14 раскрытых CVE в Chrome. И я считаю себя хорошим хакером, но всё же не элитным, который мог бы "
-    },
-    {
-      "id": "70a259de30b9ccd5",
-      "source": "Habr Лучшее за сутки",
-      "title": "Первые 15 минут на новом VPS: закрываем сервер, пока его не нашли боты",
-      "link": "https://habr.com/ru/articles/1112454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112454",
-      "desc": "<img src=\"https://habrastorage.org/extt/c7/ee/8a/c7ee8a5128a8bb229994a57717744703.jpg\" /><p>Первые 15 минут на новом VPS: закрываем сервер, пока его не нашли боты</p><p>За последний час на мой сервер пытались зайти по SSH 42 раза. Это не атака на меня лично, а обычный фон: боты круглосуточно перебирают адреса хостингов и пробуют root с популярными паролями. Свежий VPS с паролем от root находят за "
-    },
-    {
-      "id": "c94e54a09d677bed",
-      "source": "Habr Лучшее за сутки",
-      "title": "Военная тайна",
-      "link": "https://habr.com/ru/articles/1111300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111300",
-      "desc": "<img src=\"https://habrastorage.org/extt/52/3d/72/523d72704c4a727d9f7d5b5a83e973c6.png\" /><p>Всем снова привет. Почти год меня не&nbsp;было на&nbsp;Хабре. За&nbsp;это время произошла масса интересных событий&nbsp;— <a href=\"https://t.me/russiachinese/1896\" rel=\"noopener nofollow\">мы дорешали </a>задачу <a href=\"https://habr.com/ru/articles/893542/\" rel=\"noopener nofollow\">Винтика и Шпунтика</a>, <a"
-    },
-    {
-      "id": "f53738b8ec4e9a0e",
-      "source": "Habr Лучшее за сутки",
-      "title": "Технология NASA выявляет древние артефакты на Земле",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1109956/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109956",
-      "desc": "<img src=\"https://habrastorage.org/extt/3c/29/6a/3c296a6ccad7d513bca05ebad0e33ef6.webp\" /><p>Когда инженер Рональд Элли (Ronald E. Alley) из Лаборатории реактивного движения NASA в Южной Калифорнии опубликовал в 1996 году <a href=\"https://dstretch.com/DecorrelationStretch.pdf\">теоретическое описание</a> алгоритма <a href=\"https://dstretch.com/\">Decorrelation Stretch</a> для обработки спутниковых с"
-    },
-    {
-      "id": "a82a266f793d6326",
-      "source": "Habr Лучшее за сутки",
-      "title": "Демография и кадровый голод: дефицит людей, дефицит производительности или дефицит рентабельности?",
-      "link": "https://habr.com/ru/articles/1111000/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111000",
-      "desc": "<img src=\"https://habrastorage.org/extt/89/85/4c/89854c431c073e065d705b9379140107.jpg\" /><p>«В России катастрофически не хватает людей».</p><p>Эту мантру у нас произносят с тем же религиозным придыханием и священным ужасом, с каким в средневековых монастырях рассуждали о моровой язве. Формула превратилась в социальный абсолют: ею клеймят молодежь, ею выбивают субсидии из бюджета, ею отмахиваются о"
-    },
-    {
-      "id": "7991abe0ffe0e0d5",
-      "source": "Habr Лучшее за сутки",
-      "title": "По ком звонит Гигачат?",
-      "link": "https://habr.com/ru/articles/1113400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113400",
-      "desc": "<p>26 ноября 2026 года весь AI мир содрогнулся - «Сбер» явил человечеству новую линейку LLM под названием <strong><em>GigaChat 4</em></strong>. После цунами из поздравлений и восторженных комментариев от ботов, пора разгрести все наносное и тленное, и с чувством, с толком, с расстановкой вынести беспристрастный вердикт не только конкретно этой линейке моделей, но и проекту GigaChat в целом. Присте"
-    },
-    {
-      "id": "5144fe693e628903",
-      "source": "Habr Лучшее за сутки",
-      "title": "Торвальдс: Скажите своему ИИ‑помощнику, чтобы он взялся за ум",
-      "link": "https://habr.com/ru/articles/1112210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112210",
-      "desc": "<img src=\"https://habrastorage.org/extt/bf/6f/5f/bf6f5feda8863eeed269292459a1c6c7.JPG\" /><p>Масштабный пул‑реквест для&nbsp;файловой системы EXT4, <a href=\"https://www.phoronix.com/news/Linus-Torvalds-EXT4-AI-Big\" rel=\"noopener nofollow\">предназначенный</a> для&nbsp;ядра Linux 7.4-rc5, <a href=\"https://lore.kernel.org/lkml/CAHk-=whyUfwzMDMTpih8Xs1MxmhwTCDAc_YwUSZG79vXFMLU=Q@mail.gmail.com/\" rel=\"n"
-    },
-    {
-      "id": "7ea09370bfcad68d",
-      "source": "Habr Лучшее за сутки",
-      "title": "Как Т-Банк узнаёт ваш компьютер: реверс антифрод-коллектора wev.js",
-      "link": "https://habr.com/ru/articles/1110740/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110740",
-      "desc": "<img src=\"https://habrastorage.org/extt/6f/2b/c3/6f2bc36fd9a9b8e8fefb0e16f2724785.png\" /><p>Разобрал по строкам антифрод-коллектор Т-Банка: деобфусцировал их wev.js, восстановил все проверки и ловушки. Плюс эксперименты: что меняет отпечаток при подмене GPU, а что нет, и почему шум на canvas выдаёт бота. Результат опубликовал</p> <a href=\"https://habr.com/ru/articles/1110740/?utm_source=habrahabr&"
-    },
-    {
-      "id": "1089195cc260b530",
-      "source": "Habr Лучшее за сутки",
-      "title": "Linux: Мониторинг. Что смотреть, зачем и какие есть инструменты",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1095070/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1095070",
-      "desc": "<img src=\"https://habrastorage.org/extt/8e/86/cb/8e86cb05c68648796f42265d0cd04f4f.png\" /><p>Продолжая серию по Linux, мы наконец дошли до темы мониторинга (и, наверное, это заключительная часть). Поговорим вообще, зачем он нужен, что мониторить и какие есть тулзы в зависимости от вашей потребности.</p> <a href=\"https://habr.com/ru/articles/1095070/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_c"
-    },
-    {
-      "id": "5cda7ae012fae2a6",
-      "source": "Habr Лучшее за сутки",
-      "title": "Дело об оживлении форвакуумного насоса",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1110830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110830",
-      "desc": "<img src=\"https://habrastorage.org/extt/bf/55/a1/bf55a1850800931a98eb80487b177b29.jpg\" /><p>Речь пойдёт о попытке восстановления домашними средствами, попавшего в руки, интересного немецкого роторно-пластинчатого насоса 1980-х. Вакуумная&nbsp;техника&nbsp;— вообще любопытная и непростая&nbsp;область&nbsp;бытия, устройство многих&nbsp;её&nbsp;компонентов интересующиеся граждане знают, как правило, "
+      "id": "8b716eecbb9560f2",
+      "source": "Hacker News Official",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676752\">Comments</a>"
     }
   ]
 }
