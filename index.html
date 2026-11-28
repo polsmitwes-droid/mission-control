@@ -31,7 +31,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}
 th,td{padding:6px 4px;border-bottom:1px solid var(--bd);text-align:left}
 th{color:var(--mut);font-weight:600}
 input{width:100%;background:#0b0f18;border:1px solid var(--bd);color:var(--txt);padding:9px;border-radius:8px;margin-top:6px;font-size:13px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#0c1018;border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 4px;z-index:10}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0c1018;border-top:1px solid var(--bd);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px;z-index:10}
 nav button{background:none;border:none;color:var(--mut);font-size:11px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
 nav button.active{color:var(--acc);font-weight:600}
 #toast{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:var(--acc);color:#061018;padding:6px 14px;border-radius:99px;font-weight:600;font-size:12px;display:none;z-index:20}
@@ -53,6 +53,7 @@ nav button.active{color:var(--acc);font-weight:600}
 <div id="t-leads" class="tab active"></div>
 <div id="t-ton" class="tab"></div>
 <div id="t-radar" class="tab"></div>
+<div id="t-avito" class="tab"></div>
 <div id="t-ctrl" class="tab">
   <div class="card">
     <div style="font-weight:600;margin-bottom:6px">Быстрые команды (через @ton_paper_alert_bot)</div>
@@ -61,6 +62,11 @@ nav button.active{color:var(--acc);font-weight:600}
       <button class="btn acc" onclick="runCmd('/radar','ai-radar','radar.yml')">Запуск AI-Радара</button>
       <button class="btn" onclick="runCmd('/brief','cloud-hub','hub.yml')">Сводка AI-Директора</button>
     </div>
+  </div>
+  <div class="card">
+    <div style="font-weight:600">Добавить поиск в Avito Sniper</div>
+    <input id="inAvito" placeholder="stone island | 6000">
+    <button class="btn acc" style="margin-top:8px;width:100%" onclick="addAvito()">Добавить бренд</button>
   </div>
   <div class="card">
     <div style="font-weight:600">Добавить сайт в B2B-аудит</div>
@@ -83,7 +89,8 @@ nav button.active{color:var(--acc);font-weight:600}
 <nav>
   <button class="active" onclick="openTab('leads',this)"><span>🎯</span>B2B Лиды</button>
   <button onclick="openTab('ton',this)"><span>💎</span>TON</button>
-  <button onclick="openTab('radar',this)"><span>🧠</span>AI-Радар</button>
+  <button onclick="openTab('radar',this)"><span>🧠</span>Радар</button>
+  <button onclick="openTab('avito',this)"><span>🛍</span>Avito</button>
   <button onclick="openTab('ctrl',this)"><span>⚙️</span>Пульт</button>
 </nav>
 
@@ -163,6 +170,16 @@ async function runCmd(cmd, repo, wf) {
   if (tg && tg.openTelegramLink) tg.openTelegramLink("https://t.me/ton_paper_alert_bot");
 }
 
+function addAvito() {
+  const inp = document.getElementById("inAvito");
+  const val = inp.value.trim();
+  if (!val) { toast("Введите запрос, например: nike | 3000"); return; }
+  const cmd = "/avito " + val;
+  inp.value = "";
+  if (navigator.clipboard) navigator.clipboard.writeText(cmd);
+  toast("Команда скопирована — вставьте в бот");
+  if (tg && tg.openTelegramLink) tg.openTelegramLink("https://t.me/ton_paper_alert_bot");
+}
 function addTarget(kind) {
   const inp = document.getElementById(kind === "site" ? "inSite" : "inFeed");
   const val = inp.value.trim();
@@ -305,6 +322,26 @@ async function loadAll(manual = false) {
     document.getElementById("t-radar").innerHTML = `<div class="card">Выжимка появится после очередного прогона AI-Радара.</div>`;
   }
 
+  try {
+    const rAv = await fetch(`https://polsmitwes-droid.github.io/avito-sniper/deals.json?t=${t}`, { cache: "no-store" });
+    const av = await rAv.json();
+    document.getElementById("t-avito").innerHTML =
+      `<div class="meta" style="margin-bottom:8px">Режим: ${av.mode} · Новых: ${av.new_count} · Обновлено: ${av.updated_at}</div>` +
+      ((av.items || []).map(it => `
+        <div class="card">
+          <div class="row">
+            <span class="badge OK">${it.category}</span>
+            <b>${it.price ? it.price + " ₽" : "Цена в лоте"}</b>
+          </div>
+          <div style="margin-top:6px;font-weight:600">${it.title}</div>
+          <div class="meta">${it.found_at || ""} · ${it.source}</div>
+          <div style="margin-top:8px">
+            <a class="btn acc" style="text-decoration:none" href="${it.url}" target="_blank">Открыть на Avito</a>
+          </div>
+        </div>`).join("") || '<div class="card">Пока нет найденных лотов</div>');
+  } catch (e) {
+    document.getElementById("t-avito").innerHTML = '<div class="card">Ожидание первого среза Avito Sniper...</div>';
+  }
   if (btn) { btn.textContent = "Обновить"; btn.disabled = false; }
   if (manual) toast("Данные обновлены");
 }
