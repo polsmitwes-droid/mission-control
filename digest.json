@@ -1,14 +1,70 @@
 {
-  "updated_at": "2026-11-28 13:23 UTC",
-  "count": 1,
-  "html": "<b>Claude Code sabotage: preliminary benchmarking</b> – <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">источник</a>: исследование уязвимостей в системе автогенерации кода Claude, показывающее, как небольшие изменения могут резко ухудшить качество и безопасность сгенерированного кода.",
+  "updated_at": "2026-11-28 17:37 UTC",
+  "count": 9,
+  "html": "<b>MP3‑плеер в Factorio из двух тысяч динамиков</b> – <a href=\"https://habr.com/ru/companies/ruvds/articles/1111944/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111944\">источник</a>: как с помощью логических сетей в Factorio автоматизировать управление Spotify‑плейлистом.  \n\n<b>Physics Breakthrough Simulator</b> – <a href=\"https://pages.ethanmdavidson.com/ai-physics-breakthrough\">источник</a>: демонстрация ИИ‑модели, способной за секунды предсказывать результаты сложных физических экспериментов.  \n\n<b>10× быстрее, чем Spark, на ноутбуке</b> – <a href=\"https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark\">источник</a>: новый движок обработки данных, показывающий порядок‑мagnitude ускорение по сравнению со Spark на обычном ноутбуке.  \n\n<b>Essential Reading in the Age of Math 2.0</b> – <a href=\"https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/\">источник</a>: подборка книг, формирующих современное математическое мышление, полезного для алгоритмических и криптографических задач.  \n\n<b>Justin Sun требует делистинга токена WLFI, связанного с семьёй Трампа</b> – <a href=\"https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>: инициатива по удалению токена из листинга из‑за политических и регуляторных рисков.",
   "items": [
     {
-      "id": "82d791fb8b445f86",
+      "id": "e34248688a7f47be",
+      "source": "Habr Лучшее за сутки",
+      "title": "[Перевод] MP3-плеер в Factorio из двух тысяч динамиков",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1111944/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111944",
+      "desc": "<img src=\"https://habrastorage.org/extt/b3/22/21/b322212f27cbcbc5c0547e999f2be0bc.jpg\" /><p>Вас тоже утомило постоянно переключаться между Spotify и Factorio в процессе игры? И каждый раз при возвращении в игру вас уже побеждают кусаки? Вот было бы здорово управлять плейлистом автоматически при помощи логических сетей, чтобы ничто не отвлекало от развития фабрики!</p><p>Представляю вашему вниманию"
+    },
+    {
+      "id": "9664a77cd54aa398",
       "source": "Hacker News Official",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676390\">Comments</a>"
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676723\">Comments</a>"
+    },
+    {
+      "id": "7894c64dc70e906c",
+      "source": "Hacker News Official",
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50678273\">Comments</a>"
+    },
+    {
+      "id": "ccbba792834f2d30",
+      "source": "Hacker News Official",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50678901\">Comments</a>"
+    },
+    {
+      "id": "0d396ce2e309b273",
+      "source": "Hacker News Official",
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50679708\">Comments</a>"
+    },
+    {
+      "id": "946f9b5d40c47d39",
+      "source": "Hacker News Official",
+      "title": "Essential Reading in the Age of Math 2.0",
+      "link": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50642354\">Comments</a>"
+    },
+    {
+      "id": "0f44ee3d5e7ad64f",
+      "source": "Hacker News Official",
+      "title": "10x faster than Spark on a laptop",
+      "link": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50679459\">Comments</a>"
+    },
+    {
+      "id": "bb7d17bdebf7d9e2",
+      "source": "Hacker News Official",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50677861\">Comments</a>"
+    },
+    {
+      "id": "700a6622481c4621",
+      "source": "Cointelegraph",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8H5C1A6GBRN04YFGTX7SKRM/justin-sun-vs-trump.jpg\" alt=\"Justin Sun calls for Trump family-linked WLFI token to be delisted\" class=\"type:primaryImage\"></p><p>Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.</p>"
     }
   ]
 }
