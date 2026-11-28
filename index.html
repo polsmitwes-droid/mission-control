@@ -11,7 +11,7 @@
 body{background:var(--bg);color:var(--txt);font:13px/1.45 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;padding:12px 12px 74px}
 header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 h1{font-size:16px;letter-spacing:.3px}
-.btn{background:var(--card);border:1px solid var(--bd);color:var(--txt);padding:6px 11px;border-radius:8px;font-size:12px;cursor:pointer}
+.btn{background:var(--card);border:1px solid var(--bd);color:var(--txt);padding:6px 10px;border-radius:8px;font-size:12px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .btn.acc{background:var(--acc);color:#061018;border-color:var(--acc);font-weight:600}
 .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
 .kbox{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:9px}
@@ -20,10 +20,11 @@ h1{font-size:16px;letter-spacing:.3px}
 .tab{display:none}.tab.active{display:block}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:11px;padding:11px;margin-bottom:9px}
 .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px}
+.badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px;white-space:nowrap}
 .HOT{background:rgba(239,68,68,.18);color:var(--hot)}
 .WARM{background:rgba(245,158,11,.18);color:var(--warn)}
-.OK{background:rgba(34,197,94,.18);color:var(--ok)}.DEAD{background:rgba(148,163,184,.18);color:var(--mut)}.DEAD{background:rgba(148,163,184,.18);color:var(--mut)}
+.OK{background:rgba(34,197,94,.18);color:var(--ok)}
+.DEAD{background:rgba(148,163,184,.18);color:var(--mut)}
 .pitch{background:#0b0f18;border:1px solid var(--bd);border-radius:8px;padding:8px;margin-top:8px;font-size:12px;color:#cbd5e1;white-space:pre-wrap}
 .meta{font-size:11px;color:var(--mut);margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:12px}
@@ -37,7 +38,7 @@ nav button.active{color:var(--acc);font-weight:600}
 </style>
 </head>
 <body>
-<div id="toast">Скопировано</div>
+<div id="toast">Готово</div>
 <header>
   <h1>MISSION CONTROL</h1>
   <button class="btn" id="btnRefresh" onclick="loadAll(true)">Обновить</button>
@@ -73,7 +74,7 @@ nav button.active{color:var(--acc);font-weight:600}
   </div>
   <div class="card">
     <div style="font-weight:600">Прямой режим GitHub API (опционально)</div>
-    <div class="meta">Сохраняется только в вашем личном Telegram CloudStorage для мгновенного запуска без ожидания очереди.</div>
+    <div class="meta">Сохраняется в личном Telegram CloudStorage для мгновенного запуска воркфлоу.</div>
     <input id="inPat" type="password" placeholder="ghp_...">
     <button class="btn" style="margin-top:8px;width:100%" onclick="savePat()">Сохранить токен в CloudStorage</button>
   </div>
@@ -87,16 +88,33 @@ nav button.active{color:var(--acc);font-weight:600}
 </nav>
 
 <script>
-const tg = window.Telegram?.WebApp;
-if (tg) { tg.ready(); tg.expand(); tg.disableVerticalSwipes?.(); }
+const tg = window.Telegram && window.Telegram.WebApp;
+if (tg) { tg.ready(); tg.expand(); if (tg.disableVerticalSwipes) tg.disableVerticalSwipes(); }
+
 let ghPat = "";
-tg?.CloudStorage?.getItem("gh_pat", (e, v) => { if (!e && v) { ghPat = v; document.getElementById("inPat").value = v; } });
+if (tg && tg.CloudStorage) {
+  tg.CloudStorage.getItem("gh_pat", (e, v) => {
+    if (!e && v) {
+      ghPat = v;
+      const inp = document.getElementById("inPat");
+      if (inp) inp.value = v;
+    }
+  });
+}
+
+let allSites = [];
+let tierFilter = "ALL";
+let onlyContacts = false;
+let pageLimit = 30;
+let hiddenDomains = [];
+try { hiddenDomains = JSON.parse(localStorage.getItem("hidden_domains") || "[]"); } catch (e) {}
 
 function toast(msg) {
   const el = document.getElementById("toast");
-  el.textContent = msg; el.style.display = "block";
-  tg?.HapticFeedback?.impactOccurred("light");
-  setTimeout(() => el.style.display = "none", 1800);
+  el.textContent = msg;
+  el.style.display = "block";
+  if (tg && tg.HapticFeedback) tg.HapticFeedback.impactOccurred("light");
+  setTimeout(() => { el.style.display = "none"; }, 1800);
 }
 
 function openTab(name, btn) {
@@ -107,28 +125,39 @@ function openTab(name, btn) {
 }
 
 function copyText(txt) {
-  navigator.clipboard?.writeText(txt);
+  if (navigator.clipboard) navigator.clipboard.writeText(txt);
   toast("Оффер скопирован в буфер");
 }
 
 function savePat() {
   ghPat = document.getElementById("inPat").value.trim();
-  tg?.CloudStorage?.setItem("gh_pat", ghPat);
-  toast("Токен сохранён в CloudStorage");
+  if (tg && tg.CloudStorage) tg.CloudStorage.setItem("gh_pat", ghPat);
+  toast("Токен сохранён");
+}
+
+function hideDomain(dom) {
+  if (!hiddenDomains.includes(dom)) {
+    hiddenDomains.push(dom);
+    try { localStorage.setItem("hidden_domains", JSON.stringify(hiddenDomains)); } catch (e) {}
+  }
+  toast("Компания скрыта");
+  renderLeads(false);
 }
 
 async function runCmd(cmd, repo, wf) {
   if (ghPat) {
-    const r = await fetch(`https://api.github.com/repos/polsmitwes-droid/${repo}/actions/workflows/${wf}/dispatches`, {
-      method: "POST",
-      headers: { Authorization: `Bearer ${ghPat}`, Accept: "application/vnd.github+json" },
-      body: JSON.stringify({ ref: "main" })
-    });
-    if (r.ok) { toast("Запущено в облаке!"); return; }
+    try {
+      const r = await fetch(`https://api.github.com/repos/polsmitwes-droid/${repo}/actions/workflows/${wf}/dispatches`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${ghPat}`, Accept: "application/vnd.github+json" },
+        body: JSON.stringify({ ref: "main" })
+      });
+      if (r.ok) { toast("Запущено в облаке!"); return; }
+    } catch (e) {}
   }
-  navigator.clipboard?.writeText(cmd);
+  if (navigator.clipboard) navigator.clipboard.writeText(cmd);
   toast("Команда " + cmd + " скопирована");
-  tg?.openTelegramLink?.("https://t.me/ton_paper_alert_bot");
+  if (tg && tg.openTelegramLink) tg.openTelegramLink("https://t.me/ton_paper_alert_bot");
 }
 
 function addTarget(kind) {
@@ -137,111 +166,127 @@ function addTarget(kind) {
   if (!val.startsWith("http")) { toast("Введите полный URL с https://"); return; }
   const cmd = (kind === "site" ? "/watch " : "/feed ") + val;
   inp.value = "";
-  navigator.clipboard?.writeText(cmd);
+  if (navigator.clipboard) navigator.clipboard.writeText(cmd);
   toast("Команда скопирована — вставьте в бот");
-  tg?.openTelegramLink?.("https://t.me/ton_paper_alert_bot");
+  if (tg && tg.openTelegramLink) tg.openTelegramLink("https://t.me/ton_paper_alert_bot");
+}
+
+function setTier(t) { tierFilter = t; renderLeads(true); }
+function toggleContacts(btn) { onlyContacts = !onlyContacts; btn.classList.toggle("acc"); renderLeads(true); }
+function showMore() { pageLimit += 30; renderLeads(false); }
+
+function renderLeads(resetLimit = true) {
+  if (resetLimit) pageLimit = 30;
+  const searchEl = document.getElementById("leadSearch");
+  const q = (searchEl ? searchEl.value : "").toLowerCase();
+
+  const fullList = allSites.filter(s => {
+    const c = s.contacts || {};
+    const hasC = Boolean(c.tg || c.wa || c.vk || c.email || c.phone);
+    if (onlyContacts && !hasC) return false;
+    if (hiddenDomains.includes(s.domain)) return false;
+    if (tierFilter === "ALL" && s.lead_tier === "DEAD") return false;
+    if (tierFilter !== "ALL" && s.lead_tier !== tierFilter) return false;
+    if (q && !s.name.toLowerCase().includes(q) && !s.domain.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  const list = fullList.slice(0, pageLimit);
+  const moreBtn = fullList.length > pageLimit
+    ? `<button class="btn" style="width:100%;margin-top:6px" onclick="showMore()">Показать ещё (${fullList.length - pageLimit} осталось)</button>`
+    : "";
+
+  const cards = list.map((s, idx) => {
+    const c = s.contacts || {};
+    const cBtns = [
+      c.tg ? `<a class="btn" style="text-decoration:none;border-color:#38bdf8;color:#38bdf8" href="${c.tg}" target="_blank">TG</a>` : "",
+      c.wa ? `<a class="btn" style="text-decoration:none;border-color:#22c55e;color:#22c55e" href="${c.wa}" target="_blank">WA</a>` : "",
+      c.vk ? `<a class="btn" style="text-decoration:none" href="${c.vk}" target="_blank">VK</a>` : "",
+      c.email ? `<a class="btn" style="text-decoration:none" href="mailto:${c.email}">Email</a>` : "",
+      c.phone ? `<a class="btn" style="text-decoration:none" href="tel:${c.phone}">${c.phone}</a>` : ""
+    ].filter(Boolean).join("");
+
+    const privTxt = typeof s.has_privacy === "boolean" ? ` · 152-ФЗ: ${s.has_privacy ? "да" : "нет"}` : "";
+    const issuesHtml = (s.issues && s.issues.length)
+      ? `<div class="meta" style="color:var(--warn)">Проблемы: ${s.issues.join(", ")}</div>`
+      : "";
+
+    return `
+      <div class="card">
+        <div class="row">
+          <b>${s.name}</b>
+          <span class="badge ${s.lead_tier}">${s.lead_tier} · ${s.score}/100</span>
+        </div>
+        <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} · Форма: ${s.has_form ? "да" : "нет"}${privTxt}</div>
+        ${issuesHtml}
+        <div class="pitch" id="p-${idx}">${s.pitch}</div>
+        <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+          <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Оффер</button>
+          ${cBtns}
+          <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Сайт</a>
+          <button class="btn" onclick="hideDomain('${s.domain}')">Скрыть</button>
+        </div>
+      </div>`;
+  }).join("");
+
+  const box = document.getElementById("leadsList");
+  if (box) box.innerHTML = (cards + moreBtn) || '<div class="card">По фильтру компаний не найдено</div>';
 }
 
 async function loadAll(manual = false) {
   const btn = document.getElementById("btnRefresh");
   if (btn) { btn.textContent = "Обновляю..."; btn.disabled = true; }
   const t = Date.now();
+
   try {
-    const aud = await (await fetch(`https://polsmitwes-droid.github.io/site-watchdog/audit.json?t=${t}`, {cache: "no-store"})).json();
+    const rAud = await fetch(`https://polsmitwes-droid.github.io/site-watchdog/audit.json?t=${t}`, { cache: "no-store" });
+    const aud = await rAud.json();
+    allSites = aud.sites || [];
     document.getElementById("kHot").textContent = `${aud.hot_leads} / ${aud.total}`;
-    window._hiddenDomains = JSON.parse(localStorage.getItem("hidden_domains") || "[]");
-    window.hideDomain = function(dom) {
-      if (!window._hiddenDomains.includes(dom)) {
-        window._hiddenDomains.push(dom);
-        localStorage.setItem("hidden_domains", JSON.stringify(window._hiddenDomains));
-      }
-      toast("Компания скрыта");
-      renderLeads();
-    };
-    window._allSites = aud.sites;
-    window._tierFilter = window._tierFilter || "ALL";
-    window._onlyContacts = window._onlyContacts || false;
-    window._pageLimit = 30;
-    window.renderLeads = function(resetLimit = true) {
-      if (resetLimit) window._pageLimit = 30;
-      const q = (document.getElementById("leadSearch")?.value || "").toLowerCase();
-      const fullList = (window._allSites || []).filter(s => {
-        const c = s.contacts || {};
-        const hasC = Boolean(c.tg || c.wa || c.vk || c.email || c.phone);
-        if (window._onlyContacts && !hasC) return false;
-        return !window._hiddenDomains.includes(s.domain) &&
-          (window._tierFilter === "ALL" ? s.lead_tier !== "DEAD" : s.lead_tier === window._tierFilter) &&
-          (!q || s.name.toLowerCase().includes(q) || s.domain.toLowerCase().includes(q));
-      });
-      const list = fullList.slice(0, window._pageLimit);
-      const moreBtn = fullList.length > window._pageLimit
-        ? `<button class="btn" style="width:100%;margin-top:6px" onclick="window._pageLimit+=30;renderLeads(false)">Показать ещё (${fullList.length - window._pageLimit} осталось)</button>`
-        : "";
-      document.getElementById("leadsList").innerHTML = (list.map((s, idx) => {
-        const c = s.contacts || {};
-        const cBtns = [
-          c.tg ? `<a class="btn" style="text-decoration:none;border-color:#38bdf8;color:#38bdf8" href="${c.tg}" target="_blank">TG</a>` : "",
-          c.wa ? `<a class="btn" style="text-decoration:none;border-color:#22c55e;color:#22c55e" href="${c.wa}" target="_blank">WA</a>` : "",
-          c.vk ? `<a class="btn" style="text-decoration:none" href="${c.vk}" target="_blank">VK</a>` : "",
-          c.email ? `<a class="btn" style="text-decoration:none" href="mailto:${c.email}">Email</a>` : "",
-          c.phone ? `<a class="btn" style="text-decoration:none" href="tel:${c.phone}">${c.phone}</a>` : ""
-        ].filter(Boolean).join("");
-        return `
-        <div class="card">
-          <div class="row">
-            <b>${s.name}</b>
-            <span class="badge ${s.lead_tier}">${s.lead_tier} · ${s.score}/100</span>
-          </div>
-          <div class="meta">${s.domain} · HTTP ${s.status} · ${s.ms} мс · SSL: ${s.ssl_days ?? "err"} · Форма: ${s.has_form ? "да" : "нет"} · 152-ФЗ: ${s.has_privacy ? "да" : "нет"}</div>
-          ${s.issues.length ? `<div class="meta" style="color:var(--warn)">Проблемы: ${s.issues.join(", ")}</div>` : ""}
-          <div class="pitch" id="p-${idx}">${s.pitch}</div>
-          <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
-            <button class="btn acc" onclick="copyText(document.getElementById('p-${idx}').textContent)">Оффер</button>
-            ${cBtns}
-            <a class="btn" style="text-decoration:none" href="${s.url}" target="_blank">Сайт</a>
-            <button class="btn" onclick="hideDomain('${s.domain}')">Скрыть</button>
-          </div>
-        </div>`;
-      }).join("") + moreBtn) || '<div class="card">По фильтру компаний не найдено</div>';
-    };
     document.getElementById("t-leads").innerHTML = `
       <div class="meta" style="margin-bottom:8px">База: ${aud.total} компаний · Обновлено: ${aud.updated_at}</div>
       <div style="display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap">
-        <button class="btn" onclick="window._tierFilter='ALL';renderLeads()">Все (${aud.total})</button>
-        <button class="btn" onclick="window._tierFilter='HOT';renderLeads()">HOT (${aud.hot_leads})</button>
-        <button class="btn" onclick="window._tierFilter='WARM';renderLeads()">WARM</button>
-        <button class="btn" onclick="window._onlyContacts=!window._onlyContacts;this.classList.toggle('acc');renderLeads()">С контактами</button>
+        <button class="btn" onclick="setTier('ALL')">Все (${aud.total})</button>
+        <button class="btn" onclick="setTier('HOT')">HOT (${aud.hot_leads})</button>
+        <button class="btn" onclick="setTier('WARM')">WARM</button>
+        <button class="btn" onclick="toggleContacts(this)">С контактами</button>
       </div>
-      <input id="leadSearch" placeholder="Поиск по названию или домену..." oninput="renderLeads()" style="margin-bottom:10px">
+      <input id="leadSearch" placeholder="Поиск по названию или домену..." oninput="renderLeads(true)" style="margin-bottom:10px">
       <div id="leadsList"></div>`;
-    renderLeads();
-  } catch (e) { document.getElementById("t-leads").innerHTML = `<div class="card">Ожидание audit.json...</div>`; }
+    renderLeads(true);
+  } catch (e) {
+    document.getElementById("t-leads").innerHTML = `<div class="card">Ошибка загрузки B2B-аудита</div>`;
+  }
 
   try {
-    const m = await (await fetch(`https://polsmitwes-droid.github.io/ton-paper-trader/data/multi_state.json?t=${t}`, {cache: "no-store"})).json();
+    const rTon = await fetch(`https://polsmitwes-droid.github.io/ton-paper-trader/data/multi_state.json?t=${t}`, { cache: "no-store" });
+    const m = await rTon.json();
     document.getElementById("kTon").textContent = `$${Number(m.total_equity_usd).toFixed(2)}`;
     document.getElementById("t-ton").innerHTML = `
       <div class="card">
         <div class="row"><b>Портфель TON Multi-Pool</b><span>Кэш: $${Number(m.cash_usd).toFixed(2)}</span></div>
         <div class="meta" style="margin-bottom:8px">Сделок: ${m.trades_count} · В плюс: ${m.wins_count} · ${m.updated_at}</div>
         <table><thead><tr><th>Пул</th><th>Цена</th><th>BUY</th><th>Зазор</th><th>Статус</th></tr></thead><tbody>
-        ${m.snapshots.map(s => `<tr><td>${s.name}</td><td>${s.price}</td><td>${s.trig}</td><td>${s.gap_pct}%</td><td>${s.in_pos ? "$" + s.pos_val : "Ждёт"}</td></tr>`).join("")}
+        ${(m.snapshots || []).map(s => `<tr><td>${s.name}</td><td>${s.price}</td><td>${s.trig}</td><td>${s.gap_pct}%</td><td>${s.in_pos ? "$" + s.pos_val : "Ждёт"}</td></tr>`).join("")}
         </tbody></table>
       </div>`;
-  } catch (e) { document.getElementById("t-ton").innerHTML = `<div class="card">Ожидание данных TON...</div>`; }
+  } catch (e) {
+    document.getElementById("t-ton").innerHTML = `<div class="card">Ошибка загрузки данных TON</div>`;
+  }
 
   try {
-    const d = await (await fetch(`digest.json?t=${t}`, {cache: "no-store"})).json();
+    const rRad = await fetch(`digest.json?t=${t}`, { cache: "no-store" });
+    const d = await rRad.json();
     document.getElementById("kRad").textContent = `${d.count} нов.`;
     document.getElementById("t-radar").innerHTML = `<div class="card"><div class="meta" style="margin-bottom:8px">Срез: ${d.updated_at}</div><div style="font-size:13px;line-height:1.55">${d.html}</div></div>`;
-  } catch (e) { document.getElementById("t-radar").innerHTML = `<div class="card">Выжимка появится после очередного прогона AI-Радара.</div>`; }
-}
+  } catch (e) {
+    document.getElementById("t-radar").innerHTML = `<div class="card">Выжимка появится после очередного прогона AI-Радара.</div>`;
+  }
+
   if (btn) { btn.textContent = "Обновить"; btn.disabled = false; }
   if (manual) toast("Данные обновлены");
 }
-  if (btn) { btn.textContent = "Обновить"; btn.disabled = false; }
-  if (manual) toast("Данные обновлены");
-}
+
 loadAll();
 </script>
 </body>
