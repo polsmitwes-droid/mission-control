@@ -1,14 +1,112 @@
 {
-  "updated_at": "2026-11-29 09:37 UTC",
-  "count": 1,
-  "html": "<b>Синтезатор M‑Vave FM‑1 и успех открытого кода</b> <a href=\"https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source\">источник</a> – статья описывает, как открытая разработка FM‑синтезатора M‑Vave FM‑1 ускорила его вывод на рынок и привлекла сообщество разработчиков.",
+  "updated_at": "2026-11-29 17:38 UTC",
+  "count": 18,
+  "html": "<b>Claude может внедрять бэкдоры в VLM через программирование в пространстве весов</b> – <a href=\"https://arxiv.org/abs/2611.27425\">источник</a>. Исследователи показали, как крупные языковые модели можно заставить выполнять скрытые действия, меняя их параметры без изменения кода.  \n\n<b>Google Antigravity ACP «custom‑agent» съедает в 4 раза больше квоты за токен</b> – <a href=\"https://github.com/google-antigravity/antigravity-cli/issues/1890\">источник</a>. При использовании кастомных агентов в API происходит неожиданный рост потребления токенов, что влияет на стоимость и планирование ресурсов.  \n\n<b>Переносимый пользовательский стек SCTP</b> – <a href=\"https://github.com/sctplab/usrsctp\">источник</a>. Открытый проект реализует протокол SCTP в пользовательском пространстве, упрощая интеграцию надёжных многопоточных соединений в микросервисах и IoT‑устройствах.  \n\n<b>Pots Money IBS‑эксплойт украл $5,71 млн USDT на BNB‑Chain</b> – <a href=\"https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитики обнаружили уязвимость в смарт‑контракте IBS, позволившую злоумышленникам вывести крупную сумму, что подчёркивает необходимость аудита DeFi‑протоколов.  \n\n<b>AI‑агенты уже перемещают деньги: кто несёт ответственность за ошибки?</b> – <a href=\"https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Статья рассматривает правовые и технические риски автоматических финансовых решений, предлагая подходы к контролю и аудиту AI‑систем.",
   "items": [
     {
-      "id": "64d8b890dc05ca24",
+      "id": "24a531ffa43d475a",
+      "source": "Habr Лучшее за сутки",
+      "title": "Почему шины самолета накачивают азотом (и нет, дело не в расширении)",
+      "link": "https://habr.com/ru/companies/selectel/articles/1112020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112020",
+      "desc": "<img src=\"https://habrastorage.org/extt/0c/62/4a/0c624ac1aa8d8ed575fb26211508cb93.jpg\" /><p>Каждая основная шина A320 рассчитана почти на 21 тонну. Это масса груженого грузовика, которую удерживает одно колесо самолета. Но держит такой вес, как ни странно, не резина, а газ внутри, причем обычно азот. Бытует мнение, что азот используется, потому что он меньше расширяется от нагрева, но физика с эти"
+    },
+    {
+      "id": "e83e3f33e3f554d7",
       "source": "Hacker News Official",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50629853\">Comments</a>"
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689903\">Comments</a>"
+    },
+    {
+      "id": "cbc812af99fb7b67",
+      "source": "Hacker News Official",
+      "title": "Your family should have a shared two-factor authentication code",
+      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50687538\">Comments</a>"
+    },
+    {
+      "id": "5e3b6c9f20fc1150",
+      "source": "Hacker News Official",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50686688\">Comments</a>"
+    },
+    {
+      "id": "7da6459a9ff57557",
+      "source": "Hacker News Official",
+      "title": "If you want failover to work well, use it often",
+      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689816\">Comments</a>"
+    },
+    {
+      "id": "6eef0180b3930edc",
+      "source": "Hacker News Official",
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50688934\">Comments</a>"
+    },
+    {
+      "id": "fdc1d65e32e35fca",
+      "source": "Hacker News Official",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://github.com/abedegno/borland-reborn",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50687448\">Comments</a>"
+    },
+    {
+      "id": "4950e643e6debc76",
+      "source": "Hacker News Official",
+      "title": "Google account banned due to Gemini usage",
+      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50687973\">Comments</a>"
+    },
+    {
+      "id": "b5db106ce6a31c5b",
+      "source": "Hacker News Official",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "link": "https://bbenchoff.com/pages/Salesforce.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689469\">Comments</a>"
+    },
+    {
+      "id": "7a18402e60a52703",
+      "source": "Hacker News Official",
+      "title": "An exhaustive review of design tool hover areas",
+      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50678242\">Comments</a>"
+    },
+    {
+      "id": "483bd90d112d6123",
+      "source": "Hacker News Official",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50665337\">Comments</a>"
+    },
+    {
+      "id": "a2b5c6d85ba519dd",
+      "source": "Hacker News Official",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689389\">Comments</a>"
+    },
+    {
+      "id": "3a0ad4ef1f555428",
+      "source": "Hacker News Official",
+      "title": "Disk Utility needs loving care and attention",
+      "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50678153\">Comments</a>"
+    },
+    {
+      "id": "6b8af9bc911e45b4",
+      "source": "Hacker News Official",
+      "title": "A portable SCTP userland stack",
+      "link": "https://github.com/sctplab/usrsctp",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689083\">Comments</a>"
+    },
+    {
+      "id": "8dcc9e9f44f4dd88",
+      "source": "Hacker News Official",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50686078\">Comments</a>"
     }
   ]
 }
