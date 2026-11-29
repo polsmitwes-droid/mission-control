@@ -1,112 +1,14 @@
 {
-  "updated_at": "2026-11-29 08:10 UTC",
-  "count": 16,
-  "html": "<b>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</b> – <a href=\"https://arxiv.org/abs/2609.37693\">источник</a>. Статья сравнивает точность и эффективность разных форматов чисел с плавающей точкой, показывая, почему низко‑прецизионные типы (INT8, FP4/6/8) становятся критичными для современных AI‑моделей.  \n\n<b>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</b> – <a href=\"http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\">источник</a>. Документ представляет арифметику Posit как более эффективную альтернативу IEEE‑754, обещая лучшую динамику и точность при меньшем числе бит – интерес для крипто‑инженеров, работающих с числовыми алгоритмами.  \n\n<b>Optimizing Rustc's next trait solver</b> – <a href=\"https://donsz.nl/blog/optimizing-rustcs-next-trait-solver\">источник</a>. В блоге описаны практические приёмы ускорения нового решателя трейтов в компиляторе Rust, что напрямую повышает скорость сборки и производительность больших кодовых баз.  \n\n<b>The Rise of Low Precision Floating Point</b> – <a href=\"https://arxiv.org/abs/2611.00301\">источник</a>. Обзор последних исследований по использованию низкопрецизионных форматов (FP8, FP4) в машинном обучении, включая рекомендации по их интеграции в существующие пайплайны.  \n\n<b>PocketBase has moved off GitHub</b> – <a href=\"https://github.com/pocketbase/pocketbase/issues/7872\">источник</a>. Сообщение о миграции популярного лёгкого бекенда для мобильных и веб‑приложений, важное для разработчиков, планирующих долгосрочную поддержку и самостоятельный хостинг.",
+  "updated_at": "2026-11-29 09:37 UTC",
+  "count": 1,
+  "html": "<b>Синтезатор M‑Vave FM‑1 и успех открытого кода</b> <a href=\"https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source\">источник</a> – статья описывает, как открытая разработка FM‑синтезатора M‑Vave FM‑1 ускорила его вывод на рынок и привлекла сообщество разработчиков.",
   "items": [
     {
-      "id": "17f879a229fd68f3",
-      "source": "Habr Лучшее за сутки",
-      "title": "Любите «Черное зеркало»? Выключайте, сейчас вам станет по‑настоящему страшно",
-      "link": "https://habr.com/ru/articles/1113448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113448",
-      "desc": "<img src=\"https://habrastorage.org/extt/37/28/c3/3728c3ee9c7702aac9aba5c71ba989b4.png\" /><p><em>Пишу, сам удивленный до глубины души.</em> Ну что, пока вы переживали, что нейросети отнимут у вас работу, они провернули трюк поинтереснее. Они монетизировали ваше одиночество, обанкротились и выставили ваши самые грязные тайны на торги. Официально, через Федеральный суд по делам о банкротстве в штате "
-    },
-    {
-      "id": "201a63deec069dc8",
-      "source": "Habr Лучшее за сутки",
-      "title": "Чиним атомные часы",
-      "link": "https://habr.com/ru/articles/1109974/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109974",
-      "desc": "<img src=\"https://habrastorage.org/extt/ea/37/c8/ea37c8e975c30340559c7bda8c0e85f3.png\" /><p>Так получилось, что какое-то время назад мой верный спутниковый эталон частоты <em>почему-то</em> перестал нормально работать. И ладно б просто терял сигнал, но GPS-спуфинг утаскивал его в неведомые дали по частоте. А мне надо настраивать всякое, и тогда я решил перейти на рубидий.</p><p>На алишечке еще про"
-    },
-    {
-      "id": "d170094a463a0b70",
+      "id": "64d8b890dc05ca24",
       "source": "Hacker News Official",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "link": "https://www.attentionshoppers.net/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50684400\">Comments</a>"
-    },
-    {
-      "id": "370eb9b882ae75ed",
-      "source": "Hacker News Official",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "link": "https://arxiv.org/abs/2609.37693",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50685643\">Comments</a>"
-    },
-    {
-      "id": "b35dab4454485eb6",
-      "source": "Hacker News Official",
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50685334\">Comments</a>"
-    },
-    {
-      "id": "b570f0511c0aa5eb",
-      "source": "Hacker News Official",
-      "title": "People who refuse to let their gadgets die",
-      "link": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50656350\">Comments</a>"
-    },
-    {
-      "id": "495c1e50cf81b3ab",
-      "source": "Hacker News Official",
-      "title": "The importance of understanding what the fuck is going on",
-      "link": "https://blog.jsbarretto.com/post/understanding",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50682381\">Comments</a>"
-    },
-    {
-      "id": "ff621d05c62cd3fa",
-      "source": "Hacker News Official",
-      "title": "Optimizing Rustc's next trait solver",
-      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50641990\">Comments</a>"
-    },
-    {
-      "id": "8434007ea830c4c0",
-      "source": "Hacker News Official",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50683972\">Comments</a>"
-    },
-    {
-      "id": "e03d97fc25a0e7e7",
-      "source": "Hacker News Official",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50681616\">Comments</a>"
-    },
-    {
-      "id": "76cb8a6d545b0cd1",
-      "source": "Hacker News Official",
-      "title": "PocketBase has moved off GitHub",
-      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50682659\">Comments</a>"
-    },
-    {
-      "id": "e85bddad496113ad",
-      "source": "Hacker News Official",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50681509\">Comments</a>"
-    },
-    {
-      "id": "ac8e7981f9960fb0",
-      "source": "Hacker News Official",
-      "title": "Guitar Hero, but for Hand Bells",
-      "link": "https://dingdonghero.com",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50646798\">Comments</a>"
-    },
-    {
-      "id": "4c34d3e22340b644",
-      "source": "Hacker News Official",
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "link": "https://github.com/petabyt/clanker-rkqemu",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50685105\">Comments</a>"
-    },
-    {
-      "id": "32a0ac881fec475f",
-      "source": "Hacker News Official",
-      "title": "The Rise of Low Precision Floating Point",
-      "link": "https://arxiv.org/abs/2611.00301",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50636799\">Comments</a>"
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50629853\">Comments</a>"
     }
   ]
 }
