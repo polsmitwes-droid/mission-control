@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-11-29 17:38 UTC",
-  "count": 18,
-  "html": "<b>Claude может внедрять бэкдоры в VLM через программирование в пространстве весов</b> – <a href=\"https://arxiv.org/abs/2611.27425\">источник</a>. Исследователи показали, как крупные языковые модели можно заставить выполнять скрытые действия, меняя их параметры без изменения кода.  \n\n<b>Google Antigravity ACP «custom‑agent» съедает в 4 раза больше квоты за токен</b> – <a href=\"https://github.com/google-antigravity/antigravity-cli/issues/1890\">источник</a>. При использовании кастомных агентов в API происходит неожиданный рост потребления токенов, что влияет на стоимость и планирование ресурсов.  \n\n<b>Переносимый пользовательский стек SCTP</b> – <a href=\"https://github.com/sctplab/usrsctp\">источник</a>. Открытый проект реализует протокол SCTP в пользовательском пространстве, упрощая интеграцию надёжных многопоточных соединений в микросервисах и IoT‑устройствах.  \n\n<b>Pots Money IBS‑эксплойт украл $5,71 млн USDT на BNB‑Chain</b> – <a href=\"https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитики обнаружили уязвимость в смарт‑контракте IBS, позволившую злоумышленникам вывести крупную сумму, что подчёркивает необходимость аудита DeFi‑протоколов.  \n\n<b>AI‑агенты уже перемещают деньги: кто несёт ответственность за ошибки?</b> – <a href=\"https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Статья рассматривает правовые и технические риски автоматических финансовых решений, предлагая подходы к контролю и аудиту AI‑систем.",
+  "updated_at": "2026-11-30 08:34 UTC",
+  "count": 17,
+  "html": "<b>Состояние аллокаторов Rust в 2026 г.: стабилизация</b> – <a href=\"https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/\">источник</a>. Статья описывает, как в Rust официально стабилизированы новые аллокаторы, что упрощает их использование в высокопроизводительных системах и блокчейн‑проектах.  \n\n<b>Post‑quantum шифрование: массовое внедрение</b> – <a href=\"https://radar.cloudflare.com/post-quantum\">источник</a>. Cloudflare раскрывает план перехода на пост‑квантовые алгоритмы и предоставляет практические рекомендации для разработчиков, работающих с криптографией.  \n\n<b>Самостоятельная фабрика разработки ПО</b> – <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\">источник</a>. Руководство по построению полностью self‑hosted CI/CD‑инфраструктуры, полезной для создания и поддержки децентрализованных приложений.  \n\n<b>Публично доступная база с 2 млрд учётных данных</b> – <a href=\"https://www.expressvpn.com/research/2billion-credentials-exposed\">источник</a>. Анализ масштабного утечки данных, показывающий риски плохой защиты учётных записей и важность применения сильных хеш‑функций и MFA.  \n\n<b>Буда: хакер получил доступ к 190 тыс. аккаунтов, угадав пароль</b> – <a href=\"https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Краткое расследование инцидента, подчёркивающее необходимость строгой политики паролей и двухфакторной аутентификации в криптовалютных сервисах.",
   "items": [
     {
-      "id": "24a531ffa43d475a",
+      "id": "0fb2a421a20cebd7",
       "source": "Habr Лучшее за сутки",
-      "title": "Почему шины самолета накачивают азотом (и нет, дело не в расширении)",
-      "link": "https://habr.com/ru/companies/selectel/articles/1112020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112020",
-      "desc": "<img src=\"https://habrastorage.org/extt/0c/62/4a/0c624ac1aa8d8ed575fb26211508cb93.jpg\" /><p>Каждая основная шина A320 рассчитана почти на 21 тонну. Это масса груженого грузовика, которую удерживает одно колесо самолета. Но держит такой вес, как ни странно, не резина, а газ внутри, причем обычно азот. Бытует мнение, что азот используется, потому что он меньше расширяется от нагрева, но физика с эти"
+      "title": "Ротор на службе в милиции: «секретный» двигатель «Жигулей»",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1110690/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110690",
+      "desc": "<img src=\"https://habrastorage.org/extt/2f/c5/51/2fc55125265c2f705bf0919b4a7a0b41.png\" /><p>Знаменитая «Волга» ГАЗ-23, та самая «догонялка» с мотором от «Чайки», до сих пор будоражит умы любителей конспирологии и техники для спецслужб. Если кто не знает, это мелкосерийная версия ГАЗ-21, сделанная специально для КГБ и развивающая куда более приличную скорость, нежели обычная «Волга».&nbsp;</p> <a h"
     },
     {
-      "id": "e83e3f33e3f554d7",
+      "id": "1cc5abe5ee615088",
       "source": "Hacker News Official",
-      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
-      "link": "https://arxiv.org/abs/2611.27425",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689903\">Comments</a>"
+      "title": "Sudoku's Hidden Rule",
+      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50695539\">Comments</a>"
     },
     {
-      "id": "cbc812af99fb7b67",
+      "id": "7b09cddc10cda0a7",
       "source": "Hacker News Official",
-      "title": "Your family should have a shared two-factor authentication code",
-      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50687538\">Comments</a>"
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676130\">Comments</a>"
     },
     {
-      "id": "5e3b6c9f20fc1150",
+      "id": "cc1729875938751b",
       "source": "Hacker News Official",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50686688\">Comments</a>"
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693649\">Comments</a>"
     },
     {
-      "id": "7da6459a9ff57557",
+      "id": "54b9728e14f4c5fc",
       "source": "Hacker News Official",
-      "title": "If you want failover to work well, use it often",
-      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689816\">Comments</a>"
+      "title": "Post-quantum encryption adoption",
+      "link": "https://radar.cloudflare.com/post-quantum",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693569\">Comments</a>"
     },
     {
-      "id": "6eef0180b3930edc",
+      "id": "00ff9d8540c24f0e",
       "source": "Hacker News Official",
-      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-      "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50688934\">Comments</a>"
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "link": "https://health.clevelandclinic.org/ozempic-babies",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693701\">Comments</a>"
     },
     {
-      "id": "fdc1d65e32e35fca",
+      "id": "36e74b384e5647cc",
       "source": "Hacker News Official",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "link": "https://github.com/abedegno/borland-reborn",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50687448\">Comments</a>"
+      "title": "Self-hosted software development factory",
+      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693617\">Comments</a>"
     },
     {
-      "id": "4950e643e6debc76",
+      "id": "446750fc695c8c2f",
       "source": "Hacker News Official",
-      "title": "Google account banned due to Gemini usage",
-      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50687973\">Comments</a>"
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693623\">Comments</a>"
     },
     {
-      "id": "b5db106ce6a31c5b",
+      "id": "ba80bc3d4f99fd33",
       "source": "Hacker News Official",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "link": "https://bbenchoff.com/pages/Salesforce.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689469\">Comments</a>"
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "link": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50673375\">Comments</a>"
     },
     {
-      "id": "7a18402e60a52703",
+      "id": "7a9742a2d62130aa",
       "source": "Hacker News Official",
-      "title": "An exhaustive review of design tool hover areas",
-      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50678242\">Comments</a>"
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50690043\">Comments</a>"
     },
     {
-      "id": "483bd90d112d6123",
+      "id": "8829fadd271a2e77",
       "source": "Hacker News Official",
-      "title": "The Math Behind Counter-Strike Surfing",
-      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50665337\">Comments</a>"
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50635246\">Comments</a>"
     },
     {
-      "id": "a2b5c6d85ba519dd",
+      "id": "5ce53e2da3ef14f0",
       "source": "Hacker News Official",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689389\">Comments</a>"
+      "title": "Banned from Google?",
+      "link": "https://bannedfromgoogle.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693315\">Comments</a>"
     },
     {
-      "id": "3a0ad4ef1f555428",
+      "id": "efec9a5ccc1e4243",
       "source": "Hacker News Official",
-      "title": "Disk Utility needs loving care and attention",
-      "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50678153\">Comments</a>"
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50694650\">Comments</a>"
     },
     {
-      "id": "6b8af9bc911e45b4",
+      "id": "20b64c8307836d0c",
       "source": "Hacker News Official",
-      "title": "A portable SCTP userland stack",
-      "link": "https://github.com/sctplab/usrsctp",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50689083\">Comments</a>"
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "link": "https://hyperties.org/machine/games/zork/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50673082\">Comments</a>"
     },
     {
-      "id": "8dcc9e9f44f4dd88",
-      "source": "Hacker News Official",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50686078\">Comments</a>"
+      "id": "e56f50c39bdc9bea",
+      "source": "Cointelegraph",
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg\" alt=\"Buda says hacker accessed 190K customers’ data by guessing a password\" class=\"type:primaryImage\"></p><p>The Latin American crypto exchange said customer funds and wallets were unaffected. </p>"
     }
   ]
 }
