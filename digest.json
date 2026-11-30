@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-11-30 08:34 UTC",
-  "count": 17,
-  "html": "<b>Состояние аллокаторов Rust в 2026 г.: стабилизация</b> – <a href=\"https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/\">источник</a>. Статья описывает, как в Rust официально стабилизированы новые аллокаторы, что упрощает их использование в высокопроизводительных системах и блокчейн‑проектах.  \n\n<b>Post‑quantum шифрование: массовое внедрение</b> – <a href=\"https://radar.cloudflare.com/post-quantum\">источник</a>. Cloudflare раскрывает план перехода на пост‑квантовые алгоритмы и предоставляет практические рекомендации для разработчиков, работающих с криптографией.  \n\n<b>Самостоятельная фабрика разработки ПО</b> – <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\">источник</a>. Руководство по построению полностью self‑hosted CI/CD‑инфраструктуры, полезной для создания и поддержки децентрализованных приложений.  \n\n<b>Публично доступная база с 2 млрд учётных данных</b> – <a href=\"https://www.expressvpn.com/research/2billion-credentials-exposed\">источник</a>. Анализ масштабного утечки данных, показывающий риски плохой защиты учётных записей и важность применения сильных хеш‑функций и MFA.  \n\n<b>Буда: хакер получил доступ к 190 тыс. аккаунтов, угадав пароль</b> – <a href=\"https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Краткое расследование инцидента, подчёркивающее необходимость строгой политики паролей и двухфакторной аутентификации в криптовалютных сервисах.",
+  "updated_at": "2026-11-30 17:57 UTC",
+  "count": 25,
+  "html": "<b>Я навайбкодил себе Photoshop. Проще и дружелюбнее, но с поддержкой PSD, слоёв, привычных инструментов и ИИ</b> – <a href=\"https://habr.com/ru/articles/1113726/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113726\">источник</a>. Автор представил свой фоторедактор PhotoPane, открытый проект с поддержкой формата PSD и встроенными ИИ‑функциями.  \n\n<b>Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini</b> – <a href=\"https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113662\">источник</a>. Новый LLM Inkling 2 Mini с 26,4 млрд параметров работает в четыре раза быстрее аналогов, полностью открытый под лицензией Apache 2.0.  \n\n<b>Nvdriver — чисто‑комнатный, открытый драйвер Nvidia GPU на Rust для ядра Linux</b> – <a href=\"https://github.com/QuixiAI/nvdriver\">источник</a>. Проект реализует полностью безопасный драйвер видеокарты Nvidia, написанный на Rust, и доступен под открытой лицензией.  \n\n<b>Open‑source, GPU‑first EM simulation and automated meshing for KiCad</b> – <a href=\"https://github.com/0xSufi/fieldforge\">источник</a>. FieldForge предоставляет высокопроизводительные электромагнитные симуляции и автоматическое построение сетки, оптимизированные под GPU и интегрируемые в KiCad.  \n\n<b>Compare AI models side by side in a spreadsheet format</b> – <a href=\"https://gentable.ai/\">источник</a>. Gentable позволяет сравнивать характеристики и метрики различных моделей ИИ в интерактивной таблице, упрощая выбор оптимального решения для разработки.",
   "items": [
     {
-      "id": "0fb2a421a20cebd7",
+      "id": "ff516da1639dc80a",
       "source": "Habr Лучшее за сутки",
-      "title": "Ротор на службе в милиции: «секретный» двигатель «Жигулей»",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1110690/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110690",
-      "desc": "<img src=\"https://habrastorage.org/extt/2f/c5/51/2fc55125265c2f705bf0919b4a7a0b41.png\" /><p>Знаменитая «Волга» ГАЗ-23, та самая «догонялка» с мотором от «Чайки», до сих пор будоражит умы любителей конспирологии и техники для спецслужб. Если кто не знает, это мелкосерийная версия ГАЗ-21, сделанная специально для КГБ и развивающая куда более приличную скорость, нежели обычная «Волга».&nbsp;</p> <a h"
+      "title": "Я навайбкодил себе Photoshop. Проще и дружелюбнее, но с поддержкой PSD, слоев, привычных инструментов и немножко ИИ",
+      "link": "https://habr.com/ru/articles/1113726/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113726",
+      "desc": "<img src=\"https://habrastorage.org/extt/99/ba/6f/99ba6fcfd628930e4dd54202e7ed8563.png\" /><p>Сразу скажу, что мой фоторедактор — это не замена Photoshop на 100% для всех и каждого, так как продукт Adobe давно уже превратился в огромный медиа-комбайн, который оброс кучей самостоятельных подсистем. <a href=\"https://photopane.net/\" rel=\"noopener nofollow\">PhotoPane</a> (так я назвал своё поделие) был "
     },
     {
-      "id": "1cc5abe5ee615088",
+      "id": "f8cfc1d86b658673",
+      "source": "Habr Лучшее за сутки",
+      "title": "Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini",
+      "link": "https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113662",
+      "desc": "<img src=\"https://habrastorage.org/extt/7b/b4/1b/7bb41b355d0ef2695385724e6a768b4e.jpg\" /><p>20&nbsp;ноября случилось то, из‑за чего я реально отложил все дела: Thinking Machines Lab, компания бывшего технического директора OpenAI Миры Мурати, выпустила <strong>Inkling 2&nbsp;Mini</strong>. Открытые веса, лицензия Apache 2.0, 26,4&nbsp;млрд параметров&nbsp;— и всё это помещается в <strong>MacBook с"
+    },
+    {
+      "id": "728284ae0143b31d",
+      "source": "Habr Лучшее за сутки",
+      "title": "[Перевод] Порта нет, а жильцы на нём есть",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1113044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113044",
+      "desc": "<img src=\"https://habrastorage.org/extt/25/f5/ee/25f5ee924ae16dea49569b22c93fd8ee.jpg\" /><p>Как мы знаем, порт 0 использовать не положено, поэтому туда обычно никто не смотрит. Ну а мы смеха ради взяли и подняли на нём IRC-сеть. Потом мне стало интересно — вдруг мы такие не одни — и я просканировал всё пространство IPv4. Оказалось, жизнь на этом порту прямо кипит, и некоторым нашим соседям там явн"
+    },
+    {
+      "id": "d4afb9e7ceab0894",
       "source": "Hacker News Official",
-      "title": "Sudoku's Hidden Rule",
-      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50695539\">Comments</a>"
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "link": "https://github.com/QuixiAI/nvdriver",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50698903\">Comments</a>"
     },
     {
-      "id": "7b09cddc10cda0a7",
+      "id": "a4d39acccb23486d",
       "source": "Hacker News Official",
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50676130\">Comments</a>"
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "link": "https://weights-as-code.pages.dev/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50699217\">Comments</a>"
     },
     {
-      "id": "cc1729875938751b",
+      "id": "6e076465e98516ff",
       "source": "Hacker News Official",
-      "title": "Claude and I found a dwarf planet candidate",
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693649\">Comments</a>"
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50701430\">Comments</a>"
     },
     {
-      "id": "54b9728e14f4c5fc",
+      "id": "ad568bb678795196",
       "source": "Hacker News Official",
-      "title": "Post-quantum encryption adoption",
-      "link": "https://radar.cloudflare.com/post-quantum",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693569\">Comments</a>"
+      "title": "Roc version 0.1.0, eight years in the making",
+      "link": "https://rtfeldman.com/roc-0.1.0",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50698834\">Comments</a>"
     },
     {
-      "id": "00ff9d8540c24f0e",
+      "id": "644303783aebc56a",
       "source": "Hacker News Official",
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "link": "https://health.clevelandclinic.org/ozempic-babies",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693701\">Comments</a>"
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50699391\">Comments</a>"
     },
     {
-      "id": "36e74b384e5647cc",
+      "id": "a88f25dae3b93114",
       "source": "Hacker News Official",
-      "title": "Self-hosted software development factory",
-      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693617\">Comments</a>"
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "link": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50699057\">Comments</a>"
     },
     {
-      "id": "446750fc695c8c2f",
+      "id": "15b7c8540eb7d862",
       "source": "Hacker News Official",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693623\">Comments</a>"
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50698797\">Comments</a>"
     },
     {
-      "id": "ba80bc3d4f99fd33",
+      "id": "bdba46125a120474",
       "source": "Hacker News Official",
-      "title": "Historic Great Lakes Bulker Departs for Boneyard",
-      "link": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50673375\">Comments</a>"
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "link": "https://gentable.ai/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50703208\">Comments</a>"
     },
     {
-      "id": "7a9742a2d62130aa",
+      "id": "0950dbdd45ad7c39",
       "source": "Hacker News Official",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50690043\">Comments</a>"
+      "title": "The TV Mahjong Game: Straight and to the Point",
+      "link": "https://nicole.express/2026/girlfriend-mode-activated.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50700773\">Comments</a>"
     },
     {
-      "id": "8829fadd271a2e77",
+      "id": "83b7c653f497b091",
       "source": "Hacker News Official",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50635246\">Comments</a>"
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50701050\">Comments</a>"
     },
     {
-      "id": "5ce53e2da3ef14f0",
+      "id": "b2d0499356c4f3c7",
       "source": "Hacker News Official",
-      "title": "Banned from Google?",
-      "link": "https://bannedfromgoogle.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50693315\">Comments</a>"
+      "title": "Artex, go hack yourself: How we got RCE in ARTEX",
+      "link": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50702913\">Comments</a>"
     },
     {
-      "id": "efec9a5ccc1e4243",
+      "id": "2210879ee56dddfa",
       "source": "Hacker News Official",
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50694650\">Comments</a>"
-    },
-    {
-      "id": "20b64c8307836d0c",
-      "source": "Hacker News Official",
-      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
-      "link": "https://hyperties.org/machine/games/zork/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50673082\">Comments</a>"
-    },
-    {
-      "id": "e56f50c39bdc9bea",
-      "source": "Cointelegraph",
-      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
-      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg\" alt=\"Buda says hacker accessed 190K customers’ data by guessing a password\" class=\"type:primaryImage\"></p><p>The Latin American crypto exchange said customer funds and wallets were unaffected. </p>"
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "link": "https://github.com/0xSufi/fieldforge",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50698780\">Comments</a>"
     }
   ]
 }
