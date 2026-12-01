@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-01 09:27 UTC",
-  "count": 26,
-  "html": "<b>C++ Needs to Catch Up, and Fast</b> – <a href=\"https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast\">источник</a> – статья о критических недочётах современного C++ и предложениях по ускорению его эволюции.  \n\n<b>Initial Assessment of Anthropic's Findings on Lattice Cryptography</b> – <a href=\"https://cirg.org/statements/1/\">источник</a> – независимый обзор новых результатов Anthropic в области решеточной криптографии и их практического влияния.  \n\n<b>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</b> – <a href=\"https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\">источник</a> – исследование квантовых алгоритмов, достигающих квазиполиномиальной сложности для решёток, важное для пост‑квантовой безопасности.  \n\n<b>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</b> – <a href=\"https://bel.belfortlabs.com/\">источник</a> – демонстрация полностью гомоморфно зашифрованного вывода крупной языковой модели, показывающая реальные скорости работы.  \n\n<b>Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant</b> – <a href=\"https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – аналитика по рискам хранения крупных сумм BTC в горячих кошельках и рекомендациям по улучшению инфраструктуры.",
+  "updated_at": "2026-12-01 18:49 UTC",
+  "count": 23,
+  "html": "<b>Advent of Code 2026</b> – <a href=\"https://adventofcode.com/2026\">источник</a>. Ежегодный набор сложных задач по программированию, идеален для оттачивания алгоритмических навыков и изучения новых языков.  \n\n<b>Ty 1.0: сверхбыстрый Python‑чекер типов и language server</b> – <a href=\"https://astral.sh/blog/ty-1.0\">источник</a>. Инструмент ускоряет статический анализ кода, предоставляя мгновенную проверку типов и автодополнение в реальном времени.  \n\n<b>Claude’s 5‑minute timer – 23 % вашего счёта за кодинг</b> – <a href=\"https://www.requesty.ai/blog/claude-5-minute-prompt-cache\">источник</a>. Статья раскрывает, как кэшировать короткие запросы к Claude, экономя до 23 % расходов на облачные модели.  \n\n<b>Blockstream researcher expects quantum‑safe Bitcoin proposal in 2027</b> – <a href=\"https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream\">источник</a>. Обзор разработки квантово‑устойчивого подписи SHRINCS+ и её потенциальной интеграции в протокол Bitcoin.  \n\n<b>ECB digital euro initiative draws interest from 130 institutions</b> – <a href=\"https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone\">источник</a>. Официальный план цифрового евро, включающий API‑интеграцию и сценарии использования, интересен разработчикам финансовых приложений.",
   "items": [
     {
-      "id": "cf8f3e03b5403948",
+      "id": "aefdf8f1a32a4dc6",
       "source": "Habr Лучшее за сутки",
-      "title": "Простые опыты с «цешкой»",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1112674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112674",
-      "desc": "<img src=\"https://habrastorage.org/extt/64/09/c5/6409c50402af67f63f06052dc65f0884.jpg\" /><p>Если у вас есть советский стрелочный электроизмерительный прибор с чувствительной головкой, предлагаю несколько простых и наглядных опытов, которые можно провести самостоятельно или с детьми. Опыты не потребуют больших трудозатрат и редких компонентов, а с большей частью из них можно справиться даже без пай"
+      "title": "Гидравлический абсурд в панельных многоэтажках: почему 9 из 10 радиаторов в России меняют вопреки физике и инструкциям",
+      "link": "https://habr.com/ru/articles/1114164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114164",
+      "desc": "<img src=\"https://habrastorage.org/extt/f8/7b/dc/f87bdc9978241773c238e7947207c84b.jpg\" /><p>Когда собственник новой или вторичной квартиры затевает ремонт, перед ним неизбежно встаёт вопрос замены радиаторов отопления. Логика большинства жильцов кажется железной: <em>«Зачем искать кого-то на стороне, если можно вызвать штатного слесаря из управляющей компании? Они этот дом обслуживают, стояки откл"
     },
     {
-      "id": "47de4afd6e2ea687",
+      "id": "d821daf926240172",
       "source": "Hacker News Official",
-      "title": "Pegasus spyware maker registers as a Canadian lobby",
-      "link": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50711540\">Comments</a>"
+      "title": "Advent of Code 2026",
+      "link": "https://adventofcode.com/2026",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50714945\">Comments</a>"
     },
     {
-      "id": "cffd466b68a8be74",
+      "id": "d7fc64141297a4b7",
       "source": "Hacker News Official",
-      "title": "C++ Needs to Catch Up, and Fast",
-      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50712143\">Comments</a>"
+      "title": "Claude's 5-minute timer is 23% of your coding bill",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717029\">Comments</a>"
     },
     {
-      "id": "e6ef8a218293403a",
+      "id": "76917a54d3997977",
       "source": "Hacker News Official",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "link": "https://cirg.org/statements/1/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50707834\">Comments</a>"
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "link": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50714812\">Comments</a>"
     },
     {
-      "id": "575b2a7012c773c1",
+      "id": "be91896f26e19473",
       "source": "Hacker News Official",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50707866\">Comments</a>"
+      "title": "Ty 1.0: an extremely fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717444\">Comments</a>"
     },
     {
-      "id": "c9098ac47ad21321",
+      "id": "551c14c19c8e27ad",
       "source": "Hacker News Official",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "link": "https://blog.cloudflare.com/open-clairic/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50710269\">Comments</a>"
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "link": "https://hugo0.com/micromorts",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50715275\">Comments</a>"
     },
     {
-      "id": "5f19a01659d1b194",
+      "id": "7f799b54f29e93be",
       "source": "Hacker News Official",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50709211\">Comments</a>"
+      "title": "Michael Caine has died",
+      "link": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718464\">Comments</a>"
     },
     {
-      "id": "bb047c710046aaa9",
+      "id": "b053f62a8e79ed7f",
       "source": "Hacker News Official",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50707904\">Comments</a>"
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716345\">Comments</a>"
     },
     {
-      "id": "7823fede14c0f4a5",
+      "id": "055d22012f22f68e",
       "source": "Hacker News Official",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "link": "https://www.crowdgpt.net/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50705136\">Comments</a>"
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717614\">Comments</a>"
     },
     {
-      "id": "36851f2d40cfce22",
+      "id": "6065a881a06355cd",
       "source": "Hacker News Official",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "link": "https://adventofpuzzles.io/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50708657\">Comments</a>"
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718410\">Comments</a>"
     },
     {
-      "id": "c6785fa13be97c03",
+      "id": "24778b3544eeb3f9",
       "source": "Hacker News Official",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "link": "https://usb2shell.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50706614\">Comments</a>"
+      "title": "Cryptopocalypse",
+      "link": "https://www.argmin.net/p/cryptopocalypse",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716305\">Comments</a>"
     },
     {
-      "id": "669e1fd1f1e48ab6",
+      "id": "d146c06265a80093",
       "source": "Hacker News Official",
-      "title": "Bob's Company",
-      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50712373\">Comments</a>"
+      "title": "Goals don't work. Rely on your values",
+      "link": "https://adam.ci/train/goals-do-not-work/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50713342\">Comments</a>"
     },
     {
-      "id": "7137582ce07d7867",
+      "id": "60f788cbbf5b3615",
       "source": "Hacker News Official",
-      "title": "We Must Pace the Frontier, Part 2",
-      "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50699609\">Comments</a>"
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50681678\">Comments</a>"
     },
     {
-      "id": "447d63c2a35d59e1",
+      "id": "fa1208bfa03f5e19",
       "source": "Hacker News Official",
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "link": "https://github.com/Th0rgal/satmux",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50686422\">Comments</a>"
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "link": "https://draftmux.raine.dev/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50713581\">Comments</a>"
     },
     {
-      "id": "5bdab5e98c1f9a8e",
-      "source": "Hacker News Official",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "link": "https://bel.belfortlabs.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50707490\">Comments</a>"
+      "id": "8a649508aab42970",
+      "source": "Cointelegraph",
+      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png\" alt=\"Nvidia CEO faces closed-door congressional panel over China security concerns\" class=\"type:primaryImage\"></p><p>Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive info"
     }
   ]
 }
