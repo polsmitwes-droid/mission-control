@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-02 09:27 UTC",
+  "updated_at": "2026-12-02 18:48 UTC",
   "count": 22,
-  "html": "<b>TinyGo 0.45.0 – новые возможности для микроконтроллеров</b> <a href=\"https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\">источник</a> – релиз добавил поддержку ARM‑Cortex‑M33, улучшил генерацию кода и ввёл новые оптимизации для работы с WebAssembly.  \n\n<b>Amazon Ergo – быстрый и недорогой open‑weights модель</b> <a href=\"https://www.aboutamazon.com/amazon-ergo\">источник</a> – Amazon объявила о запуске модели‑фронтира с открытыми весами, ориентированной на масштабируемые генеративные задачи и доступной для интеграции в крипто‑приложения.  \n\n<b>CellGemma – модель для ускорения разработки онкологических препаратов</b> <a href=\"https://deepmind.google/models/gemma/cellgemma/\">источник</a> – открытая модель DeepMind, позволяющая быстро предсказывать реакцию клеток на лекарственные соединения, что может быть полезно при построении биокриптографических протоколов.  \n\n<b>Bitcoin ETF outflow streak near record – держатели теряют 25 %</b> <a href=\"https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – за 10 торговых дней из спотовых Bitcoin‑ETF ушло $4,18 млрд, что свидетельствует о растущей волатильности и рисках для инвесторов в крипто‑активы.  \n\n<b>Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date</b> <a href=\"https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – глава Федерального резерва предостерегает, что регулятивные нормы для стейблкоинов могут не успеть к старту GENIUS Act, что создаёт неопределённость для разработчиков криптопротоколов.",
+  "html": "<b>NSA советует немедленно перейти к постквантовой криптографии</b> – <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">источник</a>. NSA объявила, что правительственные и критически важные системы должны начать миграцию на алгоритмы, устойчивые к квантовым атакам, уже в ближайший год.  \n\n<b>DeepMind: поиск более быстрых квантовых алгоритмов с помощью агентов и формальной верификации</b> – <a href=\"https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/\">источник</a>. Исследователи используют машинное обучение и формальные методы для автоматического создания и проверки квантовых алгоритмов, ускоряя их поиск в разы.  \n\n<b>Fireblocks заявляет о 95 % сокращении затрат на квантово‑безопасные вычисления Bitcoin</b> – <a href=\"https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Новая схема постквантовых подписей от Fireblocks обещает сделать защиту Bitcoin от будущих квантовых угроз экономически эффективной.  \n\n<b>Nvidia и SpaceX планируют запускать дата‑центры в космосе</b> – <a href=\"https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880\">источник</a>. Партнёрство открывает возможность размещения GPU‑массивов в орбитальных платформах, что может радикально снизить задержки для глобальных вычислительных задач.  \n\n<b>Show HN: Warpspec – проверка моделей TLA+ на GPU, ускорение в 4 600×</b> – <a href=\"https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/\">источник</a>. Инструмент переносит проверку моделей TLA+ на графические процессоры, позволяя инженерам проверять сложные распределённые системы за секунды вместо часов.",
   "items": [
     {
-      "id": "3bb823dc447dc370",
-      "source": "Habr Лучшее за сутки",
-      "title": "Как немножко обмануть физику",
-      "link": "https://habr.com/ru/articles/1113386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113386",
-      "desc": "<img src=\"https://habrastorage.org/extt/4f/5c/ba/4f5cba018024ee404f5c79c58ae06083.gif\" /><p>В 1994 году в X-COM можно было разрушить стену здания, поджечь его содержимое и дождаться, пока дым закроет обзор сидящим внутри инопланетянам, я наиграл в первый и второй икскомы много часов и каждый раз удивлялся проработке поведения разных объектов, игра может удивить и сейчас. В 2006 году мне попалась н"
-    },
-    {
-      "id": "96fba965dd9d1806",
+      "id": "7a6ada97debcfda0",
       "source": "Hacker News Official",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "link": "https://deepmind.google/models/gemma/cellgemma/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50726701\">Comments</a>"
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50730738\">Comments</a>"
     },
     {
-      "id": "0cc8ad6c16bce674",
+      "id": "931bd5b229cb4e85",
       "source": "Hacker News Official",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "link": "https://www.aboutamazon.com/amazon-ergo",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718402\">Comments</a>"
+      "title": "Laravel Go",
+      "link": "https://github.com/laravel/go",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50733083\">Comments</a>"
     },
     {
-      "id": "0a21c9c08ca7a2be",
+      "id": "8ff195f91ea55351",
       "source": "Hacker News Official",
-      "title": "TinyGo 0.45.0",
-      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50724771\">Comments</a>"
+      "title": "The end of freelance web development",
+      "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50732864\">Comments</a>"
     },
     {
-      "id": "8b57b4c419012bd5",
+      "id": "7e79d897099d6708",
       "source": "Hacker News Official",
-      "title": "Paprika Powers This Village in Serbia",
-      "link": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50690049\">Comments</a>"
+      "title": "Subminute CI",
+      "link": "https://engineering.moab.com/posts/subminute-ci/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50732761\">Comments</a>"
     },
     {
-      "id": "dd05f6b63cb65485",
+      "id": "87e38cf4d0402398",
       "source": "Hacker News Official",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50724017\">Comments</a>"
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50716606",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716606\">Comments</a>"
     },
     {
-      "id": "4a0fd1ab16939d32",
+      "id": "3ffa5c39e01e3431",
       "source": "Hacker News Official",
-      "title": "OpenMono: The open-source mono font",
-      "link": "https://openmono.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50724381\">Comments</a>"
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50731215\">Comments</a>"
     },
     {
-      "id": "432975d7456619ee",
+      "id": "d67d6b0ca268bc53",
       "source": "Hacker News Official",
-      "title": "Advent of Code 2026",
-      "link": "https://adventofcode.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50698717\">Comments</a>"
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50730556\">Comments</a>"
     },
     {
-      "id": "dc9d7d7d87864370",
+      "id": "25cf5d63fa25d1d6",
       "source": "Hacker News Official",
-      "title": "Minimal dark mode styles for Hacker News",
-      "link": "https://antonz.org/hn-dark-mode/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50726147\">Comments</a>"
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50733552\">Comments</a>"
     },
     {
-      "id": "31c70c8ab4a2f4dc",
+      "id": "ebefef5f4d1fb6e5",
       "source": "Hacker News Official",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50720734\">Comments</a>"
+      "title": "Don't Trust People Who Talk Like This",
+      "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50728302\">Comments</a>"
     },
     {
-      "id": "da1cd117d2aa9edd",
+      "id": "f0a76ef2a4653a8a",
       "source": "Hacker News Official",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718594\">Comments</a>"
+      "title": "Kagi Us-East4 Outage",
+      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50733106\">Comments</a>"
     },
     {
-      "id": "8b5e5c90fed6a947",
+      "id": "38ca70a32f341e1d",
       "source": "Hacker News Official",
-      "title": "ATProto's private data protocol is now in beta",
-      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50719485\">Comments</a>"
+      "title": "Friends don't let friends build search on object stores",
+      "link": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50728913\">Comments</a>"
     },
     {
-      "id": "1d0c57fa6cfc5de8",
+      "id": "1859185c3184bd10",
       "source": "Hacker News Official",
-      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
-      "link": "https://www.microcontroland.org/en/projet.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50721509\">Comments</a>"
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "link": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50730725\">Comments</a>"
     },
     {
-      "id": "5f194cb66543cefd",
+      "id": "e6eeac4e89d776f6",
       "source": "Hacker News Official",
-      "title": "Writing a primitive Forth in JavaScript (2024)",
-      "link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50721507\">Comments</a>"
+      "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50732321\">Comments</a>"
     },
     {
-      "id": "6e864c2eaeef5012",
+      "id": "e733286d735c3ab5",
       "source": "Cointelegraph",
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg\" alt=\"Bitcoin ETF outflow streak nears record as holders face 25% losses\" class=\"type:primaryImage\"></p><p>US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Gl"
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ90NM5VMVPP2RS3Z5411X/paper-airplane-generic-tokens.png\" alt=\"Frozen USD1 from Binance hack returned to exchange\" class=\"type:primaryImage\"></p><p>Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to "
+    },
+    {
+      "id": "b6c6c7bf90ce8888",
+      "source": "Cointelegraph",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp\" alt=\"Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks\" class=\"type:primaryImage\"></p><p>Bitcoin fell to intraday low of $59,165 as"
     }
   ]
 }
