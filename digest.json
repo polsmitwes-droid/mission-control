@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-01 18:49 UTC",
-  "count": 23,
-  "html": "<b>Advent of Code 2026</b> – <a href=\"https://adventofcode.com/2026\">источник</a>. Ежегодный набор сложных задач по программированию, идеален для оттачивания алгоритмических навыков и изучения новых языков.  \n\n<b>Ty 1.0: сверхбыстрый Python‑чекер типов и language server</b> – <a href=\"https://astral.sh/blog/ty-1.0\">источник</a>. Инструмент ускоряет статический анализ кода, предоставляя мгновенную проверку типов и автодополнение в реальном времени.  \n\n<b>Claude’s 5‑minute timer – 23 % вашего счёта за кодинг</b> – <a href=\"https://www.requesty.ai/blog/claude-5-minute-prompt-cache\">источник</a>. Статья раскрывает, как кэшировать короткие запросы к Claude, экономя до 23 % расходов на облачные модели.  \n\n<b>Blockstream researcher expects quantum‑safe Bitcoin proposal in 2027</b> – <a href=\"https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream\">источник</a>. Обзор разработки квантово‑устойчивого подписи SHRINCS+ и её потенциальной интеграции в протокол Bitcoin.  \n\n<b>ECB digital euro initiative draws interest from 130 institutions</b> – <a href=\"https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone\">источник</a>. Официальный план цифрового евро, включающий API‑интеграцию и сценарии использования, интересен разработчикам финансовых приложений.",
+  "updated_at": "2026-12-02 09:27 UTC",
+  "count": 22,
+  "html": "<b>TinyGo 0.45.0 – новые возможности для микроконтроллеров</b> <a href=\"https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\">источник</a> – релиз добавил поддержку ARM‑Cortex‑M33, улучшил генерацию кода и ввёл новые оптимизации для работы с WebAssembly.  \n\n<b>Amazon Ergo – быстрый и недорогой open‑weights модель</b> <a href=\"https://www.aboutamazon.com/amazon-ergo\">источник</a> – Amazon объявила о запуске модели‑фронтира с открытыми весами, ориентированной на масштабируемые генеративные задачи и доступной для интеграции в крипто‑приложения.  \n\n<b>CellGemma – модель для ускорения разработки онкологических препаратов</b> <a href=\"https://deepmind.google/models/gemma/cellgemma/\">источник</a> – открытая модель DeepMind, позволяющая быстро предсказывать реакцию клеток на лекарственные соединения, что может быть полезно при построении биокриптографических протоколов.  \n\n<b>Bitcoin ETF outflow streak near record – держатели теряют 25 %</b> <a href=\"https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – за 10 торговых дней из спотовых Bitcoin‑ETF ушло $4,18 млрд, что свидетельствует о растущей волатильности и рисках для инвесторов в крипто‑активы.  \n\n<b>Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date</b> <a href=\"https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – глава Федерального резерва предостерегает, что регулятивные нормы для стейблкоинов могут не успеть к старту GENIUS Act, что создаёт неопределённость для разработчиков криптопротоколов.",
   "items": [
     {
-      "id": "aefdf8f1a32a4dc6",
+      "id": "3bb823dc447dc370",
       "source": "Habr Лучшее за сутки",
-      "title": "Гидравлический абсурд в панельных многоэтажках: почему 9 из 10 радиаторов в России меняют вопреки физике и инструкциям",
-      "link": "https://habr.com/ru/articles/1114164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114164",
-      "desc": "<img src=\"https://habrastorage.org/extt/f8/7b/dc/f87bdc9978241773c238e7947207c84b.jpg\" /><p>Когда собственник новой или вторичной квартиры затевает ремонт, перед ним неизбежно встаёт вопрос замены радиаторов отопления. Логика большинства жильцов кажется железной: <em>«Зачем искать кого-то на стороне, если можно вызвать штатного слесаря из управляющей компании? Они этот дом обслуживают, стояки откл"
+      "title": "Как немножко обмануть физику",
+      "link": "https://habr.com/ru/articles/1113386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113386",
+      "desc": "<img src=\"https://habrastorage.org/extt/4f/5c/ba/4f5cba018024ee404f5c79c58ae06083.gif\" /><p>В 1994 году в X-COM можно было разрушить стену здания, поджечь его содержимое и дождаться, пока дым закроет обзор сидящим внутри инопланетянам, я наиграл в первый и второй икскомы много часов и каждый раз удивлялся проработке поведения разных объектов, игра может удивить и сейчас. В 2006 году мне попалась н"
     },
     {
-      "id": "d821daf926240172",
+      "id": "96fba965dd9d1806",
+      "source": "Hacker News Official",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "link": "https://deepmind.google/models/gemma/cellgemma/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50726701\">Comments</a>"
+    },
+    {
+      "id": "0cc8ad6c16bce674",
+      "source": "Hacker News Official",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718402\">Comments</a>"
+    },
+    {
+      "id": "0a21c9c08ca7a2be",
+      "source": "Hacker News Official",
+      "title": "TinyGo 0.45.0",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50724771\">Comments</a>"
+    },
+    {
+      "id": "8b57b4c419012bd5",
+      "source": "Hacker News Official",
+      "title": "Paprika Powers This Village in Serbia",
+      "link": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50690049\">Comments</a>"
+    },
+    {
+      "id": "dd05f6b63cb65485",
+      "source": "Hacker News Official",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50724017\">Comments</a>"
+    },
+    {
+      "id": "4a0fd1ab16939d32",
+      "source": "Hacker News Official",
+      "title": "OpenMono: The open-source mono font",
+      "link": "https://openmono.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50724381\">Comments</a>"
+    },
+    {
+      "id": "432975d7456619ee",
       "source": "Hacker News Official",
       "title": "Advent of Code 2026",
-      "link": "https://adventofcode.com/2026",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50714945\">Comments</a>"
+      "link": "https://adventofcode.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50698717\">Comments</a>"
     },
     {
-      "id": "d7fc64141297a4b7",
+      "id": "dc9d7d7d87864370",
       "source": "Hacker News Official",
-      "title": "Claude's 5-minute timer is 23% of your coding bill",
-      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717029\">Comments</a>"
+      "title": "Minimal dark mode styles for Hacker News",
+      "link": "https://antonz.org/hn-dark-mode/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50726147\">Comments</a>"
     },
     {
-      "id": "76917a54d3997977",
+      "id": "31c70c8ab4a2f4dc",
       "source": "Hacker News Official",
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "link": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50714812\">Comments</a>"
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50720734\">Comments</a>"
     },
     {
-      "id": "be91896f26e19473",
+      "id": "da1cd117d2aa9edd",
       "source": "Hacker News Official",
-      "title": "Ty 1.0: an extremely fast Python type checker and language server",
-      "link": "https://astral.sh/blog/ty-1.0",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717444\">Comments</a>"
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718594\">Comments</a>"
     },
     {
-      "id": "551c14c19c8e27ad",
+      "id": "8b5e5c90fed6a947",
       "source": "Hacker News Official",
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "link": "https://hugo0.com/micromorts",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50715275\">Comments</a>"
+      "title": "ATProto's private data protocol is now in beta",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50719485\">Comments</a>"
     },
     {
-      "id": "7f799b54f29e93be",
+      "id": "1d0c57fa6cfc5de8",
       "source": "Hacker News Official",
-      "title": "Michael Caine has died",
-      "link": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718464\">Comments</a>"
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "link": "https://www.microcontroland.org/en/projet.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50721509\">Comments</a>"
     },
     {
-      "id": "b053f62a8e79ed7f",
+      "id": "5f194cb66543cefd",
       "source": "Hacker News Official",
-      "title": "Anthropic suspended us in the most critical time of the year",
-      "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716345\">Comments</a>"
+      "title": "Writing a primitive Forth in JavaScript (2024)",
+      "link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50721507\">Comments</a>"
     },
     {
-      "id": "055d22012f22f68e",
-      "source": "Hacker News Official",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717614\">Comments</a>"
-    },
-    {
-      "id": "6065a881a06355cd",
-      "source": "Hacker News Official",
-      "title": "Amazon releases its first open-weight model, Ergo",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50718410\">Comments</a>"
-    },
-    {
-      "id": "24778b3544eeb3f9",
-      "source": "Hacker News Official",
-      "title": "Cryptopocalypse",
-      "link": "https://www.argmin.net/p/cryptopocalypse",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716305\">Comments</a>"
-    },
-    {
-      "id": "d146c06265a80093",
-      "source": "Hacker News Official",
-      "title": "Goals don't work. Rely on your values",
-      "link": "https://adam.ci/train/goals-do-not-work/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50713342\">Comments</a>"
-    },
-    {
-      "id": "60f788cbbf5b3615",
-      "source": "Hacker News Official",
-      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50681678\">Comments</a>"
-    },
-    {
-      "id": "fa1208bfa03f5e19",
-      "source": "Hacker News Official",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "link": "https://draftmux.raine.dev/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50713581\">Comments</a>"
-    },
-    {
-      "id": "8a649508aab42970",
+      "id": "6e864c2eaeef5012",
       "source": "Cointelegraph",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png\" alt=\"Nvidia CEO faces closed-door congressional panel over China security concerns\" class=\"type:primaryImage\"></p><p>Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive info"
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg\" alt=\"Bitcoin ETF outflow streak nears record as holders face 25% losses\" class=\"type:primaryImage\"></p><p>US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Gl"
     }
   ]
 }
