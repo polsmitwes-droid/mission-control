@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-04 08:27 UTC",
-  "count": 21,
-  "html": "<b>LLM для всех, даром: мощи RTX 3080 хватит на 1,5T‑модель — и чем это грозит ИИ‑гигантам</b> <a href=\"https://habr.com/ru/companies/ruvds/articles/1115494/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115494\">источник</a> — показано, как современные видеокарты могут запускать модели до 1,5 трлн параметров и почему это ставит под угрозу крупные AI‑компании.  \n\n<b>Keeping HTTPS Connections Safe in Chrome</b> <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">источник</a> — Google описывает новые механизмы защиты TLS‑соединений в Chrome, важные для безопасной разработки веб‑приложений.  \n\n<b>Memtest86 v9.10 adds NUMA support for multi‑socket servers</b> <a href=\"https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10\">источник</a> — релиз, добавляющий поддержку NUMA, что упрощает диагностику памяти в современных серверных системах.  \n\n<b>Ethereum’s next post‑quantum test puts 65,536 validators on the clock</b> <a href=\"https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> — планируемый тест сети, оценивающий готовность Ethereum к пост‑квантовым угрозам, критично для крипто‑инженеров.  \n\n<b>Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing</b> <a href=\"https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> — Coinbase ускоряет внедрение квантово‑устойчивых решений, сигнализируя о необходимости обновления криптографических протоколов.",
+  "updated_at": "2026-12-04 17:54 UTC",
+  "count": 25,
+  "html": "<b>Секретный рецепт крабсбургера: AES под особым соусом в RTL87xx</b> – <a href=\"https://habr.com/ru/companies/pt/articles/1097392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1097392\">Habr</a>. Описание методов извлечения и дешифрования прошивки микроконтроллеров RTL87xx, полезно для анализа защищённых устройств.  \n\n<b>Did AI rediscover a cryptographic attack NSA had known since 2015?</b> – <a href=\"https://an.dywa.ng/ecc.html\">Hacker News</a>. Обзор того, как современные модели ИИ смогли автоматически найти уязвимость в эллиптической криптографии, известную NSA более пяти лет.  \n\n<b>I pen plotted secp256k1 (Bitcoin's elliptic curve)</b> – <a href=\"https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve\">Hacker News</a>. Подробный визуальный анализ кривой secp256k1, раскрывающий её свойства и потенциальные слабости для разработчиков блокчейнов.  \n\n<b>Wax: A User‑Friendly Syntax for WebAssembly</b> – <a href=\"https://tarides.com/blog/2026-11-26-wax/\">Hacker News</a>. Представлен новый язык‑надстройка, упрощающая написание и интеграцию WebAssembly‑модулей, что ускорит разработку высокопроизводительных крипто‑приложений.  \n\n<b>Got PQC?</b> – <a href=\"https://www.gotpqc.com\">Hacker News</a>. Сборник ресурсов и практических рекомендаций по переходу к постквантовым криптографическим алгоритмам для современных систем.",
   "items": [
     {
-      "id": "82ace771606a1f65",
+      "id": "d70a4e44b46cca6f",
       "source": "Habr Лучшее за сутки",
-      "title": "Студенты жалуются: трудно найти работу после вуза. Как это выглядит с другой стороны в декабре 2026 года",
-      "link": "https://habr.com/ru/articles/1115664/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115664",
-      "desc": "<img src=\"https://habrastorage.org/extt/94/02/08/94020868a917931860f257c2e3ff17c6.png\" /><p>Каждый декабрь мне начинают стучаться на почту и в LinkedIn студенты, которые хотят получить рекомендацию для практики. Два года назад, в декабре 2024, я предлагал им решить задачку. Они почти поголовно сваливали задачку на ИИ, но ИИ не мог решить задачку правильно. До некоторых студентов доходило, что нужн"
+      "title": "Секретный рецепт крабсбургера: AES под особым соусом в RTL87xx",
+      "link": "https://habr.com/ru/companies/pt/articles/1097392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1097392",
+      "desc": "<img src=\"https://habrastorage.org/extt/a2/4c/db/a24cdb3b6933f1f6927dac5ed54c53a5.jpg\" /><p>Представьте ситуацию&nbsp;— у&nbsp;вас есть устройство и <u>все</u> данные, что&nbsp;только можно из&nbsp;него получить&nbsp;— прошивка (естественно, зашифрованная), <a href=\"https://habr.com/ru/companies/pt/articles/1085602/\">код ROM</a>, что&nbsp;эту прошивку загружает, <a href=\"https://habr.com/ru/compan"
     },
     {
-      "id": "af85e885ef84b4b3",
-      "source": "Habr Лучшее за сутки",
-      "title": "LLM для всех, даром: мощи RTX 3080 хватит на 1,5T-модель — и чем это грозит ИИ-гигантам",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1115494/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115494",
-      "desc": "<img src=\"https://habrastorage.org/extt/44/19/d2/4419d2e2bb497059a971a4b5eb89ea8d.jpg\" /><p>Почему при генерации текста видеокарта 2020 года почти всё время простаивает в ожидании данных? Давайте посчитаем реальный потолок RTX 3080 при «бесконечной» скорости памяти для моделей от 8B до 1,5 триллиона параметров. Заодно посмотрим, откуда взялся острый дефицит оперативной памяти и как алгоритмы сжати"
-    },
-    {
-      "id": "07b14f46c8aa1a89",
-      "source": "Habr Лучшее за сутки",
-      "title": "«Бюро 1440»: состоялся третий пакетный запуск космических аппаратов низкоорбитальной группировки «Рассвет»",
-      "link": "https://habr.com/ru/articles/1115424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115424",
-      "desc": "<img src=\"https://habrastorage.org/extt/12/63/f5/1263f5b92f6ff51706d46862deb592cc.jpg\" /><p>Российская аэрокосмическая компания «Бюро 1440» (занимается разработкой низкоорбитальной спутниковой группировки и планирует предоставление услуг широкополосной передачи данных с&nbsp;глобальным покрытием, входит в «ИКС Холдинг») <a href=\"https://t.me/bureau_1440/197\" rel=\"noopener nofollow\">провела</a> тре"
-    },
-    {
-      "id": "e5f2440055eca3d2",
+      "id": "98356b0beb3c783e",
       "source": "Hacker News Official",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50756729\">Comments</a>"
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762585\">Comments</a>"
     },
     {
-      "id": "ba6e84b552ffe317",
+      "id": "003d659a673a4192",
       "source": "Hacker News Official",
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50757517\">Comments</a>"
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762368\">Comments</a>"
     },
     {
-      "id": "c4fd98e6fce10a34",
+      "id": "6750c7927389e4f5",
       "source": "Hacker News Official",
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50756380\">Comments</a>"
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50763308\">Comments</a>"
     },
     {
-      "id": "7e2258c27f963b23",
+      "id": "c9df8b9552bf0f63",
       "source": "Hacker News Official",
-      "title": "I quit big tech to build with AI",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50754860\">Comments</a>"
+      "title": "Icewind Dale",
+      "link": "https://www.filfre.net/2026/12/icewind-dale/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50763626\">Comments</a>"
     },
     {
-      "id": "196b6404b6a438dd",
+      "id": "b4f4023fc4fa2c82",
       "source": "Hacker News Official",
-      "title": "Future of Software Is Open Source",
-      "link": "https://bexx.io/post/future-of-software-is-open-source/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50757204\">Comments</a>"
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "link": "https://tarides.com/blog/2026-11-26-wax/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50761885\">Comments</a>"
     },
     {
-      "id": "23975f90e8151bd7",
+      "id": "493b441875d45f21",
       "source": "Hacker News Official",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50751970\">Comments</a>"
+      "title": "Got PQC?",
+      "link": "https://www.gotpqc.com",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50759568\">Comments</a>"
     },
     {
-      "id": "479aad624a0c9377",
+      "id": "e339a42aa0d02a8c",
       "source": "Hacker News Official",
-      "title": "Qwen4-35B-A3B",
-      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50755448\">Comments</a>"
+      "title": "HN Jobs Trends",
+      "link": "https://hnjobs.mathieularose.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762554\">Comments</a>"
     },
     {
-      "id": "a94fb36c5136298b",
+      "id": "8353aa64d63f60dc",
       "source": "Hacker News Official",
-      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
-      "link": "https://github.com/adriantips/boltossource",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50741720\">Comments</a>"
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50758376\">Comments</a>"
     },
     {
-      "id": "da2314aaae5d5f43",
-      "source": "Cointelegraph",
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg\" alt=\"Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings\" class=\"type:primaryImage\"></p><p>Metaplanet still aims to hold 210,0"
+      "id": "9b1494fde5c4d1ea",
+      "source": "Hacker News Official",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50760520\">Comments</a>"
     },
     {
-      "id": "8a883a5e5b96ec2f",
-      "source": "Cointelegraph",
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg\" alt=\"Ethereum’s next post-quantum test puts 65,536 validators on the clock\" class=\"type:primaryImage\"></p><p>Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process v"
+      "id": "8af16a09603a5252",
+      "source": "Hacker News Official",
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "link": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50746915\">Comments</a>"
     },
     {
-      "id": "a770edfe1a2ebe76",
-      "source": "Cointelegraph",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg\" alt=\"Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’\" class=\"type:primaryImage\"></p><p>Chainalysis says the transfers represent the largest mov"
+      "id": "f303c6ece0a541bc",
+      "source": "Hacker News Official",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50759957\">Comments</a>"
     },
     {
-      "id": "bb5fa7c8d9484b0a",
-      "source": "Cointelegraph",
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg\" alt=\"Trump signs law making data centers pay their own grid costs\" class=\"type:primaryImage\"></p><p>The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of "
+      "id": "577d91c08063c6e7",
+      "source": "Hacker News Official",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762625\">Comments</a>"
+    },
+    {
+      "id": "2520017ce5d2915b",
+      "source": "Hacker News Official",
+      "title": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50758542\">Comments</a>"
+    },
+    {
+      "id": "4511ddf7ad702aac",
+      "source": "Hacker News Official",
+      "title": "The spectrum between coding and vibe coding",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50763084\">Comments</a>"
     }
   ]
 }
