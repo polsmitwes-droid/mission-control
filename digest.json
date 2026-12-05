@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-05 08:14 UTC",
-  "count": 22,
-  "html": "<b>Что сломалось, когда я включил пост‑квантовую криптографию в Git и SSH</b> – <a href=\"https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\">источник</a>. Автор делится реальными проблемами совместимости и решениями при переходе на PQC‑алгоритмы в популярных инструментах разработки.  \n\n<b>Как найти и обновить SSH‑ и PGP‑ключи, используя P‑256, ED25519 и Curve25519</b> – <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">источник</a>. Практический гайд по аудиту существующих ключей и миграции на более безопасные эллиптические кривые.  \n\n<b>BetterSPICE – бесплатный открытый симулятор схем SPICE</b> – <a href=\"https://bspicesim.com/\">источник</a>. Современный кроссплатформенный движок с поддержкой Python‑скриптов, ускоряющий прототипирование электроники.  \n\n<b>NSA, NIST и пост‑квантовая криптография</b> – <a href=\"https://blog.cr.yp.to/20220805-nsa.html\">источник</a>. Анализ текущего статуса стандартизации PQC, рисков и рекомендаций для разработчиков криптосистем.  \n\n<b>OpenAI решил задачу умножения матриц, решив более сложную проблему в информатике</b> – <a href=\"https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/\">источник</a>. Статья описывает новый алгоритм, который может ускорить численные расчёты, важные для криптографических протоколов.",
+  "updated_at": "2026-12-05 17:41 UTC",
+  "count": 16,
+  "html": "<b>OpenSSH переключает тип ключей по умолчанию на ECDSA NISTP384</b> – <a href=\"https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\">источник</a>. Обновление меняет генерируемый по‑умолчанию тип SSH‑ключей, повышая безопасность и совместимость с современными криптографическими рекомендациями.  \n\n<b>Mistral Vibe — агент‑помощник для работы с большими кодовыми базами</b> – <a href=\"https://mistral.ai/products/vibe/\">источник</a>. Инструмент использует LLM‑модели, чтобы автоматически находить, рефакторить и документировать части кода в масштабных проектах.  \n\n<b>Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</b> – <a href=\"https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/\">источник</a>. Статья разбирает текущие угрозы аппаратным токенам (YubiKey, Ledger) и предлагает практические меры защиты от потенциальных атак, в том числе пост‑квантовых.  \n\n<b>Binance анонсирует пост‑квантовое обновление безопасности блокчейна</b> – <a href=\"https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Платформа планирует миграцию холодных кошельков и инвестирует более $10 млн в криптографию, устойчивую к атакам квантовых компьютеров.  \n\n<b>Show HN: Post‑quantum secure boot для ESP32 и Pico 2</b> – <a href=\"https://github.com/microtun/microtun-boot\">источник</a>. Открытый проект реализует загрузку микроконтроллеров с использованием пост‑квантовых алгоритмов, что важно для IoT‑устройств в защищённых сетях.",
   "items": [
     {
-      "id": "09b57aca8454906b",
+      "id": "7c95497928b93d52",
       "source": "Habr Лучшее за сутки",
-      "title": "Четыре бита хватало всем",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1109210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109210",
-      "desc": "<img src=\"https://habrastorage.org/extt/5f/f6/d6/5ff6d68a6d16e268c35e41b2a5cd26a2.jpg\" /><p>Говоря об истории домашней вычислительной техники, мы постоянно упоминаем пресловутые «восемь бит». Восьмибитные процессоры, компьютеры, игровые консоли, игры и так далее. Эта <a href=\"https://habr.com/ru/companies/ruvds/articles/769324/\">абстрактная</a> метрика стала именем нарицательным для обозначения эп"
+      "title": "Уроки Милинда",
+      "link": "https://habr.com/ru/articles/1116028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116028",
+      "desc": "<img src=\"https://habrastorage.org/extt/df/1e/ae/df1eae97a0d892115595fc062376dff4.jpg\" /><p><a href=\"https://t.me/russiachinese/1922\" rel=\"noopener nofollow\">Ребятишки мои</a> постепенно отправляются в самостоятельное плавание по настоящей взрослой жизни. И она, конечно, оказывается совсем не такой, как они себе её представляли 😁 Им казалось, что в ней всё стройно и логично. Но на самом деле, как "
     },
     {
-      "id": "98ff81db2f7249df",
-      "source": "Habr Лучшее за сутки",
-      "title": "Анонимный Дед Мороз на Хабре",
-      "link": "https://habr.com/ru/companies/habr/articles/1114736/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114736",
-      "desc": "<img src=\"https://habrastorage.org/extt/4c/1b/f6/4c1bf63da95bb0d80e0b4245ffa36314.jpg\" /><p><strong>Привет, Хабр!</strong> Началась календарная зима, а&nbsp;это значит, и до&nbsp;Нового года рукой подать! Мы анонсируем традиционную новогоднюю забаву&nbsp;— 14-й сезон <strong>Анонимного Деда Мороза</strong>!</p> <a href=\"https://habr.com/ru/articles/1114736/?utm_source=habrahabr&amp;utm_medium=rss&"
-    },
-    {
-      "id": "4454479886117956",
+      "id": "21bf824d5c4dd378",
       "source": "Hacker News Official",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50768834\">Comments</a>"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772977\">Comments</a>"
     },
     {
-      "id": "bd3b9d155bc14b20",
+      "id": "ff9b767423a0040d",
       "source": "Hacker News Official",
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770294\">Comments</a>"
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50774578\">Comments</a>"
     },
     {
-      "id": "673653b7620c3e4e",
+      "id": "08897543409bb261",
       "source": "Hacker News Official",
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "link": "https://bspicesim.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770393\">Comments</a>"
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772881\">Comments</a>"
     },
     {
-      "id": "3b443485d171c2b9",
+      "id": "54a23482e3b9956b",
       "source": "Hacker News Official",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50769342\">Comments</a>"
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "link": "https://rlvrbook.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773827\">Comments</a>"
     },
     {
-      "id": "46089d677367d9b3",
+      "id": "31a5d4a34c0336ac",
       "source": "Hacker News Official",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50767519\">Comments</a>"
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "link": "https://github.com/openai/mcpfs",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773105\">Comments</a>"
     },
     {
-      "id": "82e48de6d5fb94d1",
+      "id": "dace05b799946324",
       "source": "Hacker News Official",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "link": "https://andonlabs.com/evals/mmm-bench",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50769052\">Comments</a>"
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773634\">Comments</a>"
     },
     {
-      "id": "430c650960e82f9a",
+      "id": "ac4c28c6ab04bee8",
       "source": "Hacker News Official",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50767789\">Comments</a>"
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50775658\">Comments</a>"
     },
     {
-      "id": "db4ff40ee9788d83",
+      "id": "6f826dc815f6f027",
       "source": "Hacker News Official",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770970\">Comments</a>"
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773867\">Comments</a>"
     },
     {
-      "id": "4b62b0f1f6eeb10d",
+      "id": "9f8e15b1de489ad9",
       "source": "Hacker News Official",
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "link": "https://tinybrowser.ericc.ch/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50769304\">Comments</a>"
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "link": "https://github.com/microtun/microtun-boot",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772972\">Comments</a>"
     },
     {
-      "id": "861a5a178218dba7",
+      "id": "b6aed71105f8cbd0",
       "source": "Hacker News Official",
-      "title": "NSA, NIST, and post-quantum cryptography",
-      "link": "https://blog.cr.yp.to/20220805-nsa.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770896\">Comments</a>"
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772169\">Comments</a>"
     },
     {
-      "id": "db3d99bdaa6ad524",
+      "id": "14db10f982a5b3dc",
       "source": "Hacker News Official",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "link": "https://blesswrong.com",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50764235\">Comments</a>"
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773964\">Comments</a>"
     },
     {
-      "id": "071e8b34cae36fbf",
+      "id": "0596a6fc033831b9",
       "source": "Hacker News Official",
-      "title": "The IceCube Neutrino Observatory",
-      "link": "https://icecube.wisc.edu/science/icecube/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50746337\">Comments</a>"
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "link": "https://scene.p10node.org/en",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50734761\">Comments</a>"
     },
     {
-      "id": "0c179031d1f4d108",
+      "id": "5c632b08e8dc8c90",
       "source": "Hacker News Official",
-      "title": "Claude still falls for old jailbreak exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50764475\">Comments</a>"
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770612\">Comments</a>"
+    },
+    {
+      "id": "bce3635f8acbde25",
+      "source": "Cointelegraph",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg\" alt=\"Binance announces post-quantum upgrade for blockchain security\" class=\"type:primaryImage\"></p><p>The plan includes a cold-wallet migration and at least $10 million for blockchain security work.</p>"
     }
   ]
 }
