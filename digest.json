@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-04 17:54 UTC",
-  "count": 25,
-  "html": "<b>Секретный рецепт крабсбургера: AES под особым соусом в RTL87xx</b> – <a href=\"https://habr.com/ru/companies/pt/articles/1097392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1097392\">Habr</a>. Описание методов извлечения и дешифрования прошивки микроконтроллеров RTL87xx, полезно для анализа защищённых устройств.  \n\n<b>Did AI rediscover a cryptographic attack NSA had known since 2015?</b> – <a href=\"https://an.dywa.ng/ecc.html\">Hacker News</a>. Обзор того, как современные модели ИИ смогли автоматически найти уязвимость в эллиптической криптографии, известную NSA более пяти лет.  \n\n<b>I pen plotted secp256k1 (Bitcoin's elliptic curve)</b> – <a href=\"https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve\">Hacker News</a>. Подробный визуальный анализ кривой secp256k1, раскрывающий её свойства и потенциальные слабости для разработчиков блокчейнов.  \n\n<b>Wax: A User‑Friendly Syntax for WebAssembly</b> – <a href=\"https://tarides.com/blog/2026-11-26-wax/\">Hacker News</a>. Представлен новый язык‑надстройка, упрощающая написание и интеграцию WebAssembly‑модулей, что ускорит разработку высокопроизводительных крипто‑приложений.  \n\n<b>Got PQC?</b> – <a href=\"https://www.gotpqc.com\">Hacker News</a>. Сборник ресурсов и практических рекомендаций по переходу к постквантовым криптографическим алгоритмам для современных систем.",
+  "updated_at": "2026-12-05 08:14 UTC",
+  "count": 22,
+  "html": "<b>Что сломалось, когда я включил пост‑квантовую криптографию в Git и SSH</b> – <a href=\"https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\">источник</a>. Автор делится реальными проблемами совместимости и решениями при переходе на PQC‑алгоритмы в популярных инструментах разработки.  \n\n<b>Как найти и обновить SSH‑ и PGP‑ключи, используя P‑256, ED25519 и Curve25519</b> – <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">источник</a>. Практический гайд по аудиту существующих ключей и миграции на более безопасные эллиптические кривые.  \n\n<b>BetterSPICE – бесплатный открытый симулятор схем SPICE</b> – <a href=\"https://bspicesim.com/\">источник</a>. Современный кроссплатформенный движок с поддержкой Python‑скриптов, ускоряющий прототипирование электроники.  \n\n<b>NSA, NIST и пост‑квантовая криптография</b> – <a href=\"https://blog.cr.yp.to/20220805-nsa.html\">источник</a>. Анализ текущего статуса стандартизации PQC, рисков и рекомендаций для разработчиков криптосистем.  \n\n<b>OpenAI решил задачу умножения матриц, решив более сложную проблему в информатике</b> – <a href=\"https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/\">источник</a>. Статья описывает новый алгоритм, который может ускорить численные расчёты, важные для криптографических протоколов.",
   "items": [
     {
-      "id": "d70a4e44b46cca6f",
+      "id": "09b57aca8454906b",
       "source": "Habr Лучшее за сутки",
-      "title": "Секретный рецепт крабсбургера: AES под особым соусом в RTL87xx",
-      "link": "https://habr.com/ru/companies/pt/articles/1097392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1097392",
-      "desc": "<img src=\"https://habrastorage.org/extt/a2/4c/db/a24cdb3b6933f1f6927dac5ed54c53a5.jpg\" /><p>Представьте ситуацию&nbsp;— у&nbsp;вас есть устройство и <u>все</u> данные, что&nbsp;только можно из&nbsp;него получить&nbsp;— прошивка (естественно, зашифрованная), <a href=\"https://habr.com/ru/companies/pt/articles/1085602/\">код ROM</a>, что&nbsp;эту прошивку загружает, <a href=\"https://habr.com/ru/compan"
+      "title": "Четыре бита хватало всем",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1109210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109210",
+      "desc": "<img src=\"https://habrastorage.org/extt/5f/f6/d6/5ff6d68a6d16e268c35e41b2a5cd26a2.jpg\" /><p>Говоря об истории домашней вычислительной техники, мы постоянно упоминаем пресловутые «восемь бит». Восьмибитные процессоры, компьютеры, игровые консоли, игры и так далее. Эта <a href=\"https://habr.com/ru/companies/ruvds/articles/769324/\">абстрактная</a> метрика стала именем нарицательным для обозначения эп"
     },
     {
-      "id": "98356b0beb3c783e",
-      "source": "Hacker News Official",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "link": "https://an.dywa.ng/ecc.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762585\">Comments</a>"
+      "id": "98ff81db2f7249df",
+      "source": "Habr Лучшее за сутки",
+      "title": "Анонимный Дед Мороз на Хабре",
+      "link": "https://habr.com/ru/companies/habr/articles/1114736/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114736",
+      "desc": "<img src=\"https://habrastorage.org/extt/4c/1b/f6/4c1bf63da95bb0d80e0b4245ffa36314.jpg\" /><p><strong>Привет, Хабр!</strong> Началась календарная зима, а&nbsp;это значит, и до&nbsp;Нового года рукой подать! Мы анонсируем традиционную новогоднюю забаву&nbsp;— 14-й сезон <strong>Анонимного Деда Мороза</strong>!</p> <a href=\"https://habr.com/ru/articles/1114736/?utm_source=habrahabr&amp;utm_medium=rss&"
     },
     {
-      "id": "003d659a673a4192",
+      "id": "4454479886117956",
       "source": "Hacker News Official",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "link": "https://cleanyour.tv",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762368\">Comments</a>"
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50768834\">Comments</a>"
     },
     {
-      "id": "6750c7927389e4f5",
+      "id": "bd3b9d155bc14b20",
       "source": "Hacker News Official",
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50763308\">Comments</a>"
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770294\">Comments</a>"
     },
     {
-      "id": "c9df8b9552bf0f63",
+      "id": "673653b7620c3e4e",
       "source": "Hacker News Official",
-      "title": "Icewind Dale",
-      "link": "https://www.filfre.net/2026/12/icewind-dale/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50763626\">Comments</a>"
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "link": "https://bspicesim.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770393\">Comments</a>"
     },
     {
-      "id": "b4f4023fc4fa2c82",
+      "id": "3b443485d171c2b9",
       "source": "Hacker News Official",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "link": "https://tarides.com/blog/2026-11-26-wax/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50761885\">Comments</a>"
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50769342\">Comments</a>"
     },
     {
-      "id": "493b441875d45f21",
+      "id": "46089d677367d9b3",
       "source": "Hacker News Official",
-      "title": "Got PQC?",
-      "link": "https://www.gotpqc.com",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50759568\">Comments</a>"
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50767519\">Comments</a>"
     },
     {
-      "id": "e339a42aa0d02a8c",
+      "id": "82e48de6d5fb94d1",
       "source": "Hacker News Official",
-      "title": "HN Jobs Trends",
-      "link": "https://hnjobs.mathieularose.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762554\">Comments</a>"
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50769052\">Comments</a>"
     },
     {
-      "id": "8353aa64d63f60dc",
+      "id": "430c650960e82f9a",
       "source": "Hacker News Official",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50758376\">Comments</a>"
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50767789\">Comments</a>"
     },
     {
-      "id": "9b1494fde5c4d1ea",
+      "id": "db4ff40ee9788d83",
       "source": "Hacker News Official",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50760520\">Comments</a>"
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770970\">Comments</a>"
     },
     {
-      "id": "8af16a09603a5252",
+      "id": "4b62b0f1f6eeb10d",
       "source": "Hacker News Official",
-      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-      "link": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50746915\">Comments</a>"
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50769304\">Comments</a>"
     },
     {
-      "id": "f303c6ece0a541bc",
+      "id": "861a5a178218dba7",
       "source": "Hacker News Official",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50759957\">Comments</a>"
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770896\">Comments</a>"
     },
     {
-      "id": "577d91c08063c6e7",
+      "id": "db3d99bdaa6ad524",
       "source": "Hacker News Official",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "link": "https://github.com/weavon/weavon",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762625\">Comments</a>"
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50764235\">Comments</a>"
     },
     {
-      "id": "2520017ce5d2915b",
+      "id": "071e8b34cae36fbf",
       "source": "Hacker News Official",
-      "title": "An OS with no threads: The Actor Model",
-      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50758542\">Comments</a>"
+      "title": "The IceCube Neutrino Observatory",
+      "link": "https://icecube.wisc.edu/science/icecube/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50746337\">Comments</a>"
     },
     {
-      "id": "4511ddf7ad702aac",
+      "id": "0c179031d1f4d108",
       "source": "Hacker News Official",
-      "title": "The spectrum between coding and vibe coding",
-      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50763084\">Comments</a>"
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50764475\">Comments</a>"
     }
   ]
 }
