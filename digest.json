@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-06 08:11 UTC",
-  "count": 17,
-  "html": "<b>OpenSSH добавил поддержку составного ML‑DSA‑87 / ECDSA‑p384</b> – <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">источник</a>. Новая реализация позволяет использовать пост‑квантовый алгоритм ML‑DSA‑87 совместно с традиционной ECDSA‑p384 в SSH‑ключах.  \n\n<b>Joint statement от Anthropic и OpenAI о последних достижениях в криптографии</b> – <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">источник</a>. Компании признают существующие математические уязвимости, но считают, что они не представляют немедленной угрозы для текущих криптосистем.  \n\n<b>Minisign 2 уже доступен</b> – <a href=\"https://00f.net/2026/12/04/minisign2/\">источник</a>. Обновлённый инструмент подписи и проверки файлов предлагает улучшенную безопасность, поддержку новых алгоритмов и более гибкую интеграцию в CI/CD‑конвейеры.  \n\n<b>OpenBridge — современный стандарт для промышленных UI</b> – <a href=\"https://www.openbridge.no\">источник</a>. Проект задаёт единый набор компонентов и протоколов для построения надёжных и масштабируемых пользовательских интерфейсов в системах IoT и промышленного контроля.  \n\n<b>OpenAI и Anthropic: криптография имеет слабости, но угрозы нет</b> – <a href=\"https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитика AI‑гигантов подчёркивает, что существующие криптографические протоколы уязвимы к будущим атакам, однако текущие риски остаются низкими, что важно для планирования безопасных систем.",
+  "updated_at": "2026-12-06 17:38 UTC",
+  "count": 16,
+  "html": "<b>[Перевод] Скрытый троттлинг TCP в Linux</b> – <a href=\"https://habr.com/ru/articles/1114502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114502\">источник</a>. Статья раскрывает, как в ядре Linux реализуется скрытый ограничитель пропускной способности TCP и как его диагностировать.  \n\n<b>Tencent solves 65 unsolved math problems with open-weight models and traces</b> – <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">источник</a>. Tencent использовал большие открытые модели и трассировку вычислений, решив 65 ранее нерешённых математических задач, демонстрируя потенциал ИИ в научных исследованиях.  \n\n<b>Cracking the cryptogram in a Zürich law firm's window</b> – <a href=\"https://www.dogatekin.com/blog/zurich-cryptogram/\">источник</a>. Анализ раскрывает методику взлома сложного криптограммы, найденной в окне юридической фирмы, с применением современных крипто‑аналитических техник.  \n\n<b>Payward wins conditional OCC approval for US national trust bank</b> – <a href=\"https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Компания Payward (Crypto.com) получила условное одобрение OCC на создание национального трастового банка в США, что открывает новые возможности для интеграции банковских и криптовалютных сервисов.  \n\n<b>France’s DeFi liability proposal could leave platforms paying</b> – <a href=\"https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Во Франции предлагается закон, который может сделать DeFi‑платформы юридически ответственными за сбои протоколов, что существенно изменит модель риска для разработчиков и инвесторов.",
   "items": [
     {
-      "id": "ecb211693944ac10",
+      "id": "5b749a3fbc3790ff",
       "source": "Habr Лучшее за сутки",
-      "title": "Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra",
-      "link": "https://habr.com/ru/articles/1116426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116426",
-      "desc": "<img src=\"https://habrastorage.org/extt/cc/1b/62/cc1b6259baf19f895a90694851f8999a.png\" /><p>Представьте, что в вашем смартфоне обнаружился полноценный лазерный дальномер, способный измерять расстояния сразу в 64 направлениях - отличная основа для карманного 3D-сканера. Но Samsung решила иначе: столь занятному устройству вполне достаточно просто помогать камере чуть быстрее  фокусироваться. А обо в"
+      "title": "[Перевод] Скрытый троттлинг TCP в Linux",
+      "link": "https://habr.com/ru/articles/1114502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114502",
+      "desc": "<img src=\"https://habrastorage.org/extt/21/c5/f8/21c5f8d66721883a73fa40a09ae2de70.jpg\" /><p>Недавно наш клиент пожаловался на низкую скорость загрузки данных с одного из наших граничных серверов. Интернет непредсказуем, поэтому подобные жалобы время от времени случаются. Но на этот раз никаких кодов ошибок не было. Мы не могли воспроизвести проблему. Единственное, что мы замечали — это снижение тр"
     },
     {
-      "id": "8716eaf93dc3ca3a",
-      "source": "Hacker News Official",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50781297\">Comments</a>"
+      "id": "228afa960cc65ba2",
+      "source": "Habr Лучшее за сутки",
+      "title": "[Перевод] Как картины Маурица Эшера создали причудливые математические миры",
+      "link": "https://habr.com/ru/articles/1114132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114132",
+      "desc": "<img src=\"https://habrastorage.org/extt/36/3c/88/363c888cde96445eab929c220a1e4ca5.jpg\" /><p>Мауриц Корнелис Эшер и не думал становиться любимцем математиков. Эшер, родившийся в 1898 году в изрезанном каналами нидерландском городе Леувардене, ещё со школы испытывал трудности с математикой. Однажды он даже сказал, что ему «так и не удалось получить проходной балл». В итоге он занялся изучением декор"
     },
     {
-      "id": "6f962f2646f30c06",
+      "id": "15836b6a47a7b08c",
       "source": "Hacker News Official",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780836\">Comments</a>"
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50784883\">Comments</a>"
     },
     {
-      "id": "4dc1b7a8c0508de0",
+      "id": "92267da4747fb317",
       "source": "Hacker News Official",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50775641\">Comments</a>"
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50785014\">Comments</a>"
     },
     {
-      "id": "9d0b38f897316284",
+      "id": "722b99092f7f47ee",
       "source": "Hacker News Official",
-      "title": "The bitter lesson for agent memory",
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50779419\">Comments</a>"
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50784058\">Comments</a>"
     },
     {
-      "id": "2b02c0a5b70fda38",
+      "id": "3cdb1431ec31461b",
       "source": "Hacker News Official",
-      "title": "Minisign 2 Is Here",
-      "link": "https://00f.net/2026/12/04/minisign2/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50781605\">Comments</a>"
+      "title": "How Hot Are Mitochondria?",
+      "link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716565\">Comments</a>"
     },
     {
-      "id": "0125f82617943e2f",
+      "id": "a433a1cb678b1666",
       "source": "Hacker News Official",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780204\">Comments</a>"
+      "title": "LLM UI Smells and How to Avoid Them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50783703\">Comments</a>"
     },
     {
-      "id": "dcdb472b1120b108",
+      "id": "15dd289643d0022b",
       "source": "Hacker News Official",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50778976\">Comments</a>"
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "link": "https://artie.com/careers",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50785408\">Comments</a>"
     },
     {
-      "id": "ffaa0bcc13aff0eb",
+      "id": "619778b05e1ce62f",
       "source": "Hacker News Official",
-      "title": "Open Music Theory",
-      "link": "https://viva.pressbooks.pub/openmusictheory/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780145\">Comments</a>"
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50783316\">Comments</a>"
     },
     {
-      "id": "3b7e52c6250a3ce2",
+      "id": "1340e8f9aae7659f",
       "source": "Hacker News Official",
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "link": "https://www.openbridge.no",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50778049\">Comments</a>"
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50784182\">Comments</a>"
     },
     {
-      "id": "96b63ba85e04a963",
+      "id": "fa1c845992db77f4",
       "source": "Hacker News Official",
-      "title": "Two-Photon Mesoscope",
-      "link": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50727227\">Comments</a>"
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "link": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50737051\">Comments</a>"
     },
     {
-      "id": "0350ba907fbcebb0",
+      "id": "22eb6f3546127039",
       "source": "Hacker News Official",
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "link": "https://github.com/baidu/Unlimited-SVG/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717499\">Comments</a>"
+      "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "link": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50778191\">Comments</a>"
     },
     {
-      "id": "f337d7ade256fba4",
+      "id": "572be706461858d8",
       "source": "Hacker News Official",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "link": "https://github.com/ActionRetro/nugget-linux",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50779630\">Comments</a>"
+      "title": "Killed Any Mutants Lately?",
+      "link": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50736888\">Comments</a>"
     },
     {
-      "id": "e78807b5697078d3",
-      "source": "Hacker News Official",
-      "title": "The need for at least a third mobile OS option",
-      "link": "https://blog.ovalerio.net/archives/3359",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50776982\">Comments</a>"
+      "id": "4fa82cd7bb2bd434",
+      "source": "Cointelegraph",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg\" alt=\"Payward wins conditional OCC approval for US national trust bank\" class=\"type:primaryImage\"></p><p>The conditional approval marks progress toward establishing a federa"
     },
     {
-      "id": "5ff00183fc1f5ef7",
-      "source": "Hacker News Official",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50722008\">Comments</a>"
+      "id": "99586301007ca93e",
+      "source": "Cointelegraph",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg\" alt=\"France’s DeFi liability proposal could leave platforms paying\" class=\"type:primaryImage\"></p><p>France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushin"
     }
   ]
 }
