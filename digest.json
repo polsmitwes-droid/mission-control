@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-05 17:41 UTC",
-  "count": 16,
-  "html": "<b>OpenSSH переключает тип ключей по умолчанию на ECDSA NISTP384</b> – <a href=\"https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\">источник</a>. Обновление меняет генерируемый по‑умолчанию тип SSH‑ключей, повышая безопасность и совместимость с современными криптографическими рекомендациями.  \n\n<b>Mistral Vibe — агент‑помощник для работы с большими кодовыми базами</b> – <a href=\"https://mistral.ai/products/vibe/\">источник</a>. Инструмент использует LLM‑модели, чтобы автоматически находить, рефакторить и документировать части кода в масштабных проектах.  \n\n<b>Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</b> – <a href=\"https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/\">источник</a>. Статья разбирает текущие угрозы аппаратным токенам (YubiKey, Ledger) и предлагает практические меры защиты от потенциальных атак, в том числе пост‑квантовых.  \n\n<b>Binance анонсирует пост‑квантовое обновление безопасности блокчейна</b> – <a href=\"https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Платформа планирует миграцию холодных кошельков и инвестирует более $10 млн в криптографию, устойчивую к атакам квантовых компьютеров.  \n\n<b>Show HN: Post‑quantum secure boot для ESP32 и Pico 2</b> – <a href=\"https://github.com/microtun/microtun-boot\">источник</a>. Открытый проект реализует загрузку микроконтроллеров с использованием пост‑квантовых алгоритмов, что важно для IoT‑устройств в защищённых сетях.",
+  "updated_at": "2026-12-06 08:11 UTC",
+  "count": 17,
+  "html": "<b>OpenSSH добавил поддержку составного ML‑DSA‑87 / ECDSA‑p384</b> – <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">источник</a>. Новая реализация позволяет использовать пост‑квантовый алгоритм ML‑DSA‑87 совместно с традиционной ECDSA‑p384 в SSH‑ключах.  \n\n<b>Joint statement от Anthropic и OpenAI о последних достижениях в криптографии</b> – <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">источник</a>. Компании признают существующие математические уязвимости, но считают, что они не представляют немедленной угрозы для текущих криптосистем.  \n\n<b>Minisign 2 уже доступен</b> – <a href=\"https://00f.net/2026/12/04/minisign2/\">источник</a>. Обновлённый инструмент подписи и проверки файлов предлагает улучшенную безопасность, поддержку новых алгоритмов и более гибкую интеграцию в CI/CD‑конвейеры.  \n\n<b>OpenBridge — современный стандарт для промышленных UI</b> – <a href=\"https://www.openbridge.no\">источник</a>. Проект задаёт единый набор компонентов и протоколов для построения надёжных и масштабируемых пользовательских интерфейсов в системах IoT и промышленного контроля.  \n\n<b>OpenAI и Anthropic: криптография имеет слабости, но угрозы нет</b> – <a href=\"https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитика AI‑гигантов подчёркивает, что существующие криптографические протоколы уязвимы к будущим атакам, однако текущие риски остаются низкими, что важно для планирования безопасных систем.",
   "items": [
     {
-      "id": "7c95497928b93d52",
+      "id": "ecb211693944ac10",
       "source": "Habr Лучшее за сутки",
-      "title": "Уроки Милинда",
-      "link": "https://habr.com/ru/articles/1116028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116028",
-      "desc": "<img src=\"https://habrastorage.org/extt/df/1e/ae/df1eae97a0d892115595fc062376dff4.jpg\" /><p><a href=\"https://t.me/russiachinese/1922\" rel=\"noopener nofollow\">Ребятишки мои</a> постепенно отправляются в самостоятельное плавание по настоящей взрослой жизни. И она, конечно, оказывается совсем не такой, как они себе её представляли 😁 Им казалось, что в ней всё стройно и логично. Но на самом деле, как "
+      "title": "Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra",
+      "link": "https://habr.com/ru/articles/1116426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116426",
+      "desc": "<img src=\"https://habrastorage.org/extt/cc/1b/62/cc1b6259baf19f895a90694851f8999a.png\" /><p>Представьте, что в вашем смартфоне обнаружился полноценный лазерный дальномер, способный измерять расстояния сразу в 64 направлениях - отличная основа для карманного 3D-сканера. Но Samsung решила иначе: столь занятному устройству вполне достаточно просто помогать камере чуть быстрее  фокусироваться. А обо в"
     },
     {
-      "id": "21bf824d5c4dd378",
+      "id": "8716eaf93dc3ca3a",
       "source": "Hacker News Official",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772977\">Comments</a>"
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50781297\">Comments</a>"
     },
     {
-      "id": "ff9b767423a0040d",
+      "id": "6f962f2646f30c06",
       "source": "Hacker News Official",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "link": "https://mistral.ai/products/vibe/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50774578\">Comments</a>"
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780836\">Comments</a>"
     },
     {
-      "id": "08897543409bb261",
+      "id": "4dc1b7a8c0508de0",
       "source": "Hacker News Official",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772881\">Comments</a>"
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50775641\">Comments</a>"
     },
     {
-      "id": "54a23482e3b9956b",
+      "id": "9d0b38f897316284",
       "source": "Hacker News Official",
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "link": "https://rlvrbook.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773827\">Comments</a>"
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50779419\">Comments</a>"
     },
     {
-      "id": "31a5d4a34c0336ac",
+      "id": "2b02c0a5b70fda38",
       "source": "Hacker News Official",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "link": "https://github.com/openai/mcpfs",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773105\">Comments</a>"
+      "title": "Minisign 2 Is Here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50781605\">Comments</a>"
     },
     {
-      "id": "dace05b799946324",
+      "id": "0125f82617943e2f",
       "source": "Hacker News Official",
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773634\">Comments</a>"
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780204\">Comments</a>"
     },
     {
-      "id": "ac4c28c6ab04bee8",
+      "id": "dcdb472b1120b108",
       "source": "Hacker News Official",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50775658\">Comments</a>"
+      "title": "I gave Claude a $100 drone and some instructions",
+      "link": "https://oleksgorpynich.com/blog/claude-drone",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50778976\">Comments</a>"
     },
     {
-      "id": "6f826dc815f6f027",
+      "id": "ffaa0bcc13aff0eb",
       "source": "Hacker News Official",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773867\">Comments</a>"
+      "title": "Open Music Theory",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780145\">Comments</a>"
     },
     {
-      "id": "9f8e15b1de489ad9",
+      "id": "3b7e52c6250a3ce2",
       "source": "Hacker News Official",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "link": "https://github.com/microtun/microtun-boot",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772972\">Comments</a>"
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50778049\">Comments</a>"
     },
     {
-      "id": "b6aed71105f8cbd0",
+      "id": "96b63ba85e04a963",
       "source": "Hacker News Official",
-      "title": "Your Attention Costs $100k",
-      "link": "https://tornikeo.com/your-attention-costs-100k/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50772169\">Comments</a>"
+      "title": "Two-Photon Mesoscope",
+      "link": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50727227\">Comments</a>"
     },
     {
-      "id": "14db10f982a5b3dc",
+      "id": "0350ba907fbcebb0",
       "source": "Hacker News Official",
-      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773964\">Comments</a>"
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "link": "https://github.com/baidu/Unlimited-SVG/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50717499\">Comments</a>"
     },
     {
-      "id": "0596a6fc033831b9",
+      "id": "f337d7ade256fba4",
       "source": "Hacker News Official",
-      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "link": "https://scene.p10node.org/en",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50734761\">Comments</a>"
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "https://github.com/ActionRetro/nugget-linux",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50779630\">Comments</a>"
     },
     {
-      "id": "5c632b08e8dc8c90",
+      "id": "e78807b5697078d3",
       "source": "Hacker News Official",
-      "title": "FreeHand",
-      "link": "https://microsoft.github.io/FreeHand/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50770612\">Comments</a>"
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50776982\">Comments</a>"
     },
     {
-      "id": "bce3635f8acbde25",
-      "source": "Cointelegraph",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg\" alt=\"Binance announces post-quantum upgrade for blockchain security\" class=\"type:primaryImage\"></p><p>The plan includes a cold-wallet migration and at least $10 million for blockchain security work.</p>"
+      "id": "5ff00183fc1f5ef7",
+      "source": "Hacker News Official",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50722008\">Comments</a>"
     }
   ]
 }
