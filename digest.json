@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-07 08:35 UTC",
-  "count": 18,
-  "html": "<b>BN254 explained: What Ethereum’s warning means for crypto</b> – <a href=\"https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto\">источник</a>. Статья разбирает, почему многие протоколы и инструменты в экосистеме Ethereum используют кривую BN254 и какие риски возникают после предупреждения о её уязвимостях.  \n\n<b>NSA mulls restrictions on AI‑powered cryptography research: Reuters</b> – <a href=\"https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters\">источник</a>. В США рассматривают ограничения на исследования в области криптографии, использующей ИИ, что может повлиять на разработку новых протоколов и алгоритмов.  \n\n<b>Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says</b> – <a href=\"https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says\">источник</a>. Эксперты из Electronic Frontier Foundation заявляют, что криптографические примитивы, использованные в Tornado Cash, устарели и могут быть скомпрометированы.  \n\n<b>Hardware design rules you should never break</b> – <a href=\"https://predictabledesigns.com/hardware-design-rules-never-break/\">источник</a>. Практические рекомендации по проектированию аппаратных систем, которые помогут избежать критических ошибок в микросхемах и платах — важный материал для разработчиков низкоуровневого программного обеспечения и крипто‑инженеров.  \n\n<b>Intel confirms hyper‑threading flaw across multiple CPU generations</b> – <a href=\"https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned\">источник</a>. Подтверждённый уязвимый механизм гиперпоточности в процессорах Intel может влиять на безопасность криптографических операций и требует внимания при выборе аппаратуры.",
+  "updated_at": "2026-12-07 17:56 UTC",
+  "count": 26,
+  "html": "<b>Materia-UI: библиотека UI‑компонентов в стиле Final Fantasy VII</b> – <a href=\"https://www.materia-ui.com/\">источник</a>. Компонентный набор на React, имитирующий интерфейс классической игры, полезен для создания тематических dApp‑интерфейсов.  \n\n<b>Exit Signs: исследование инфраструктуры обратных каналов резидентных прокси</b> – <a href=\"https://arxiv.org/abs/2612.07426\">источник</a>. В статье подробно разбираются архитектурные решения и уязвимости сетей residential‑proxy, что важно при построении надёжных анонимных сервисов.  \n\n<b>Если вы используете Tokio, переопределите аллокатор по умолчанию</b> – <a href=\"https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/\">источник</a>. Статья показывает, как стандартный аллокатор создаёт конкуренцию в многопоточных Tokio‑приложениях и предлагает более эффективные альтернативы.  \n\n<b>Bitcoin’s AI security risks are harder to predict than quantum threats</b> – <a href=\"https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитика о том, как современные модели ИИ могут обнаруживать скрытые уязвимости в криптографических протоколах Биткоина, превышая угрозы от квантовых компьютеров.  \n\n<b>NYSE‑parent ICE to allow USDC as collateral for crypto futures</b> – <a href=\"https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Регуляторное решение, открывающее возможность использовать стейблкоин USDC в качестве залога для фьючерсов, что меняет ландшафт маржинального трейдинга в крипто‑индустрии.",
   "items": [
     {
-      "id": "85ec04b751c781d2",
+      "id": "92b1c7b4ad4631e8",
       "source": "Habr Лучшее за сутки",
-      "title": "Мне грустно об этом говорить, но фронтенд всё",
-      "link": "https://habr.com/ru/articles/1116666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116666",
-      "desc": "<img src=\"https://habrastorage.org/extt/03/55/5e/03555e585f3a698693ad26465c059a31.png\" /><p>Я пришел во фронтенд-разработку 10 лет назад и до сих пор очень люблю эту профессию. Но, наблюдая за тем, как меняется разработка с появлением ИИ, я все больше убеждаюсь, что фронтенд как отдельная профессия постепенно исчезает. И, как ни парадоксально, именно те преимущества, за которые мы когда-то любили "
+      "title": "Сложная инженерная задача = почти гарантированное отсутствие прибыли",
+      "link": "https://habr.com/ru/articles/1116728/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116728",
+      "desc": "<img src=\"https://habrastorage.org/extt/1f/13/af/1f13af4d1ae70a68e0e81f1d8f40895b.jpg\" /><p>У меня одна из старейших студий заказной разработки в России. А заказная разработка — это довольно странный бизнес по торговле телами, примерно похожий на модель сутенёра.</p><p>Сейчас объясняю, сколько лет я к этому шёл и что именно это значит.</p><p>История началась 90-х, я родился и вырос в Зеленограде. "
     },
     {
-      "id": "334115a10adf28ab",
+      "id": "8071bdf24c45dbe1",
+      "source": "Habr Лучшее за сутки",
+      "title": "Вайбкодинг против Rockstar: история неофициального порта GTA VI",
+      "link": "https://habr.com/ru/companies/timeweb/articles/1115282/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115282",
+      "desc": "<img src=\"https://habrastorage.org/extt/96/5a/aa/965aaa3a5a0d65c80295c89789f8b95e.jpg\" /><p>Релиз GTA VI разделил игровое сообщество не хуже, чем хрестоматийная война консолей 7 и 8 поколения. В тренде вновь громкая ругань про 30 кадров, бета-тест, ПК за 60 тысяч потянет и прочее всё вот это вот.</p><p>Признаюсь, мне всё это крайне уморительно читать в перерывах между ограблениями ювелирны, гонкам"
+    },
+    {
+      "id": "0a1a413bcc151e23",
       "source": "Hacker News Official",
-      "title": "Hardware design rules you should never break",
-      "link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50753954\">Comments</a>"
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "link": "https://www.materia-ui.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50795676\">Comments</a>"
     },
     {
-      "id": "80363782931fdc26",
+      "id": "a4ff3333c146d864",
       "source": "Hacker News Official",
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50790089\">Comments</a>"
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "link": "https://arxiv.org/abs/2612.07426",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797112\">Comments</a>"
     },
     {
-      "id": "17ab762aa846b0c7",
+      "id": "7b320b685ca393fd",
       "source": "Hacker News Official",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50790598\">Comments</a>"
+      "title": "Little Snitch 7 is available",
+      "link": "https://www.obdev.at/products/littlesnitch/index.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797207\">Comments</a>"
     },
     {
-      "id": "72afbd376ed08334",
+      "id": "0125536a0cb239cf",
       "source": "Hacker News Official",
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "link": "https://chetaslua.github.io/pelican-ride/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50790743\">Comments</a>"
+      "title": "RCE Exploit in TeamViewer",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50793983\">Comments</a>"
     },
     {
-      "id": "58dcfc7a885a2564",
+      "id": "ab94efdc8b9d8e60",
       "source": "Hacker News Official",
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50790663\">Comments</a>"
+      "title": "GitHub needs collective moderation primitives",
+      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797440\">Comments</a>"
     },
     {
-      "id": "c76ae8028652459f",
+      "id": "03939c1340568b5b",
       "source": "Hacker News Official",
-      "title": "Visited Links Are Purple",
-      "link": "https://dbushell.com/2026/11/16/visited-links/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50760568\">Comments</a>"
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50796259\">Comments</a>"
     },
     {
-      "id": "31b53a897dbe0ae5",
+      "id": "84f0988e2cb7d240",
       "source": "Hacker News Official",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50787397\">Comments</a>"
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50793627\">Comments</a>"
     },
     {
-      "id": "9fe6d8a79b682100",
+      "id": "d355d91fa1d4f88c",
       "source": "Hacker News Official",
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "link": "https://github.com/matu6968/open-mt7601u-fw",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50788025\">Comments</a>"
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "link": "https://www.runconverge.com/careers/product-engineer",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797518\">Comments</a>"
     },
     {
-      "id": "e060ab303ff6c9f9",
+      "id": "4b8f78ffde3403ce",
       "source": "Hacker News Official",
-      "title": "I randomly started caring about coconut water",
-      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50716851\">Comments</a>"
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797321\">Comments</a>"
     },
     {
-      "id": "475cf8967802eb27",
+      "id": "bd2a3ef93798587a",
       "source": "Hacker News Official",
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50787943\">Comments</a>"
+      "title": "If you use Tokio, you should override the default allocator",
+      "link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762611\">Comments</a>"
     },
     {
-      "id": "10459c1a0e32a6ab",
+      "id": "2290f1eaecf9339b",
       "source": "Hacker News Official",
-      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-      "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50781892\">Comments</a>"
+      "title": "Tesla and SpaceX end talks over merger",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50794287\">Comments</a>"
     },
     {
-      "id": "d7c5ac1a72501c30",
+      "id": "8bbc84f21065b355",
       "source": "Hacker News Official",
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50790538\">Comments</a>"
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797510\">Comments</a>"
     },
     {
-      "id": "ee5b806eec607d67",
+      "id": "27d3bc1315282e1f",
       "source": "Hacker News Official",
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "link": "https://raemond.com/enigma/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50788058\">Comments</a>"
-    },
-    {
-      "id": "98e930aef893d53e",
-      "source": "Cointelegraph",
-      "title": "BN254 explained: What Ethereum’s warning means for crypto",
-      "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg\" alt=\"BN254 explained: What Ethereum’s warning means for crypto\" class=\"type:primaryImage\"></p><p>Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way. </p>"
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "link": "https://news.ycombinator.com/item?id=50795410",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50795410\">Comments</a>"
     }
   ]
 }
