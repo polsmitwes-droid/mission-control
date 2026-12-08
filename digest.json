@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-08 08:25 UTC",
-  "count": 26,
-  "html": "<b>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</b> – <a href=\"https://www.openwall.com/lists/oss-security/2026/12/07/3\">источник</a>. Уязвимость позволяет обычным пользователям захватывать любые TCP‑порты, обходя ограничения ядра, что критично для серверных и сетевых приложений.  \n\n<b>21‑year‑old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</b> – <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">источник</a>. Долговременный баг в стеке IPv6 позволяет обойти правила firewall, создавая угрозу для инфраструктурных сервисов.  \n\n<b>Bitcoin devs pitch high‑level design for upgrading Bitcoin’s cryptography</b> – <a href=\"https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Предлагается добавить новые схемы подписи (post‑quantum и Schnorr‑based), чтобы подготовить сеть к будущим криптографическим угрозам.  \n\n<b>Tempo forms post‑quantum alliance with Stripe, Coinbase, Uniswap</b> – <a href=\"https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Крупные игроки объединяются в группу готовности к пост‑квантовым атакам, разрабатывая стандарты и инструменты защиты для криптоприложений.  \n\n<b>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</b> – <a href=\"https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. После предупреждения о потенциальных уязвимостях в криптографии Ethereum, миксер потерял крупные суммы, подчёркивая важность своевременного реагирования на криптографические риски.",
+  "updated_at": "2026-12-08 17:50 UTC",
+  "count": 28,
+  "html": "<b>Security Update Regarding HashiCorp CI Systems</b> – <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">источник</a>. HashiCorp объявил о критической уязвимости в своих CI‑системах и выпустил патч, требующий немедленного обновления всех пайплайнов.  \n\n<b>Updates to R2 Pricing in 2027</b> – <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/\">источник</a>. Cloudflare опубликовал новые тарифы на объектное хранилище R2, включая изменения в стоимости запросов и хранения, что важно для расчётов масштабируемых бекендов.  \n\n<b>Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi</b> – <a href=\"https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi\">источник</a>. По данным Immunefi, количество взломов в криптопространстве выросло почти в три раза из‑за активного применения ИИ для поиска уязвимостей, что требует пересмотра практик аудита.  \n\n<b>SEC proposes broker‑dealer overhaul to bring crypto, securities under one roof</b> – <a href=\"https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities\">источник</a>. Комиссия США предлагает новые правила, позволяющие брокер‑дилерам предлагать как традиционные ценные бумаги, так и токенизированные активы, что изменит регулятивный ландшафт для разработчиков DeFi.  \n\n<b>Qivalis begins euro stablecoin rollout on Ethereum with select partners</b> – <a href=\"https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners\">источник</a>. Запуск евро‑стейблкоина EURqi на Ethereum открывает возможности интеграции регулятивно‑совместимых токенов в финансовые приложения.",
   "items": [
     {
-      "id": "34c8ee0a8211b2c8",
+      "id": "5ea3947b89ea415b",
       "source": "Habr Лучшее за сутки",
-      "title": "Что ждёт инди‑разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, «взаимные» апвоуты и охотники за баунти",
-      "link": "https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412",
-      "desc": "<img src=\"https://habrastorage.org/extt/0c/c4/76/0cc47686961084773c9767fffe53e968.webp\" /><p>Когда выкладываешь первое приложение в Play Store, кажется, что главные проблемы будут технические: краши, отзывы, ревью от Google. Они конечно тоже будут, но довольно быстро выясняется, что вокруг любого нового продукта крутится целая экосистема людей, которым от тебя что-то нужно. Кто-то пугает, кто-то п"
+      "title": "Краткий толковый словарь новояза",
+      "link": "https://habr.com/ru/articles/1116978/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116978",
+      "desc": "<img src=\"https://habrastorage.org/extt/9c/31/d1/9c31d1c96a5d180079de2ae070179bfb.jpg\" /><p>В&nbsp;последнее время все чаще средства массовой информации используют какой‑то особый язык, не&nbsp;всегда понятный с&nbsp;первого раза. Под&nbsp;средствами массовой информации я подразумеваю не&nbsp;только госСМИ, не&nbsp;только частные широко известные СМИ, но&nbsp;и пресс‑службы крупных IT‑монополий, п"
     },
     {
-      "id": "01c3a848fddfd1fe",
+      "id": "27ce1697ffd873f2",
       "source": "Hacker News Official",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50803268\">Comments</a>"
+      "title": "Nano Banana 3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810966\">Comments</a>"
     },
     {
-      "id": "4bd4e12af03766f1",
+      "id": "b52214ccbd596253",
       "source": "Hacker News Official",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50800677\">Comments</a>"
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50807594\">Comments</a>"
     },
     {
-      "id": "cc002c2bf9a00d55",
+      "id": "7968dcae6a3e0fec",
       "source": "Hacker News Official",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "link": "https://news.ycombinator.com/item?id=50798828",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50798828\">Comments</a>"
+      "title": "Updates to R2 Pricing in 2027",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50809372\">Comments</a>"
     },
     {
-      "id": "13c83bb770755c02",
+      "id": "07b098aa9652e687",
       "source": "Hacker News Official",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50803168\">Comments</a>"
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50809429\">Comments</a>"
     },
     {
-      "id": "01cc0bebaf92ab2e",
+      "id": "ec6fc739f664a3d2",
       "source": "Hacker News Official",
-      "title": "Ask HN: Is learning a waste of time?",
-      "link": "https://news.ycombinator.com/item?id=50797973",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797973\">Comments</a>"
+      "title": "Donald Knuth, Near the End",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50809071\">Comments</a>"
     },
     {
-      "id": "88c9ca7a6d92cfa7",
+      "id": "746e36a1457dfadf",
       "source": "Hacker News Official",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "link": "https://zhoujingyu.com/nedo/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50803387\">Comments</a>"
+      "title": "Ten years ago I asked HN for help",
+      "link": "https://news.ycombinator.com/item?id=50805617",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50805617\">Comments</a>"
     },
     {
-      "id": "462e27556203ee3e",
+      "id": "dd3328d3d7bf3dee",
       "source": "Hacker News Official",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50800830\">Comments</a>"
+      "title": "Ask HN: I'm Burned Out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50808749\">Comments</a>"
     },
     {
-      "id": "1fa9dce91a5efb9a",
+      "id": "958e1d9dac31fe25",
       "source": "Hacker News Official",
-      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
-      "link": "https://est900.com/writeup",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50776954\">Comments</a>"
+      "title": "Plasma physics progress towards fusion energy",
+      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810109\">Comments</a>"
     },
     {
-      "id": "b76fe692c33c4fce",
+      "id": "736edbc8ffeb3357",
       "source": "Hacker News Official",
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50805124\">Comments</a>"
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50807349\">Comments</a>"
     },
     {
-      "id": "1f700d41f830aaca",
+      "id": "22407ea86eed673a",
       "source": "Hacker News Official",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "link": "https://news.ycombinator.com/item?id=50796504",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50796504\">Comments</a>"
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810882\">Comments</a>"
     },
     {
-      "id": "e0e03f2247270836",
+      "id": "8ddddf49f94604e2",
       "source": "Hacker News Official",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "link": "https://cohere.com/blog/transcribe-2",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50799662\">Comments</a>"
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "link": "https://superspl.at/scene/5a0f9818",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50807506\">Comments</a>"
     },
     {
-      "id": "933aa7836f41ed6c",
+      "id": "2cad0f44fbfbdc8d",
       "source": "Hacker News Official",
-      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-      "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50767286\">Comments</a>"
+      "title": "System Settings and its last mile problem",
+      "link": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50729107\">Comments</a>"
     },
     {
-      "id": "152709a7adbf3240",
+      "id": "f14a0ea640bf6348",
       "source": "Hacker News Official",
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50802204\">Comments</a>"
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "link": "https://www.nature.com/articles/s43247-025-02904-y",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50779353\">Comments</a>"
     },
     {
-      "id": "972336b98b976099",
+      "id": "fd94ea7409521a1e",
       "source": "Hacker News Official",
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "link": "https://defyallchallenges.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50799160\">Comments</a>"
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50765356\">Comments</a>"
     }
   ]
 }
