@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-07 17:56 UTC",
+  "updated_at": "2026-12-08 08:25 UTC",
   "count": 26,
-  "html": "<b>Materia-UI: библиотека UI‑компонентов в стиле Final Fantasy VII</b> – <a href=\"https://www.materia-ui.com/\">источник</a>. Компонентный набор на React, имитирующий интерфейс классической игры, полезен для создания тематических dApp‑интерфейсов.  \n\n<b>Exit Signs: исследование инфраструктуры обратных каналов резидентных прокси</b> – <a href=\"https://arxiv.org/abs/2612.07426\">источник</a>. В статье подробно разбираются архитектурные решения и уязвимости сетей residential‑proxy, что важно при построении надёжных анонимных сервисов.  \n\n<b>Если вы используете Tokio, переопределите аллокатор по умолчанию</b> – <a href=\"https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/\">источник</a>. Статья показывает, как стандартный аллокатор создаёт конкуренцию в многопоточных Tokio‑приложениях и предлагает более эффективные альтернативы.  \n\n<b>Bitcoin’s AI security risks are harder to predict than quantum threats</b> – <a href=\"https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитика о том, как современные модели ИИ могут обнаруживать скрытые уязвимости в криптографических протоколах Биткоина, превышая угрозы от квантовых компьютеров.  \n\n<b>NYSE‑parent ICE to allow USDC as collateral for crypto futures</b> – <a href=\"https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Регуляторное решение, открывающее возможность использовать стейблкоин USDC в качестве залога для фьючерсов, что меняет ландшафт маржинального трейдинга в крипто‑индустрии.",
+  "html": "<b>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</b> – <a href=\"https://www.openwall.com/lists/oss-security/2026/12/07/3\">источник</a>. Уязвимость позволяет обычным пользователям захватывать любые TCP‑порты, обходя ограничения ядра, что критично для серверных и сетевых приложений.  \n\n<b>21‑year‑old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</b> – <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">источник</a>. Долговременный баг в стеке IPv6 позволяет обойти правила firewall, создавая угрозу для инфраструктурных сервисов.  \n\n<b>Bitcoin devs pitch high‑level design for upgrading Bitcoin’s cryptography</b> – <a href=\"https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Предлагается добавить новые схемы подписи (post‑quantum и Schnorr‑based), чтобы подготовить сеть к будущим криптографическим угрозам.  \n\n<b>Tempo forms post‑quantum alliance with Stripe, Coinbase, Uniswap</b> – <a href=\"https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Крупные игроки объединяются в группу готовности к пост‑квантовым атакам, разрабатывая стандарты и инструменты защиты для криптоприложений.  \n\n<b>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</b> – <a href=\"https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. После предупреждения о потенциальных уязвимостях в криптографии Ethereum, миксер потерял крупные суммы, подчёркивая важность своевременного реагирования на криптографические риски.",
   "items": [
     {
-      "id": "92b1c7b4ad4631e8",
+      "id": "34c8ee0a8211b2c8",
       "source": "Habr Лучшее за сутки",
-      "title": "Сложная инженерная задача = почти гарантированное отсутствие прибыли",
-      "link": "https://habr.com/ru/articles/1116728/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116728",
-      "desc": "<img src=\"https://habrastorage.org/extt/1f/13/af/1f13af4d1ae70a68e0e81f1d8f40895b.jpg\" /><p>У меня одна из старейших студий заказной разработки в России. А заказная разработка — это довольно странный бизнес по торговле телами, примерно похожий на модель сутенёра.</p><p>Сейчас объясняю, сколько лет я к этому шёл и что именно это значит.</p><p>История началась 90-х, я родился и вырос в Зеленограде. "
+      "title": "Что ждёт инди‑разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, «взаимные» апвоуты и охотники за баунти",
+      "link": "https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412",
+      "desc": "<img src=\"https://habrastorage.org/extt/0c/c4/76/0cc47686961084773c9767fffe53e968.webp\" /><p>Когда выкладываешь первое приложение в Play Store, кажется, что главные проблемы будут технические: краши, отзывы, ревью от Google. Они конечно тоже будут, но довольно быстро выясняется, что вокруг любого нового продукта крутится целая экосистема людей, которым от тебя что-то нужно. Кто-то пугает, кто-то п"
     },
     {
-      "id": "8071bdf24c45dbe1",
-      "source": "Habr Лучшее за сутки",
-      "title": "Вайбкодинг против Rockstar: история неофициального порта GTA VI",
-      "link": "https://habr.com/ru/companies/timeweb/articles/1115282/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115282",
-      "desc": "<img src=\"https://habrastorage.org/extt/96/5a/aa/965aaa3a5a0d65c80295c89789f8b95e.jpg\" /><p>Релиз GTA VI разделил игровое сообщество не хуже, чем хрестоматийная война консолей 7 и 8 поколения. В тренде вновь громкая ругань про 30 кадров, бета-тест, ПК за 60 тысяч потянет и прочее всё вот это вот.</p><p>Признаюсь, мне всё это крайне уморительно читать в перерывах между ограблениями ювелирны, гонкам"
-    },
-    {
-      "id": "0a1a413bcc151e23",
+      "id": "01c3a848fddfd1fe",
       "source": "Hacker News Official",
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "link": "https://www.materia-ui.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50795676\">Comments</a>"
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50803268\">Comments</a>"
     },
     {
-      "id": "a4ff3333c146d864",
+      "id": "4bd4e12af03766f1",
       "source": "Hacker News Official",
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "link": "https://arxiv.org/abs/2612.07426",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797112\">Comments</a>"
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50800677\">Comments</a>"
     },
     {
-      "id": "7b320b685ca393fd",
+      "id": "cc002c2bf9a00d55",
       "source": "Hacker News Official",
-      "title": "Little Snitch 7 is available",
-      "link": "https://www.obdev.at/products/littlesnitch/index.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797207\">Comments</a>"
+      "title": "Thank You HN: Six Years of Mathematics",
+      "link": "https://news.ycombinator.com/item?id=50798828",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50798828\">Comments</a>"
     },
     {
-      "id": "0125536a0cb239cf",
+      "id": "13c83bb770755c02",
       "source": "Hacker News Official",
-      "title": "RCE Exploit in TeamViewer",
-      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50793983\">Comments</a>"
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50803168\">Comments</a>"
     },
     {
-      "id": "ab94efdc8b9d8e60",
+      "id": "01cc0bebaf92ab2e",
       "source": "Hacker News Official",
-      "title": "GitHub needs collective moderation primitives",
-      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797440\">Comments</a>"
+      "title": "Ask HN: Is learning a waste of time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797973\">Comments</a>"
     },
     {
-      "id": "03939c1340568b5b",
+      "id": "88c9ca7a6d92cfa7",
       "source": "Hacker News Official",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50796259\">Comments</a>"
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50803387\">Comments</a>"
     },
     {
-      "id": "84f0988e2cb7d240",
+      "id": "462e27556203ee3e",
       "source": "Hacker News Official",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50793627\">Comments</a>"
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50800830\">Comments</a>"
     },
     {
-      "id": "d355d91fa1d4f88c",
+      "id": "1fa9dce91a5efb9a",
       "source": "Hacker News Official",
-      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-      "link": "https://www.runconverge.com/careers/product-engineer",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797518\">Comments</a>"
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "link": "https://est900.com/writeup",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50776954\">Comments</a>"
     },
     {
-      "id": "4b8f78ffde3403ce",
+      "id": "b76fe692c33c4fce",
       "source": "Hacker News Official",
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797321\">Comments</a>"
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50805124\">Comments</a>"
     },
     {
-      "id": "bd2a3ef93798587a",
+      "id": "1f700d41f830aaca",
       "source": "Hacker News Official",
-      "title": "If you use Tokio, you should override the default allocator",
-      "link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50762611\">Comments</a>"
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50796504\">Comments</a>"
     },
     {
-      "id": "2290f1eaecf9339b",
+      "id": "e0e03f2247270836",
       "source": "Hacker News Official",
-      "title": "Tesla and SpaceX end talks over merger",
-      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50794287\">Comments</a>"
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50799662\">Comments</a>"
     },
     {
-      "id": "8bbc84f21065b355",
+      "id": "933aa7836f41ed6c",
       "source": "Hacker News Official",
-      "title": "They are vibecoding in the field",
-      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50797510\">Comments</a>"
+      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50767286\">Comments</a>"
     },
     {
-      "id": "27d3bc1315282e1f",
+      "id": "152709a7adbf3240",
       "source": "Hacker News Official",
-      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-      "link": "https://news.ycombinator.com/item?id=50795410",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50795410\">Comments</a>"
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50802204\">Comments</a>"
+    },
+    {
+      "id": "972336b98b976099",
+      "source": "Hacker News Official",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "link": "https://defyallchallenges.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50799160\">Comments</a>"
     }
   ]
 }
