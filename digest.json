@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-08 17:50 UTC",
-  "count": 28,
-  "html": "<b>Security Update Regarding HashiCorp CI Systems</b> – <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">источник</a>. HashiCorp объявил о критической уязвимости в своих CI‑системах и выпустил патч, требующий немедленного обновления всех пайплайнов.  \n\n<b>Updates to R2 Pricing in 2027</b> – <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/\">источник</a>. Cloudflare опубликовал новые тарифы на объектное хранилище R2, включая изменения в стоимости запросов и хранения, что важно для расчётов масштабируемых бекендов.  \n\n<b>Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi</b> – <a href=\"https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi\">источник</a>. По данным Immunefi, количество взломов в криптопространстве выросло почти в три раза из‑за активного применения ИИ для поиска уязвимостей, что требует пересмотра практик аудита.  \n\n<b>SEC proposes broker‑dealer overhaul to bring crypto, securities under one roof</b> – <a href=\"https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities\">источник</a>. Комиссия США предлагает новые правила, позволяющие брокер‑дилерам предлагать как традиционные ценные бумаги, так и токенизированные активы, что изменит регулятивный ландшафт для разработчиков DeFi.  \n\n<b>Qivalis begins euro stablecoin rollout on Ethereum with select partners</b> – <a href=\"https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners\">источник</a>. Запуск евро‑стейблкоина EURqi на Ethereum открывает возможности интеграции регулятивно‑совместимых токенов в финансовые приложения.",
+  "updated_at": "2026-12-09 08:59 UTC",
+  "count": 24,
+  "html": "<b>Anneal – формальная верификация Rust‑программ в Lean 4</b> – <a href=\"https://github.com/google/anneal\">источник</a>. Инструмент от Google позволяет писать и проверять свойства Rust‑кода с помощью интерактивного доказательства в Lean 4.  \n\n<b>Chrome перешёл на гибридную пост‑квантовую подпись MLDSA + P‑256</b> – <a href=\"https://twitter.com/paulmillr/status/2129049156719427881\">источник</a>. Браузер теперь использует комбинированный алгоритм, устойчивый к квантовым атакам, для подписи конфигурационных файлов.  \n\n<b>Ethereum запустил пост‑квантовый тестнет</b> – <a href=\"https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Сеть тестирует новые квантово‑устойчивые криптографические примитивы, оценивая их влияние на производительность и совместимость.  \n\n<b>Megaport подтвердил компрометацию 5 серверов Latitude.sh</b> – <a href=\"https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Инцидент затронул инфраструктуру, обслуживающую валидаторы Solana, и подчёркивает важность строгих мер безопасности в облачных провайдерах.  \n\n<b>Bitcoin‑ETF привлекли $632 млн после шести недель оттоков</b> – <a href=\"https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Возврат капитала в спотовые Bitcoin‑ETF сигнализирует о возобновлении интереса институциональных инвесторов к криптовалюте.",
   "items": [
     {
-      "id": "5ea3947b89ea415b",
+      "id": "2a8403f274166054",
       "source": "Habr Лучшее за сутки",
-      "title": "Краткий толковый словарь новояза",
-      "link": "https://habr.com/ru/articles/1116978/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116978",
-      "desc": "<img src=\"https://habrastorage.org/extt/9c/31/d1/9c31d1c96a5d180079de2ae070179bfb.jpg\" /><p>В&nbsp;последнее время все чаще средства массовой информации используют какой‑то особый язык, не&nbsp;всегда понятный с&nbsp;первого раза. Под&nbsp;средствами массовой информации я подразумеваю не&nbsp;только госСМИ, не&nbsp;только частные широко известные СМИ, но&nbsp;и пресс‑службы крупных IT‑монополий, п"
+      "title": "Яндекс Забота, или Франшиза в шестьсот тысяч",
+      "link": "https://habr.com/ru/articles/1117170/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117170",
+      "desc": "<img src=\"https://habrastorage.org/extt/48/da/bd/48dabd239688fc6cf16f20ecd85b6584.png\" /><p><s>Ослик был сегодня зол…</s> Тьфу, это я тут узнал, что&nbsp;у&nbsp;меня появился ещё один повод заплатить Яндексу&nbsp;— как&nbsp;обычно, «необременительно для&nbsp;моего бюджета», но&nbsp;чтобы суммарно получилось достойно в&nbsp;масштабах страны и чтобы хватило на&nbsp;премии авторам задумки. Казалось&n"
     },
     {
-      "id": "27ce1697ffd873f2",
-      "source": "Hacker News Official",
-      "title": "Nano Banana 3",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810966\">Comments</a>"
+      "id": "b4b89a7c771b0762",
+      "source": "Habr Лучшее за сутки",
+      "title": "Как я хакнул кнопочный телефон от Samsung, превратил его в смартфон, и научил запускать нативный софт на C++",
+      "link": "https://habr.com/ru/companies/timeweb/articles/1116230/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116230",
+      "desc": "<img src=\"https://habrastorage.org/extt/d5/22/22/d52222c435cecaa06728dd00584550e7.jpg\" /><p><strong>Осторожно: Эта статья рассказывает о хардкорном реверс-инжиниринге простым и понятным языком. Если вам надоела ИИ-жвачка и вы скучаете по тому самому Хабру - статья обязательна к прочтению!</strong> Помните как в нулевых было модно прошивать свои Сименсы и Моторолы, чтобы добавить в них новый функци"
     },
     {
-      "id": "b52214ccbd596253",
-      "source": "Hacker News Official",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50807594\">Comments</a>"
+      "id": "7078156a0a7b5a06",
+      "source": "Habr Лучшее за сутки",
+      "title": "Поймать шум",
+      "link": "https://habr.com/ru/articles/1116318/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116318",
+      "desc": "<img src=\"https://habrastorage.org/extt/6f/4d/67/6f4d67a3df2a4f07fce978eac9aa60da.jpg\" /><p>Представьте, что из-за вашей духоты и упрямства однажды приходится ввести новые авиационные нормы для всего мира. А героям этой истории и представлять не нужно.  </p><p>Итак</p><p>Начало пятидесятых. Хромированные автомобили с плавниками, рок-н-ролл, реклама колы со льдом — сладкий оптимизм потребления с те"
     },
     {
-      "id": "7968dcae6a3e0fec",
+      "id": "b8c78fa40310b20a",
       "source": "Hacker News Official",
-      "title": "Updates to R2 Pricing in 2027",
-      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50809372\">Comments</a>"
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "link": "https://github.com/google/anneal",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818064\">Comments</a>"
     },
     {
-      "id": "07b098aa9652e687",
+      "id": "faa08e50f8a386e2",
       "source": "Hacker News Official",
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50809429\">Comments</a>"
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818663\">Comments</a>"
     },
     {
-      "id": "ec6fc739f664a3d2",
+      "id": "11733bba3803af12",
       "source": "Hacker News Official",
-      "title": "Donald Knuth, Near the End",
-      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50809071\">Comments</a>"
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50819142\">Comments</a>"
     },
     {
-      "id": "746e36a1457dfadf",
+      "id": "2bcf8e9d28859ebb",
       "source": "Hacker News Official",
-      "title": "Ten years ago I asked HN for help",
-      "link": "https://news.ycombinator.com/item?id=50805617",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50805617\">Comments</a>"
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "link": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50771154\">Comments</a>"
     },
     {
-      "id": "dd3328d3d7bf3dee",
+      "id": "c065b1239f22ca6f",
       "source": "Hacker News Official",
-      "title": "Ask HN: I'm Burned Out",
-      "link": "https://news.ycombinator.com/item?id=50808749",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50808749\">Comments</a>"
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50813672\">Comments</a>"
     },
     {
-      "id": "958e1d9dac31fe25",
+      "id": "8be501fd8bca355b",
       "source": "Hacker News Official",
-      "title": "Plasma physics progress towards fusion energy",
-      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810109\">Comments</a>"
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50813095\">Comments</a>"
     },
     {
-      "id": "736edbc8ffeb3357",
+      "id": "12451b772be60a4b",
       "source": "Hacker News Official",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50807349\">Comments</a>"
+      "title": "The 10 Levels of Shader Math",
+      "link": "https://fragcoord.xyz/t/tf1bv2g5",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780575\">Comments</a>"
     },
     {
-      "id": "22407ea86eed673a",
+      "id": "c4edf539eef4135c",
       "source": "Hacker News Official",
-      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810882\">Comments</a>"
+      "title": "State of AI, 2026",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810899\">Comments</a>"
     },
     {
-      "id": "8ddddf49f94604e2",
+      "id": "38e34383ead43184",
       "source": "Hacker News Official",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "link": "https://superspl.at/scene/5a0f9818",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50807506\">Comments</a>"
+      "title": "Building a networking switch ASIC chip",
+      "link": "https://essenceia.github.io/projects/expresso/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818230\">Comments</a>"
     },
     {
-      "id": "2cad0f44fbfbdc8d",
+      "id": "e6a936e0a1088186",
       "source": "Hacker News Official",
-      "title": "System Settings and its last mile problem",
-      "link": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50729107\">Comments</a>"
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "link": "https://daemonless.io/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818260\">Comments</a>"
     },
     {
-      "id": "f14a0ea640bf6348",
+      "id": "26edf30278d560a7",
       "source": "Hacker News Official",
-      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
-      "link": "https://www.nature.com/articles/s43247-025-02904-y",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50779353\">Comments</a>"
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773150\">Comments</a>"
     },
     {
-      "id": "fd94ea7409521a1e",
+      "id": "46a1a1054e10277d",
       "source": "Hacker News Official",
-      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50765356\">Comments</a>"
+      "title": "Local LLM development is here?",
+      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50806994\">Comments</a>"
     }
   ]
 }
