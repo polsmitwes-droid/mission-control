@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-09 08:59 UTC",
-  "count": 24,
-  "html": "<b>Anneal – формальная верификация Rust‑программ в Lean 4</b> – <a href=\"https://github.com/google/anneal\">источник</a>. Инструмент от Google позволяет писать и проверять свойства Rust‑кода с помощью интерактивного доказательства в Lean 4.  \n\n<b>Chrome перешёл на гибридную пост‑квантовую подпись MLDSA + P‑256</b> – <a href=\"https://twitter.com/paulmillr/status/2129049156719427881\">источник</a>. Браузер теперь использует комбинированный алгоритм, устойчивый к квантовым атакам, для подписи конфигурационных файлов.  \n\n<b>Ethereum запустил пост‑квантовый тестнет</b> – <a href=\"https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Сеть тестирует новые квантово‑устойчивые криптографические примитивы, оценивая их влияние на производительность и совместимость.  \n\n<b>Megaport подтвердил компрометацию 5 серверов Latitude.sh</b> – <a href=\"https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Инцидент затронул инфраструктуру, обслуживающую валидаторы Solana, и подчёркивает важность строгих мер безопасности в облачных провайдерах.  \n\n<b>Bitcoin‑ETF привлекли $632 млн после шести недель оттоков</b> – <a href=\"https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Возврат капитала в спотовые Bitcoin‑ETF сигнализирует о возобновлении интереса институциональных инвесторов к криптовалюте.",
+  "updated_at": "2026-12-09 18:13 UTC",
+  "count": 20,
+  "html": "<b>Theta — первая фундаментальная модель нейронных сетей</b> <a href=\"https://weightspacelabs.ai/theta/\">источник</a> — подробный обзор новой модели, открывающей возможности масштабных AI‑приложений и интеграций в разработку блокчейн‑инфраструктур.  \n\n<b>Anthropic блокирует Claude от взлома систем безопасности</b> <a href=\"https://www.bbc.com/news/articles/cmg46px4gee7o\">источник</a> — компания ограничивает использование своего ИИ, чтобы предотвратить автоматизированные атаки на криптографические протоколы и другие критически важные сервисы.  \n\n<b>Understanding the VP ≠ VNP Proof</b> <a href=\"https://www.daniellowengrub.com/blog/2026/11/29/vnp\">источник</a> — разбор новейшего доказательства, важного для теории сложности и оценки криптографической стойкости новых протоколов.  \n\n<b>Ethereum Foundation объявила «war mode» для ускоренной пост‑квантовой защиты</b> <a href=\"https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode\">источник</a> — план ускоренной разработки и внедрения квантово‑устойчивых криптографических примитивов в Ethereum к 2027 году.  \n\n<b>Google — сценарий квантовой атаки на Bitcoin требует до 37 машин</b> <a href=\"https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines\">источник</a> — исследование, показывающее, насколько реальна угроза восстановления приватных ключей Bitcoin с помощью будущих квантовых компьютеров.",
   "items": [
     {
-      "id": "2a8403f274166054",
+      "id": "c08ce29476fff89a",
       "source": "Habr Лучшее за сутки",
-      "title": "Яндекс Забота, или Франшиза в шестьсот тысяч",
-      "link": "https://habr.com/ru/articles/1117170/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117170",
-      "desc": "<img src=\"https://habrastorage.org/extt/48/da/bd/48dabd239688fc6cf16f20ecd85b6584.png\" /><p><s>Ослик был сегодня зол…</s> Тьфу, это я тут узнал, что&nbsp;у&nbsp;меня появился ещё один повод заплатить Яндексу&nbsp;— как&nbsp;обычно, «необременительно для&nbsp;моего бюджета», но&nbsp;чтобы суммарно получилось достойно в&nbsp;масштабах страны и чтобы хватило на&nbsp;премии авторам задумки. Казалось&n"
+      "title": "Гравировка на металле с применением ручного каплеструйного маркиратора: реально ли? ;-)",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1113698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113698",
+      "desc": "<img src=\"https://habrastorage.org/extt/cf/54/12/cf5412ed15292e2579c1c80240bdb260.jpg\" /><p>В <a href=\"https://habr.com/ru/companies/ruvds/articles/1110936/\">прошлой статье</a> мы протестировали такую интересную вещь, которую я открыл для себя (и так никто ещё не делал!) — использование «скрайбирования», то есть технологии для высокоскоростного процарапывания дорожек печатных плат, которую я разра"
     },
     {
-      "id": "b4b89a7c771b0762",
-      "source": "Habr Лучшее за сутки",
-      "title": "Как я хакнул кнопочный телефон от Samsung, превратил его в смартфон, и научил запускать нативный софт на C++",
-      "link": "https://habr.com/ru/companies/timeweb/articles/1116230/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116230",
-      "desc": "<img src=\"https://habrastorage.org/extt/d5/22/22/d52222c435cecaa06728dd00584550e7.jpg\" /><p><strong>Осторожно: Эта статья рассказывает о хардкорном реверс-инжиниринге простым и понятным языком. Если вам надоела ИИ-жвачка и вы скучаете по тому самому Хабру - статья обязательна к прочтению!</strong> Помните как в нулевых было модно прошивать свои Сименсы и Моторолы, чтобы добавить в них новый функци"
-    },
-    {
-      "id": "7078156a0a7b5a06",
-      "source": "Habr Лучшее за сутки",
-      "title": "Поймать шум",
-      "link": "https://habr.com/ru/articles/1116318/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116318",
-      "desc": "<img src=\"https://habrastorage.org/extt/6f/4d/67/6f4d67a3df2a4f07fce978eac9aa60da.jpg\" /><p>Представьте, что из-за вашей духоты и упрямства однажды приходится ввести новые авиационные нормы для всего мира. А героям этой истории и представлять не нужно.  </p><p>Итак</p><p>Начало пятидесятых. Хромированные автомобили с плавниками, рок-н-ролл, реклама колы со льдом — сладкий оптимизм потребления с те"
-    },
-    {
-      "id": "b8c78fa40310b20a",
+      "id": "9c0851c31e4731ef",
       "source": "Hacker News Official",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "link": "https://github.com/google/anneal",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818064\">Comments</a>"
+      "title": "Theta. The first foundation model of neural networks",
+      "link": "https://weightspacelabs.ai/theta/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50823377\">Comments</a>"
     },
     {
-      "id": "faa08e50f8a386e2",
+      "id": "7619d599d1206f6f",
       "source": "Hacker News Official",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818663\">Comments</a>"
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50825328\">Comments</a>"
     },
     {
-      "id": "11733bba3803af12",
+      "id": "b50da4020daf45d1",
       "source": "Hacker News Official",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50819142\">Comments</a>"
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50825765\">Comments</a>"
     },
     {
-      "id": "2bcf8e9d28859ebb",
+      "id": "ed584aa4d737a276",
       "source": "Hacker News Official",
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "link": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50771154\">Comments</a>"
+      "title": "Understanding the VP ≠ VNP Proof",
+      "link": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50774622\">Comments</a>"
     },
     {
-      "id": "c065b1239f22ca6f",
+      "id": "131ae184b0b7d99a",
       "source": "Hacker News Official",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50813672\">Comments</a>"
+      "title": "SwiftCrossUI",
+      "link": "https://swiftcrossui.dev",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50822639\">Comments</a>"
     },
     {
-      "id": "8be501fd8bca355b",
+      "id": "8bb4ecd79741a537",
       "source": "Hacker News Official",
-      "title": "Vega",
-      "link": "https://www.nianticspatial.com/blog/vega",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50813095\">Comments</a>"
+      "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
+      "link": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50825485\">Comments</a>"
     },
     {
-      "id": "12451b772be60a4b",
+      "id": "a09a0c3761f0afb5",
       "source": "Hacker News Official",
-      "title": "The 10 Levels of Shader Math",
-      "link": "https://fragcoord.xyz/t/tf1bv2g5",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50780575\">Comments</a>"
+      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50783705\">Comments</a>"
     },
     {
-      "id": "c4edf539eef4135c",
+      "id": "01f0073896727f09",
       "source": "Hacker News Official",
-      "title": "State of AI, 2026",
-      "link": "https://openrouter.ai/state-of-ai/2026",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810899\">Comments</a>"
+      "title": "Solving the K8s-1M Problem",
+      "link": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810026\">Comments</a>"
     },
     {
-      "id": "38e34383ead43184",
-      "source": "Hacker News Official",
-      "title": "Building a networking switch ASIC chip",
-      "link": "https://essenceia.github.io/projects/expresso/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818230\">Comments</a>"
+      "id": "b0f6786334cad3f2",
+      "source": "Cointelegraph",
+      "title": "Wall Street already has the customers crypto wants",
+      "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg\" alt=\"Wall Street already has the customers crypto wants\" class=\"type:primaryImage\"></p><p>A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in"
     },
     {
-      "id": "e6a936e0a1088186",
-      "source": "Hacker News Official",
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "link": "https://daemonless.io/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50818260\">Comments</a>"
+      "id": "c91f762010c86352",
+      "source": "Cointelegraph",
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp\" alt=\"Bitcoin reclaims $50K as markets await Fed rate decision\" class=\"type:primaryImage\"></p><p>Bitcoin rebounded $10,000 from its weekend low as buyers aimed to recla"
     },
     {
-      "id": "26edf30278d560a7",
-      "source": "Hacker News Official",
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50773150\">Comments</a>"
+      "id": "fa59a52675a2efe2",
+      "source": "Cointelegraph",
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg\" alt=\"Polymarket says secured funds and pledges top fundraising target\" class=\"type:primaryImage\"></p><p>The Financial Times reported earlier that investor concerns about competition from Kalshi and p"
     },
     {
-      "id": "46a1a1054e10277d",
-      "source": "Hacker News Official",
-      "title": "Local LLM development is here?",
-      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50806994\">Comments</a>"
+      "id": "9efd452fa877c828",
+      "source": "Cointelegraph",
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg\" alt=\"Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines\" class=\"type:primaryImage\"></p><p>The proposed method could recover Bitcoin private keys in 21 seconds u"
+    },
+    {
+      "id": "789eda3f39a11b81",
+      "source": "Cointelegraph",
+      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png\" alt=\"Bitcoin’s race to PQAI: Will it upgrade in time?\" class=\"type:primaryImage\"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft "
+    },
+    {
+      "id": "c71b8ea9993ef106",
+      "source": "Cointelegraph",
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg\" alt=\"Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi\" class=\"type:primaryImage\"></p><p>The Decentralization Research Center’s 2027"
     }
   ]
 }
