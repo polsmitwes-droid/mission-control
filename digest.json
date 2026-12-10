@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-09 18:13 UTC",
-  "count": 20,
-  "html": "<b>Theta — первая фундаментальная модель нейронных сетей</b> <a href=\"https://weightspacelabs.ai/theta/\">источник</a> — подробный обзор новой модели, открывающей возможности масштабных AI‑приложений и интеграций в разработку блокчейн‑инфраструктур.  \n\n<b>Anthropic блокирует Claude от взлома систем безопасности</b> <a href=\"https://www.bbc.com/news/articles/cmg46px4gee7o\">источник</a> — компания ограничивает использование своего ИИ, чтобы предотвратить автоматизированные атаки на криптографические протоколы и другие критически важные сервисы.  \n\n<b>Understanding the VP ≠ VNP Proof</b> <a href=\"https://www.daniellowengrub.com/blog/2026/11/29/vnp\">источник</a> — разбор новейшего доказательства, важного для теории сложности и оценки криптографической стойкости новых протоколов.  \n\n<b>Ethereum Foundation объявила «war mode» для ускоренной пост‑квантовой защиты</b> <a href=\"https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode\">источник</a> — план ускоренной разработки и внедрения квантово‑устойчивых криптографических примитивов в Ethereum к 2027 году.  \n\n<b>Google — сценарий квантовой атаки на Bitcoin требует до 37 машин</b> <a href=\"https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines\">источник</a> — исследование, показывающее, насколько реальна угроза восстановления приватных ключей Bitcoin с помощью будущих квантовых компьютеров.",
+  "updated_at": "2026-12-10 23:45 UTC",
+  "count": 34,
+  "html": "<b>GitLab pushes a prompt injection to every instance</b> – <a href=\"https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\">источник</a>.  Внезапный релиз GitLab добавил скрытый prompt‑инжекшн, демонстрируя новые векторы атак на CI/CD‑платформы.  \n\n<b>Gemini Transcribe 1</b> – <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">источник</a>.  Google представил модель Gemini, способную в реальном времени транскрибировать аудио с точностью, сравнимой с человеческой, открывая новые возможности для интеграции в крипто‑приложения.  \n\n<b>Romacs: Emacs in Rust, 180x Faster and Finally Multi‑threaded</b> – <a href=\"https://thanosapollo.org/posts/romacs-intro/\">источник</a>.  Переписанный на Rust редактор Emacs демонстрирует значительный прирост производительности и поддержку многопоточности, что полезно для разработки высоконагруженных блокчейн‑сервисов.  \n\n<b>Ethereum weighs greater power for large validators to counter quantum threats</b> – <a href=\"https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>.  Ethereum рассматривает изменение консенсуса, усиливая роль крупных валидаторов для внедрения квантово‑устойчивых криптографических примитивов.  \n\n<b>Coinbase sets January deadline for Bitcoin quantum security upgrades</b> – <a href=\"https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>.  Coinbase объявил о планах внедрить квантово‑защищённые подписи к биткоину к началу 2027 года, задав отраслевой стандарт защиты от будущих квантовых атак.",
   "items": [
     {
-      "id": "c08ce29476fff89a",
+      "id": "bdfa4d2169af3c15",
       "source": "Habr Лучшее за сутки",
-      "title": "Гравировка на металле с применением ручного каплеструйного маркиратора: реально ли? ;-)",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1113698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113698",
-      "desc": "<img src=\"https://habrastorage.org/extt/cf/54/12/cf5412ed15292e2579c1c80240bdb260.jpg\" /><p>В <a href=\"https://habr.com/ru/companies/ruvds/articles/1110936/\">прошлой статье</a> мы протестировали такую интересную вещь, которую я открыл для себя (и так никто ещё не делал!) — использование «скрайбирования», то есть технологии для высокоскоростного процарапывания дорожек печатных плат, которую я разра"
+      "title": "Теоретические основы вайб-кодинга. Быстро, дешево, хорошо",
+      "link": "https://habr.com/ru/articles/1116592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116592",
+      "desc": "<img src=\"https://habrastorage.org/extt/6d/c9/03/6dc903bd950776d17f0064d07c7d61ff.png\" /><p>Большие языковые модели с&nbsp;нами уже больше четырёх лет. Агенты&nbsp;(в юзабельном состоянии) — меньше двух лет. С&nbsp;одной стороны, времени прошло совсем немного, и ситуация продолжает динамично меняться: появляются новые модели, инструменты, harness’ы. С&nbsp;другой стороны, индустрии пора бы начинат"
     },
     {
-      "id": "9c0851c31e4731ef",
+      "id": "6fd817d4f1ba4367",
+      "source": "Habr Лучшее за сутки",
+      "title": "Итоги 2026 года. Поздравлять как будто не с чем",
+      "link": "https://habr.com/ru/articles/1117912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117912",
+      "desc": "<img src=\"https://habrastorage.org/extt/1a/56/de/1a56de13979bc6c99e1402e714e8d158.jpg\" /><p>Мы построили технологии, которые уронили себестоимость производства чего угодно — кода, лекарств, текстов, видео — почти до нуля. И в ту же секунду начали с азартом распускать и сокращать тех, кто должен был проверять, работает ли всё это на самом деле. Инструменты стали копеечными, а здравый смысл и ответс"
+    },
+    {
+      "id": "c5c2d67a19d46f65",
+      "source": "Habr Лучшее за сутки",
+      "title": "Особенности промышленного разведения синьоров",
+      "link": "https://habr.com/ru/articles/1117578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117578",
+      "desc": "<img src=\"https://habrastorage.org/extt/7d/9b/fc/7d9bfc3432a0104092c6a0c1b8c82f7e.png\" /><p>Недавно мне попалась на глаза статья Валерия Комягина <a href=\"https://habr.com/ru/articles/1116728/\" rel=\"noopener nofollow\">\"Сложная инженерная задача = почти гарантированное отсутствие прибыли\"</a>, а поскольку в игрострое за последние сорок лет тоже успели построить немало подобных заведений, у меня ест"
+    },
+    {
+      "id": "7fd163f1c2c24442",
+      "source": "Habr Лучшее за сутки",
+      "title": "Запас прочности. Октябрь в Yandex Cloud глазами команды облачной инфраструктуры",
+      "link": "https://habr.com/ru/companies/yandex/articles/1107098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107098",
+      "desc": "<img src=\"https://habrastorage.org/extt/d1/0a/cc/d10acc0d85495916b42bf948f84925d3.png\" /><p>Когда мы строим устойчивые системы, то стараемся готовиться не к конкретным авариям, а к целым классам отказов. Но даже хорошая подготовка не позволяет предусмотреть всё. В октябре Yandex Cloud за три дня потерял две зоны доступности. Хочу рассказать, какие из заложенных нами механизмов защиты сработали, гд"
+    },
+    {
+      "id": "69e2c2076d4044fa",
+      "source": "Habr Лучшее за сутки",
+      "title": "[Перевод] Почему мы так и не стали меньше работать?",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1117464/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117464",
+      "desc": "<img src=\"https://habrastorage.org/extt/27/6e/b5/276eb5778dcceb48d39f2d33f637d8bf.png\" /><p>В 1930 году Джон Кейнс предсказал, что к 2030 году рабочая неделя сократится до 15 часов. Производительность труда за час с тех пор выросла настолько, насколько он и предполагал, а вот продолжительность рабочего времени почти не изменилась. И, судя по всему, бо́льшая часть заработанных благодаря этому денег"
+    },
+    {
+      "id": "657c09a744f4c458",
       "source": "Hacker News Official",
-      "title": "Theta. The first foundation model of neural networks",
-      "link": "https://weightspacelabs.ai/theta/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50823377\">Comments</a>"
+      "title": "GitLab pushes a prompt injection to every instance",
+      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843712\">Comments</a>"
     },
     {
-      "id": "7619d599d1206f6f",
+      "id": "cb97825bf01ead38",
       "source": "Hacker News Official",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50825328\">Comments</a>"
+      "title": "Gemini Transcribe 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50841026\">Comments</a>"
     },
     {
-      "id": "b50da4020daf45d1",
+      "id": "0bc835283dd7bf6f",
       "source": "Hacker News Official",
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50825765\">Comments</a>"
+      "title": "Attention really is all you need",
+      "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843521\">Comments</a>"
     },
     {
-      "id": "ed584aa4d737a276",
+      "id": "09f11fd5dfe9b899",
       "source": "Hacker News Official",
-      "title": "Understanding the VP ≠ VNP Proof",
-      "link": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50774622\">Comments</a>"
+      "title": "Bring back netbooks please",
+      "link": "https://jetgirl.art/bring-back-netbooks-please/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50844197\">Comments</a>"
     },
     {
-      "id": "131ae184b0b7d99a",
+      "id": "71b135d99987d40e",
       "source": "Hacker News Official",
-      "title": "SwiftCrossUI",
-      "link": "https://swiftcrossui.dev",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50822639\">Comments</a>"
+      "title": "Visualizing code helps a lot",
+      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843876\">Comments</a>"
     },
     {
-      "id": "8bb4ecd79741a537",
+      "id": "b5d4e8f8fad73591",
       "source": "Hacker News Official",
-      "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
-      "link": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50825485\">Comments</a>"
+      "title": "Evangelion UI",
+      "link": "https://www.ff.bio/ui/evangelion",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50842081\">Comments</a>"
     },
     {
-      "id": "a09a0c3761f0afb5",
+      "id": "14f8c37b8be76e6c",
       "source": "Hacker News Official",
-      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-      "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50783705\">Comments</a>"
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843623\">Comments</a>"
     },
     {
-      "id": "01f0073896727f09",
+      "id": "5085980f99ddc5d7",
       "source": "Hacker News Official",
-      "title": "Solving the K8s-1M Problem",
-      "link": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50810026\">Comments</a>"
+      "title": "Qwen-SVG",
+      "link": "https://github.com/QwenLM/Qwen-SVG",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50837516\">Comments</a>"
     },
     {
-      "id": "b0f6786334cad3f2",
-      "source": "Cointelegraph",
-      "title": "Wall Street already has the customers crypto wants",
-      "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg\" alt=\"Wall Street already has the customers crypto wants\" class=\"type:primaryImage\"></p><p>A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in"
+      "id": "fd0a271ff97ebfed",
+      "source": "Hacker News Official",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "link": "https://thanosapollo.org/posts/romacs-intro/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50823234\">Comments</a>"
     },
     {
-      "id": "c91f762010c86352",
-      "source": "Cointelegraph",
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp\" alt=\"Bitcoin reclaims $50K as markets await Fed rate decision\" class=\"type:primaryImage\"></p><p>Bitcoin rebounded $10,000 from its weekend low as buyers aimed to recla"
-    },
-    {
-      "id": "fa59a52675a2efe2",
-      "source": "Cointelegraph",
-      "title": "Polymarket says secured funds and pledges top fundraising target",
-      "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg\" alt=\"Polymarket says secured funds and pledges top fundraising target\" class=\"type:primaryImage\"></p><p>The Financial Times reported earlier that investor concerns about competition from Kalshi and p"
-    },
-    {
-      "id": "9efd452fa877c828",
-      "source": "Cointelegraph",
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg\" alt=\"Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines\" class=\"type:primaryImage\"></p><p>The proposed method could recover Bitcoin private keys in 21 seconds u"
-    },
-    {
-      "id": "789eda3f39a11b81",
-      "source": "Cointelegraph",
-      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png\" alt=\"Bitcoin’s race to PQAI: Will it upgrade in time?\" class=\"type:primaryImage\"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft "
-    },
-    {
-      "id": "c71b8ea9993ef106",
-      "source": "Cointelegraph",
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg\" alt=\"Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi\" class=\"type:primaryImage\"></p><p>The Decentralization Research Center’s 2027"
+      "id": "3026c97b0e6ba32b",
+      "source": "Hacker News Official",
+      "title": "Grafana introduces open-weight models for Observability",
+      "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843120\">Comments</a>"
     }
   ]
 }
