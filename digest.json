@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-10 23:45 UTC",
-  "count": 34,
-  "html": "<b>GitLab pushes a prompt injection to every instance</b> – <a href=\"https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\">источник</a>.  Внезапный релиз GitLab добавил скрытый prompt‑инжекшн, демонстрируя новые векторы атак на CI/CD‑платформы.  \n\n<b>Gemini Transcribe 1</b> – <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">источник</a>.  Google представил модель Gemini, способную в реальном времени транскрибировать аудио с точностью, сравнимой с человеческой, открывая новые возможности для интеграции в крипто‑приложения.  \n\n<b>Romacs: Emacs in Rust, 180x Faster and Finally Multi‑threaded</b> – <a href=\"https://thanosapollo.org/posts/romacs-intro/\">источник</a>.  Переписанный на Rust редактор Emacs демонстрирует значительный прирост производительности и поддержку многопоточности, что полезно для разработки высоконагруженных блокчейн‑сервисов.  \n\n<b>Ethereum weighs greater power for large validators to counter quantum threats</b> – <a href=\"https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>.  Ethereum рассматривает изменение консенсуса, усиливая роль крупных валидаторов для внедрения квантово‑устойчивых криптографических примитивов.  \n\n<b>Coinbase sets January deadline for Bitcoin quantum security upgrades</b> – <a href=\"https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>.  Coinbase объявил о планах внедрить квантово‑защищённые подписи к биткоину к началу 2027 года, задав отраслевой стандарт защиты от будущих квантовых атак.",
+  "updated_at": "2026-12-12 00:10 UTC",
+  "count": 32,
+  "html": "<b>GPT‑6.3 Astra — новый конкурент Claude Fable 5.2</b> – <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">источник</a>. Модель предлагает почти в четыре раза более низкую стоимость за задачу, отставая от Claude Fable 5.2 лишь на один пункт по общему рейтингу.  \n\n<b>Cosmopolitan v5.0 — универсальная статически‑линкованная система</b> – <a href=\"https://github.com/jart/cosmopolitan/releases/tag/5.0.0\">источник</a>. Выпуск добавил поддержку ARM64, улучшил совместимость с Windows 10 + Linux и включил новые инструменты для отладки кроссплатформенных приложений.  \n\n<b>Jank переименован в ClojureNative</b> – <a href=\"https://jank-lang.org/blog/2026-12-11-clojurenative/\">источник</a>. Проект теперь позиционирует себя как «нативный» компилятор Clojure, генерирующий полностью статические бинарники без JVM.  \n\n<b>Ledger обнаружил ещё 7 приложений с уязвимостью приватных ключей</b> – <a href=\"https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin\">источник</a>. Обновление безопасности расширило список затронутых приложений, включая популярные кошельки Bitcoin, и предлагает патч‑обновления для всех пользователей.  \n\n<b>Zcash тестнет вводит пост‑квантовые адреса и замораживает депозиты Sapling</b> – <a href=\"https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits\">источник</a>. Новая версия тестовой сети экспериментирует с квантово‑устойчивыми подписью и временно блокирует новые вклады в протоколе Sapling для предотвращения конфликтов.",
   "items": [
     {
-      "id": "bdfa4d2169af3c15",
+      "id": "db847e6709bbe3fd",
       "source": "Habr Лучшее за сутки",
-      "title": "Теоретические основы вайб-кодинга. Быстро, дешево, хорошо",
-      "link": "https://habr.com/ru/articles/1116592/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116592",
-      "desc": "<img src=\"https://habrastorage.org/extt/6d/c9/03/6dc903bd950776d17f0064d07c7d61ff.png\" /><p>Большие языковые модели с&nbsp;нами уже больше четырёх лет. Агенты&nbsp;(в юзабельном состоянии) — меньше двух лет. С&nbsp;одной стороны, времени прошло совсем немного, и ситуация продолжает динамично меняться: появляются новые модели, инструменты, harness’ы. С&nbsp;другой стороны, индустрии пора бы начинат"
+      "title": "Объявлены победители премии Comedy Wildlife Photography Awards 2026 (осторожно, очень уморительно!)",
+      "link": "https://habr.com/ru/articles/1118068/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118068",
+      "desc": "<img src=\"https://habrastorage.org/extt/ee/f8/0f/eef80feda88ba5345a08c22d3c946ee5.jpg\" /><p>Организаторы природной фотопремии Comedy Wildlife Photography Awards 2026 <a href=\"https://www.comedywildlifephoto.com/gallery/nikon-comedy-wildlife-2026-competition-winners.php\" rel=\"noopener nofollow\">объявили</a> победителя в общем зачёте и лауреатов по отдельным номинациям из самых смешных фотографий жи"
     },
     {
-      "id": "6fd817d4f1ba4367",
+      "id": "a5588ad959d48f79",
       "source": "Habr Лучшее за сутки",
-      "title": "Итоги 2026 года. Поздравлять как будто не с чем",
-      "link": "https://habr.com/ru/articles/1117912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117912",
-      "desc": "<img src=\"https://habrastorage.org/extt/1a/56/de/1a56de13979bc6c99e1402e714e8d158.jpg\" /><p>Мы построили технологии, которые уронили себестоимость производства чего угодно — кода, лекарств, текстов, видео — почти до нуля. И в ту же секунду начали с азартом распускать и сокращать тех, кто должен был проверять, работает ли всё это на самом деле. Инструменты стали копеечными, а здравый смысл и ответс"
+      "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
+      "link": "https://habr.com/ru/articles/1117710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117710",
+      "desc": "<img src=\"https://habrastorage.org/extt/c1/e5/74/c1e57483b36055d355989fa89f354a81.png\" /><p>Учиться на пилота я начал на Cessna 140. Это двухместный самолётик с хвостовым колесом и мотором в 85 лошадиных сил: четыре цилиндра, карбюратор, никакой электроники. Кода ошибки у него не спросишь, приходится слушать. Ближе к концу обучения моему инструктору, а потом и мне, стало казаться, что обороты мото"
     },
     {
-      "id": "c5c2d67a19d46f65",
+      "id": "1796f973a0b778a0",
       "source": "Habr Лучшее за сутки",
-      "title": "Особенности промышленного разведения синьоров",
-      "link": "https://habr.com/ru/articles/1117578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117578",
-      "desc": "<img src=\"https://habrastorage.org/extt/7d/9b/fc/7d9bfc3432a0104092c6a0c1b8c82f7e.png\" /><p>Недавно мне попалась на глаза статья Валерия Комягина <a href=\"https://habr.com/ru/articles/1116728/\" rel=\"noopener nofollow\">\"Сложная инженерная задача = почти гарантированное отсутствие прибыли\"</a>, а поскольку в игрострое за последние сорок лет тоже успели построить немало подобных заведений, у меня ест"
+      "title": "Ритмика и мелодика нейротекстов, или…",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1116780/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116780",
+      "desc": "<img src=\"https://habrastorage.org/extt/7d/ff/1c/7dff1cb19c11e88717d3c5384d969443.png\" /><p>Привет, Хабр! Меня зовут Андрей и я редактор блога МТС. Как-то раз в комментариях разгорелась очередная дискуссия, что наш блог — рассадник <em>иишины</em> и гнать нас надо ссаными тряпками. Я спросил комментатора: а как он определяет генеративные тексты? И капитально задумался об этом сам. Чем конкретно от"
     },
     {
-      "id": "7fd163f1c2c24442",
-      "source": "Habr Лучшее за сутки",
-      "title": "Запас прочности. Октябрь в Yandex Cloud глазами команды облачной инфраструктуры",
-      "link": "https://habr.com/ru/companies/yandex/articles/1107098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107098",
-      "desc": "<img src=\"https://habrastorage.org/extt/d1/0a/cc/d10acc0d85495916b42bf948f84925d3.png\" /><p>Когда мы строим устойчивые системы, то стараемся готовиться не к конкретным авариям, а к целым классам отказов. Но даже хорошая подготовка не позволяет предусмотреть всё. В октябре Yandex Cloud за три дня потерял две зоны доступности. Хочу рассказать, какие из заложенных нами механизмов защиты сработали, гд"
-    },
-    {
-      "id": "69e2c2076d4044fa",
-      "source": "Habr Лучшее за сутки",
-      "title": "[Перевод] Почему мы так и не стали меньше работать?",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1117464/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117464",
-      "desc": "<img src=\"https://habrastorage.org/extt/27/6e/b5/276eb5778dcceb48d39f2d33f637d8bf.png\" /><p>В 1930 году Джон Кейнс предсказал, что к 2030 году рабочая неделя сократится до 15 часов. Производительность труда за час с тех пор выросла настолько, насколько он и предполагал, а вот продолжительность рабочего времени почти не изменилась. И, судя по всему, бо́льшая часть заработанных благодаря этому денег"
-    },
-    {
-      "id": "657c09a744f4c458",
+      "id": "1a6b30badb691c99",
       "source": "Hacker News Official",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843712\">Comments</a>"
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50857431\">Comments</a>"
     },
     {
-      "id": "cb97825bf01ead38",
+      "id": "2ae4826d00590771",
       "source": "Hacker News Official",
-      "title": "Gemini Transcribe 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50841026\">Comments</a>"
+      "title": "Portable Markdown – A PDF Alternative",
+      "link": "https://portablemarkdown.com",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859578\">Comments</a>"
     },
     {
-      "id": "0bc835283dd7bf6f",
+      "id": "42167409d519f2db",
       "source": "Hacker News Official",
-      "title": "Attention really is all you need",
-      "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843521\">Comments</a>"
+      "title": "Cosmopolitan v5.0",
+      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50860580\">Comments</a>"
     },
     {
-      "id": "09f11fd5dfe9b899",
+      "id": "2370802904862f53",
       "source": "Hacker News Official",
-      "title": "Bring back netbooks please",
-      "link": "https://jetgirl.art/bring-back-netbooks-please/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50844197\">Comments</a>"
+      "title": "Show HN: I built a retro game console for my kids",
+      "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50838363\">Comments</a>"
     },
     {
-      "id": "71b135d99987d40e",
+      "id": "afd6cada5b26de8c",
       "source": "Hacker News Official",
-      "title": "Visualizing code helps a lot",
-      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843876\">Comments</a>"
+      "title": "Jank is being renamed to ClojureNative",
+      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50857365\">Comments</a>"
     },
     {
-      "id": "b5d4e8f8fad73591",
+      "id": "4bd05a44d495c62f",
       "source": "Hacker News Official",
-      "title": "Evangelion UI",
-      "link": "https://www.ff.bio/ui/evangelion",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50842081\">Comments</a>"
+      "title": "PostHog got attacked and what we're doing about it",
+      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50860362\">Comments</a>"
     },
     {
-      "id": "14f8c37b8be76e6c",
+      "id": "aadd54951392e42a",
       "source": "Hacker News Official",
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843623\">Comments</a>"
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50850418\">Comments</a>"
     },
     {
-      "id": "5085980f99ddc5d7",
+      "id": "162f43b70ec5f1e1",
       "source": "Hacker News Official",
-      "title": "Qwen-SVG",
-      "link": "https://github.com/QwenLM/Qwen-SVG",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50837516\">Comments</a>"
+      "title": "Detecting unreported random number generation in scientific papers",
+      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859662\">Comments</a>"
     },
     {
-      "id": "fd0a271ff97ebfed",
+      "id": "a784a5303c5054c8",
       "source": "Hacker News Official",
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "link": "https://thanosapollo.org/posts/romacs-intro/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50823234\">Comments</a>"
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859326\">Comments</a>"
     },
     {
-      "id": "3026c97b0e6ba32b",
+      "id": "49f59cf45b79c949",
       "source": "Hacker News Official",
-      "title": "Grafana introduces open-weight models for Observability",
-      "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50843120\">Comments</a>"
+      "title": "A kind thing more people should do",
+      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859459\">Comments</a>"
+    },
+    {
+      "id": "ab402e77084387c4",
+      "source": "Hacker News Official",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50856761\">Comments</a>"
+    },
+    {
+      "id": "1dff474bfb30f170",
+      "source": "Hacker News Official",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "link": "https://arxiv.org/abs/2509.24372",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50855968\">Comments</a>"
     }
   ]
 }
