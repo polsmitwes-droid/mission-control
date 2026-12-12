@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-12 00:10 UTC",
-  "count": 32,
-  "html": "<b>GPT‑6.3 Astra — новый конкурент Claude Fable 5.2</b> – <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">источник</a>. Модель предлагает почти в четыре раза более низкую стоимость за задачу, отставая от Claude Fable 5.2 лишь на один пункт по общему рейтингу.  \n\n<b>Cosmopolitan v5.0 — универсальная статически‑линкованная система</b> – <a href=\"https://github.com/jart/cosmopolitan/releases/tag/5.0.0\">источник</a>. Выпуск добавил поддержку ARM64, улучшил совместимость с Windows 10 + Linux и включил новые инструменты для отладки кроссплатформенных приложений.  \n\n<b>Jank переименован в ClojureNative</b> – <a href=\"https://jank-lang.org/blog/2026-12-11-clojurenative/\">источник</a>. Проект теперь позиционирует себя как «нативный» компилятор Clojure, генерирующий полностью статические бинарники без JVM.  \n\n<b>Ledger обнаружил ещё 7 приложений с уязвимостью приватных ключей</b> – <a href=\"https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin\">источник</a>. Обновление безопасности расширило список затронутых приложений, включая популярные кошельки Bitcoin, и предлагает патч‑обновления для всех пользователей.  \n\n<b>Zcash тестнет вводит пост‑квантовые адреса и замораживает депозиты Sapling</b> – <a href=\"https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits\">источник</a>. Новая версия тестовой сети экспериментирует с квантово‑устойчивыми подписью и временно блокирует новые вклады в протоколе Sapling для предотвращения конфликтов.",
+  "updated_at": "2026-12-12 22:55 UTC",
+  "count": 21,
+  "html": "<b>Strata — Qwen4‑35B‑A3B на RTX 3070 8 ГБ (102 t/s) <a href=\"https://habr.com/ru/articles/1117150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117150\">источник</a></b> – демонстрация, как на обычном ноутбуке с RTX 3070 можно запускать крупную LLM‑модель Qwen4‑35B‑A3B со скоростью 102 токена в секунду.  \n\n<b>Meshtastic без иллюзий: 355 узлов в Москве и вокруг, почему высота важнее мощности и где эта связь выручает <a href=\"https://habr.com/ru/articles/1118542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118542\">источник</a></b> – практический разбор масштабной сети LoRa‑модулей, где показано, как высота установки антенн влияет на покрытие и надёжность связи.  \n\n<b>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre‑auth DoS, more <a href=\"https://www.openwall.com/lists/oss-security/2026/12/12/5\">источник</a></b> – подробный обзор уязвимостей в драйверах Wi‑Fi чипов MediaTek, включая обход аутентификации WPA3 и восстановление SAE‑ключей, что критично для разработчиков сетевого ПО.  \n\n<b>Critical security update in Home Assistant 2026.12.2 <a href=\"https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/\">источник</a></b> – важный патч, закрывающий несколько уязвимостей удалённого выполнения кода в популярной платформе автоматизации умного дома.  \n\n<b>Coinbase chief Armstrong says crypto will become preferred currency of AI <a href=\"https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a></b> – интервью с CEO Coinbase, где объясняется, почему криптовалюты с provable‑security свойствами могут стать основной валютой для AI‑систем.",
   "items": [
     {
-      "id": "db847e6709bbe3fd",
+      "id": "b931e83acf09701b",
       "source": "Habr Лучшее за сутки",
-      "title": "Объявлены победители премии Comedy Wildlife Photography Awards 2026 (осторожно, очень уморительно!)",
-      "link": "https://habr.com/ru/articles/1118068/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118068",
-      "desc": "<img src=\"https://habrastorage.org/extt/ee/f8/0f/eef80feda88ba5345a08c22d3c946ee5.jpg\" /><p>Организаторы природной фотопремии Comedy Wildlife Photography Awards 2026 <a href=\"https://www.comedywildlifephoto.com/gallery/nikon-comedy-wildlife-2026-competition-winners.php\" rel=\"noopener nofollow\">объявили</a> победителя в общем зачёте и лауреатов по отдельным номинациям из самых смешных фотографий жи"
+      "title": "Strata — Qwen4-35B‑A3B на RTX 3070 8 ГБ (102 t/s)",
+      "link": "https://habr.com/ru/articles/1117150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117150",
+      "desc": "<img src=\"https://habrastorage.org/extt/b0/41/e0/b041e0d46f4750ea82b07ea9b4113a41.png\" /><p>Про Страту на Хабре наверняка слышали многие, и многие ее щупали. И про Qwen4 аналогично. В целом скорее всего заголовок для многих тоже не станет неожиданностью, но я обязан написать об этом кейсе, просто потому, что он стал для меня неожиданностью.</p><p>Оказалось что на моем железе можно получить генерац"
     },
     {
-      "id": "a5588ad959d48f79",
+      "id": "a436c73712e7acb3",
       "source": "Habr Лучшее за сутки",
-      "title": "Как олдскульный авиамеханик уделал меня с Клодом и GPU",
-      "link": "https://habr.com/ru/articles/1117710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117710",
-      "desc": "<img src=\"https://habrastorage.org/extt/c1/e5/74/c1e57483b36055d355989fa89f354a81.png\" /><p>Учиться на пилота я начал на Cessna 140. Это двухместный самолётик с хвостовым колесом и мотором в 85 лошадиных сил: четыре цилиндра, карбюратор, никакой электроники. Кода ошибки у него не спросишь, приходится слушать. Ближе к концу обучения моему инструктору, а потом и мне, стало казаться, что обороты мото"
+      "title": "Meshtastic без иллюзий: 355 узлов в Москве и вокруг, почему высота важнее мощности и где эта связь выручает",
+      "link": "https://habr.com/ru/articles/1118542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118542",
+      "desc": "<img src=\"https://habrastorage.org/extt/79/61/8f/79618f0ffd57ceee526652d6a19e33de.png\" /><p>Отключения мобильного интернета стали привычными и в&nbsp;регионах, и в&nbsp;Москве. Я занимаюсь LoRa‑железом, и последний год ко мне чаще всего приходят с&nbsp;одним вопросом: как&nbsp;переписываться с&nbsp;соседом по&nbsp;СНТ, с&nbsp;группой на&nbsp;сплаве или&nbsp;с&nbsp;семьёй, если сотовой связи нет ил"
     },
     {
-      "id": "1796f973a0b778a0",
+      "id": "b0eebc0b8385fb88",
       "source": "Habr Лучшее за сутки",
-      "title": "Ритмика и мелодика нейротекстов, или…",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1116780/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116780",
-      "desc": "<img src=\"https://habrastorage.org/extt/7d/ff/1c/7dff1cb19c11e88717d3c5384d969443.png\" /><p>Привет, Хабр! Меня зовут Андрей и я редактор блога МТС. Как-то раз в комментариях разгорелась очередная дискуссия, что наш блог — рассадник <em>иишины</em> и гнать нас надо ссаными тряпками. Я спросил комментатора: а как он определяет генеративные тексты? И капитально задумался об этом сам. Чем конкретно от"
+      "title": "[Перевод] Взлом криптограммы в окне цюрихской юридической фирмы",
+      "link": "https://habr.com/ru/articles/1116654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116654",
+      "desc": "<img src=\"https://habrastorage.org/extt/c8/02/21/c8022169dd2813ef14613a4faccc52e0.jpg\" /><p>Если вы когда-нибудь окажетесь на трамвайной остановке Höschgasse в Цюрихе (<a href=\"https://maps.app.goo.gl/zdNsQf8ge4PMLmuo8\" rel=\"noopener nofollow\">ссылка на Google Street View</a>), то заметите какие-то странные символы внутри офисного здания по соседству.</p><p>Если вы, как и я, потратите некоторое вр"
     },
     {
-      "id": "1a6b30badb691c99",
+      "id": "3e80f8f72468b186",
       "source": "Hacker News Official",
-      "title": "GPT-6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50857431\">Comments</a>"
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50870018\">Comments</a>"
     },
     {
-      "id": "2ae4826d00590771",
+      "id": "02592788b837243f",
       "source": "Hacker News Official",
-      "title": "Portable Markdown – A PDF Alternative",
-      "link": "https://portablemarkdown.com",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859578\">Comments</a>"
+      "title": "The abc conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867875\">Comments</a>"
     },
     {
-      "id": "42167409d519f2db",
+      "id": "03fade185dea7601",
       "source": "Hacker News Official",
-      "title": "Cosmopolitan v5.0",
-      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50860580\">Comments</a>"
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50869920\">Comments</a>"
     },
     {
-      "id": "2370802904862f53",
+      "id": "432c58aad003066a",
       "source": "Hacker News Official",
-      "title": "Show HN: I built a retro game console for my kids",
-      "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50838363\">Comments</a>"
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50869674\">Comments</a>"
     },
     {
-      "id": "afd6cada5b26de8c",
+      "id": "072f3c385730ead7",
       "source": "Hacker News Official",
-      "title": "Jank is being renamed to ClojureNative",
-      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50857365\">Comments</a>"
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "link": "https://github.com/McFredward/TableTop-Beamer",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867196\">Comments</a>"
     },
     {
-      "id": "4bd05a44d495c62f",
+      "id": "92166f5e6b0d0983",
       "source": "Hacker News Official",
-      "title": "PostHog got attacked and what we're doing about it",
-      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50860362\">Comments</a>"
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867581\">Comments</a>"
     },
     {
-      "id": "aadd54951392e42a",
+      "id": "0f864c9067380a31",
       "source": "Hacker News Official",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "link": "https://openface.co/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50850418\">Comments</a>"
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50861722\">Comments</a>"
     },
     {
-      "id": "162f43b70ec5f1e1",
+      "id": "1c17f50e626d680d",
       "source": "Hacker News Official",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859662\">Comments</a>"
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867211\">Comments</a>"
     },
     {
-      "id": "a784a5303c5054c8",
+      "id": "424f274852d5f620",
       "source": "Hacker News Official",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859326\">Comments</a>"
+      "title": "A Brain Tumor Patient's Journey",
+      "link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50842627\">Comments</a>"
     },
     {
-      "id": "49f59cf45b79c949",
+      "id": "c246c7b30bfd0ae1",
       "source": "Hacker News Official",
-      "title": "A kind thing more people should do",
-      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50859459\">Comments</a>"
+      "title": "Ask HN: What are your favorite niche books?",
+      "link": "https://news.ycombinator.com/item?id=50865757",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50865757\">Comments</a>"
     },
     {
-      "id": "ab402e77084387c4",
+      "id": "6010052eb13ffffe",
       "source": "Hacker News Official",
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50856761\">Comments</a>"
+      "title": "Sony's Camera BootROM Backdoor",
+      "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50855927\">Comments</a>"
     },
     {
-      "id": "1dff474bfb30f170",
+      "id": "3162cb18ba14548e",
       "source": "Hacker News Official",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "link": "https://arxiv.org/abs/2509.24372",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50855968\">Comments</a>"
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50863065\">Comments</a>"
     }
   ]
 }
