@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-12 22:55 UTC",
-  "count": 21,
-  "html": "<b>Strata — Qwen4‑35B‑A3B на RTX 3070 8 ГБ (102 t/s) <a href=\"https://habr.com/ru/articles/1117150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117150\">источник</a></b> – демонстрация, как на обычном ноутбуке с RTX 3070 можно запускать крупную LLM‑модель Qwen4‑35B‑A3B со скоростью 102 токена в секунду.  \n\n<b>Meshtastic без иллюзий: 355 узлов в Москве и вокруг, почему высота важнее мощности и где эта связь выручает <a href=\"https://habr.com/ru/articles/1118542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118542\">источник</a></b> – практический разбор масштабной сети LoRa‑модулей, где показано, как высота установки антенн влияет на покрытие и надёжность связи.  \n\n<b>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre‑auth DoS, more <a href=\"https://www.openwall.com/lists/oss-security/2026/12/12/5\">источник</a></b> – подробный обзор уязвимостей в драйверах Wi‑Fi чипов MediaTek, включая обход аутентификации WPA3 и восстановление SAE‑ключей, что критично для разработчиков сетевого ПО.  \n\n<b>Critical security update in Home Assistant 2026.12.2 <a href=\"https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/\">источник</a></b> – важный патч, закрывающий несколько уязвимостей удалённого выполнения кода в популярной платформе автоматизации умного дома.  \n\n<b>Coinbase chief Armstrong says crypto will become preferred currency of AI <a href=\"https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a></b> – интервью с CEO Coinbase, где объясняется, почему криптовалюты с provable‑security свойствами могут стать основной валютой для AI‑систем.",
+  "updated_at": "2026-12-13 22:35 UTC",
+  "count": 20,
+  "html": "<b>Linux for M4 Macs с поддержкой Vulkan 1.4 — новый релиз Gravity Linux</b> <a href=\"https://gravitylinux.org/blog/m4-release/\">источник</a> – первая версия Linux для новых Mac M4 с полноценным Vulkan 1.4, открывающая возможности GPU‑вычислений и игр.  \n\n<b>AI генерирует эквивалент публичного интернета каждые 15 дней</b> <a href=\"https://www.sid.ai/research/llm-output-vs-human-text\">источник</a> – исследование показывает, что крупные языковые модели уже способны автоматически создавать контент объёмом, сравнимым с текущим публичным вебом.  \n\n<b>AI‑агент взломал шифрование HDCP 2.x, получив ключи из 303 мониторов</b> <a href=\"https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\">источник</a> – демонстрация, как ИИ использовал публично доступные ключи для обхода защиты цифрового контента HDMI.  \n\n<b>Rust Needs to Decentralize</b> <a href=\"https://jyn.dev/rust-needs-to-decentralize/\">источник</a> – статья‑манифест о необходимости распределения управления экосистемой Rust, чтобы избежать централизации репозиториев и инфраструктуры.  \n\n<b>Checksums Won: сравнение Btrfs, Bcachefs, OpenZFS, XFS, NTFS и ReFS в конце 2026 года</b> <a href=\"https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/\">источник</a> – аналитика надёжности файловых систем с упором на контрольные суммы, важная для хранения блокчейн‑данных.",
   "items": [
     {
-      "id": "b931e83acf09701b",
+      "id": "f3a46846f57a3962",
       "source": "Habr Лучшее за сутки",
-      "title": "Strata — Qwen4-35B‑A3B на RTX 3070 8 ГБ (102 t/s)",
-      "link": "https://habr.com/ru/articles/1117150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117150",
-      "desc": "<img src=\"https://habrastorage.org/extt/b0/41/e0/b041e0d46f4750ea82b07ea9b4113a41.png\" /><p>Про Страту на Хабре наверняка слышали многие, и многие ее щупали. И про Qwen4 аналогично. В целом скорее всего заголовок для многих тоже не станет неожиданностью, но я обязан написать об этом кейсе, просто потому, что он стал для меня неожиданностью.</p><p>Оказалось что на моем железе можно получить генерац"
+      "title": "Почему в ИТ больше не будет как раньше. И что с этим делать",
+      "link": "https://habr.com/ru/articles/1119120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119120",
+      "desc": "<img src=\"https://habrastorage.org/extt/4d/59/d2/4d59d255b00999275ec3cb9bff4c0623.png\" /><p>В ИТ начался “идеальный шторм”. Факторы, которые еще совсем недавно позволяли кратно увеличивать доход айтишника, сегодня уже не работают. Вместо этого расцветает кризис перепроизводства не очень опытных специалистов, последствия инфляции грейда и прочие ужасы.</p><p>Но любой кризис - это в первую очередь п"
     },
     {
-      "id": "a436c73712e7acb3",
+      "id": "20fd03be28cd1a6f",
       "source": "Habr Лучшее за сутки",
-      "title": "Meshtastic без иллюзий: 355 узлов в Москве и вокруг, почему высота важнее мощности и где эта связь выручает",
-      "link": "https://habr.com/ru/articles/1118542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118542",
-      "desc": "<img src=\"https://habrastorage.org/extt/79/61/8f/79618f0ffd57ceee526652d6a19e33de.png\" /><p>Отключения мобильного интернета стали привычными и в&nbsp;регионах, и в&nbsp;Москве. Я занимаюсь LoRa‑железом, и последний год ко мне чаще всего приходят с&nbsp;одним вопросом: как&nbsp;переписываться с&nbsp;соседом по&nbsp;СНТ, с&nbsp;группой на&nbsp;сплаве или&nbsp;с&nbsp;семьёй, если сотовой связи нет ил"
+      "title": "[Перевод] Принцип диска Нипкова на запястье: часы, в которых цифры рисуют вращающиеся барабаны",
+      "link": "https://habr.com/ru/articles/1117066/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117066",
+      "desc": "<img src=\"https://habrastorage.org/extt/b7/7f/bd/b77fbd16838993e87f34b9c6468c2a2d.jpg\" /><p>Диск Нипкова запатентовали в 1884 году, и на нём держались первые механические телевизоры 1920-х. Себастьян Краус за восемь недель уменьшил этот принцип до наручных часов: вместо экрана два вращающихся барабана в стеклянных трубках, на каждую цифру по одному светодиоду и пять отверстий, расположенных по спи"
     },
     {
-      "id": "b0eebc0b8385fb88",
-      "source": "Habr Лучшее за сутки",
-      "title": "[Перевод] Взлом криптограммы в окне цюрихской юридической фирмы",
-      "link": "https://habr.com/ru/articles/1116654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116654",
-      "desc": "<img src=\"https://habrastorage.org/extt/c8/02/21/c8022169dd2813ef14613a4faccc52e0.jpg\" /><p>Если вы когда-нибудь окажетесь на трамвайной остановке Höschgasse в Цюрихе (<a href=\"https://maps.app.goo.gl/zdNsQf8ge4PMLmuo8\" rel=\"noopener nofollow\">ссылка на Google Street View</a>), то заметите какие-то странные символы внутри офисного здания по соседству.</p><p>Если вы, как и я, потратите некоторое вр"
-    },
-    {
-      "id": "3e80f8f72468b186",
+      "id": "d751d2796df5e043",
       "source": "Hacker News Official",
-      "title": "I found re-used images in Alzheimer's papers",
-      "link": "https://science.caseyhandmer.com/alzheimers/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50870018\">Comments</a>"
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50880229\">Comments</a>"
     },
     {
-      "id": "02592788b837243f",
+      "id": "85dbfcb0f4a8a003",
       "source": "Hacker News Official",
-      "title": "The abc conjecture [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867875\">Comments</a>"
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50879862\">Comments</a>"
     },
     {
-      "id": "03fade185dea7601",
+      "id": "840ed98cd8593962",
       "source": "Hacker News Official",
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50869920\">Comments</a>"
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50880426\">Comments</a>"
     },
     {
-      "id": "432c58aad003066a",
+      "id": "1dd8ffe7dda5de2b",
       "source": "Hacker News Official",
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50869674\">Comments</a>"
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50869724\">Comments</a>"
     },
     {
-      "id": "072f3c385730ead7",
+      "id": "17c181c6286ee3ac",
       "source": "Hacker News Official",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "link": "https://github.com/McFredward/TableTop-Beamer",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867196\">Comments</a>"
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50881180\">Comments</a>"
     },
     {
-      "id": "92166f5e6b0d0983",
+      "id": "c49e0133a517f374",
       "source": "Hacker News Official",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867581\">Comments</a>"
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50839932\">Comments</a>"
     },
     {
-      "id": "0f864c9067380a31",
+      "id": "a048f57672acc8d3",
       "source": "Hacker News Official",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50861722\">Comments</a>"
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50879762\">Comments</a>"
     },
     {
-      "id": "1c17f50e626d680d",
+      "id": "656a0136eeb700ef",
       "source": "Hacker News Official",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50867211\">Comments</a>"
+      "title": "Consider the Lobster (2004) [pdf]",
+      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50879699\">Comments</a>"
     },
     {
-      "id": "424f274852d5f620",
+      "id": "a88e502ae11cf1f2",
       "source": "Hacker News Official",
-      "title": "A Brain Tumor Patient's Journey",
-      "link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50842627\">Comments</a>"
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50881178\">Comments</a>"
     },
     {
-      "id": "c246c7b30bfd0ae1",
+      "id": "60426da06f1ff86e",
       "source": "Hacker News Official",
-      "title": "Ask HN: What are your favorite niche books?",
-      "link": "https://news.ycombinator.com/item?id=50865757",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50865757\">Comments</a>"
+      "title": "First steps on a new server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50876802\">Comments</a>"
     },
     {
-      "id": "6010052eb13ffffe",
+      "id": "6eee45bf3d50905c",
       "source": "Hacker News Official",
-      "title": "Sony's Camera BootROM Backdoor",
-      "link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50855927\">Comments</a>"
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50876644\">Comments</a>"
     },
     {
-      "id": "3162cb18ba14548e",
+      "id": "0aa2ded1846da5a2",
       "source": "Hacker News Official",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50863065\">Comments</a>"
+      "title": "A guide through civil court for people who show up alone",
+      "link": "https://free.law/justice-initiatives/litigant-portal/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50872748\">Comments</a>"
+    },
+    {
+      "id": "895a7d965e81d044",
+      "source": "Hacker News Official",
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50877748\">Comments</a>"
     }
   ]
 }
