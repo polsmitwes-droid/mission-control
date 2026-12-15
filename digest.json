@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-13 22:35 UTC",
-  "count": 20,
-  "html": "<b>Linux for M4 Macs с поддержкой Vulkan 1.4 — новый релиз Gravity Linux</b> <a href=\"https://gravitylinux.org/blog/m4-release/\">источник</a> – первая версия Linux для новых Mac M4 с полноценным Vulkan 1.4, открывающая возможности GPU‑вычислений и игр.  \n\n<b>AI генерирует эквивалент публичного интернета каждые 15 дней</b> <a href=\"https://www.sid.ai/research/llm-output-vs-human-text\">источник</a> – исследование показывает, что крупные языковые модели уже способны автоматически создавать контент объёмом, сравнимым с текущим публичным вебом.  \n\n<b>AI‑агент взломал шифрование HDCP 2.x, получив ключи из 303 мониторов</b> <a href=\"https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\">источник</a> – демонстрация, как ИИ использовал публично доступные ключи для обхода защиты цифрового контента HDMI.  \n\n<b>Rust Needs to Decentralize</b> <a href=\"https://jyn.dev/rust-needs-to-decentralize/\">источник</a> – статья‑манифест о необходимости распределения управления экосистемой Rust, чтобы избежать централизации репозиториев и инфраструктуры.  \n\n<b>Checksums Won: сравнение Btrfs, Bcachefs, OpenZFS, XFS, NTFS и ReFS в конце 2026 года</b> <a href=\"https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/\">источник</a> – аналитика надёжности файловых систем с упором на контрольные суммы, важная для хранения блокчейн‑данных.",
+  "updated_at": "2026-12-15 03:11 UTC",
+  "count": 35,
+  "html": "<b>GPT‑6.3 Astra — мощный генератор видео и 3D‑моделей</b> <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">источник</a> — новая модель от OpenAI демонстрирует уровень качества видеоконтента и трехмерных сцен, сопоставимый с профессиональными инструментами, открывая новые возможности для автоматизации контента в проектах.<br>\n<b>DeepSeek‑v4.1‑Flash‑1214 — ускоренный LLM</b> <a href=\"https://api-docs.deepseek.com/zh-cn/updates/\">источник</a> — обновлённая версия модели DeepSeek предлагает вдвое быстрее инференс и улучшенную точность, что делает её привлекательной для интеграции в микросервисы и блокчейн‑приложения с ограниченными ресурсами.<br>\n<b>Gemini Agent — агентный AI от Google</b> <a href=\"https://gemini.google/overview/agent/\">источник</a> — платформа позволяет создавать автономные агенты, способные выполнять цепочки задач, включая взаимодействие с Web‑API и смарт‑контрактами, упрощая построение сложных децентрализованных сервисов.<br>\n<b>Trezor сообщает о новой утечке данных из Skladon, затронувшей 114 000 пользователей</b> <a href=\"https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers\">источник</a> — инцидент подчёркивает необходимость усиления практик безопасного хранения ключей и мониторинга фишинговых атак в криптовалютных проектах.<br>\n<b>Регулятор США запускает лицензирование стейблкоинов по новым федеральным правилам</b> <a href=\"https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules\">источник</a> — новые требования к прозрачности, резервам и аудиту влияют на архитектуру и комплаенс‑стратегию всех проектов, работающих со стейблкоинами в США.",
   "items": [
     {
-      "id": "f3a46846f57a3962",
+      "id": "6ceea96c451e1a2d",
       "source": "Habr Лучшее за сутки",
-      "title": "Почему в ИТ больше не будет как раньше. И что с этим делать",
-      "link": "https://habr.com/ru/articles/1119120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119120",
-      "desc": "<img src=\"https://habrastorage.org/extt/4d/59/d2/4d59d255b00999275ec3cb9bff4c0623.png\" /><p>В ИТ начался “идеальный шторм”. Факторы, которые еще совсем недавно позволяли кратно увеличивать доход айтишника, сегодня уже не работают. Вместо этого расцветает кризис перепроизводства не очень опытных специалистов, последствия инфляции грейда и прочие ужасы.</p><p>Но любой кризис - это в первую очередь п"
+      "title": "Вайб‑импотенция",
+      "link": "https://habr.com/ru/articles/1119526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119526",
+      "desc": "<p>Термин «вайб-импотенция», конечно, выдуманный. Я не смог подобрать более ёмкого определения для явления, о котором хочу поговорить. Надеюсь, в тексте мне удастся передать его суть, хоть это и нелегко.</p><p>Нелегко потому, что явление это – очень свежее. Оно буквально рождается на наших глазах, прямо сейчас. Кратко, вайб-импотенция – это неспособность решить сложную рабочую задачу без нейросети"
     },
     {
-      "id": "20fd03be28cd1a6f",
+      "id": "28c8be9974a314ac",
       "source": "Habr Лучшее за сутки",
-      "title": "[Перевод] Принцип диска Нипкова на запястье: часы, в которых цифры рисуют вращающиеся барабаны",
-      "link": "https://habr.com/ru/articles/1117066/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117066",
-      "desc": "<img src=\"https://habrastorage.org/extt/b7/7f/bd/b77fbd16838993e87f34b9c6468c2a2d.jpg\" /><p>Диск Нипкова запатентовали в 1884 году, и на нём держались первые механические телевизоры 1920-х. Себастьян Краус за восемь недель уменьшил этот принцип до наручных часов: вместо экрана два вращающихся барабана в стеклянных трубках, на каждую цифру по одному светодиоду и пять отверстий, расположенных по спи"
+      "title": "На что способна расцензуренная AI ОПГ?",
+      "link": "https://habr.com/ru/articles/1119590/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119590",
+      "desc": "<img src=\"https://habrastorage.org/extt/ed/a3/99/eda39950407200b7cf843a8c57825adc.png\" /><p>В прошлый раз я собирал умную штуку, которая умеет круглосуточно заниматься поиском и эксплуатацией извне уязвимостей чужих систем и после тех экспериментов я остался со слегка гнетущим внутри ощущением. </p><p>Но спустя некоторое время руки снова зачесались совместить треш и угар с тяжелой AI-инженерией. О"
     },
     {
-      "id": "d751d2796df5e043",
-      "source": "Hacker News Official",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "link": "https://gravitylinux.org/blog/m4-release/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50880229\">Comments</a>"
+      "id": "58727279f7204f84",
+      "source": "Habr Лучшее за сутки",
+      "title": "Как человечество договаривалось, который час. Часть 1",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1117528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117528",
+      "desc": "<img src=\"https://habrastorage.org/extt/14/54/e5/1454e5e640ef3a2e554a36ae1644d506.jpg\" /><p>Вы когда-нибудь задумывались, что мы все, вообще все, живём в одинаковом времени? У нас могут быть разные часовые пояса (некоторые даже со сдвигом на 30 минут), однако если кто-то назначит встречу в 12:00 МСК, то предельно ясно, КОГДА человек будет ждать нас в условленном месте. Ну или сам же туда опоздает."
     },
     {
-      "id": "85dbfcb0f4a8a003",
-      "source": "Hacker News Official",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50879862\">Comments</a>"
+      "id": "387496f3dbf4c25f",
+      "source": "Habr Лучшее за сутки",
+      "title": "Глазами противника: как в 1997 году без исходников вписали в DOOM2.EXE «картинку в картинке»",
+      "link": "https://habr.com/ru/articles/1119488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119488",
+      "desc": "<img src=\"https://habrastorage.org/extt/96/f1/9f/96f19f0795866943ac2e6afcdc704b21.png\" /><p>Кто играл в&nbsp;Doom II по&nbsp;модему, через нуль‑модемный кабель или&nbsp;по&nbsp;IPX в&nbsp;компьютерном классе, помнит deathmatch. Второй игрок прячется где‑то на&nbsp;MAP01, и единственное, что&nbsp;ты о&nbsp;нём знаешь, это цифра FRAG на&nbsp;статус‑баре.</p><p>А&nbsp;теперь представьте, что&nbsp;в&n"
     },
     {
-      "id": "840ed98cd8593962",
-      "source": "Hacker News Official",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "link": "https://news.ycombinator.com/item?id=50880426",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50880426\">Comments</a>"
+      "id": "b8e6a898eaef2099",
+      "source": "Habr Лучшее за сутки",
+      "title": "Изучили ВСЕ публичные каналы в MAX. Часть 1",
+      "link": "https://habr.com/ru/articles/1119362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119362",
+      "desc": "<img src=\"https://habrastorage.org/extt/5d/7d/a5/5d7da558ded546941646cb558072e3c9.png\" /><p>Изучили ВСЕ публичные каналы в MAX. Часть 1.</p><p>Привет, мы небольшая команда, ведущая паблик MadMaxDatamines, посвященный различным исследованиям и новостям про Макс в забавной форме. 8-9 октября мы скачали самый крупный агрегатор каналов в max - mxstat.ru (ныне maxads.ru) и хотим поделиться с вами тем, "
     },
     {
-      "id": "1dd8ffe7dda5de2b",
-      "source": "Hacker News Official",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50869724\">Comments</a>"
+      "id": "27cb297579ecb735",
+      "source": "Habr Лучшее за сутки",
+      "title": "Гид по накопителям энергии: Часть I. Гравитация против здравого смысла",
+      "link": "https://habr.com/ru/articles/1119302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119302",
+      "desc": "<img src=\"https://habrastorage.org/extt/23/98/5f/23985f643f785b5001acb17901cbd0a0.webp\" /><p>Литий-ионная батарея — лучшее, что случилось с вашим смартфоном и худшее, что может произойти с энергосистемой целой страны.</p><p>Я серьёзно. Пока техноблогеры обсуждают ёмкость очередного iPhone, инженеры-энергетики решают задачу другого порядка: как запитать десятимиллионный мегаполис безветренной пасму"
     },
     {
-      "id": "17c181c6286ee3ac",
+      "id": "e778e8e8502a35e8",
       "source": "Hacker News Official",
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50881180\">Comments</a>"
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50899404\">Comments</a>"
     },
     {
-      "id": "c49e0133a517f374",
+      "id": "d508b7de7adced7d",
       "source": "Hacker News Official",
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50839932\">Comments</a>"
+      "title": "Skydive",
+      "link": "https://openai.com/index/meet-skydive/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50895017\">Comments</a>"
     },
     {
-      "id": "a048f57672acc8d3",
+      "id": "289eaaa56b94bb30",
       "source": "Hacker News Official",
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50879762\">Comments</a>"
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50889013\">Comments</a>"
     },
     {
-      "id": "656a0136eeb700ef",
+      "id": "3f43d82ac2e19c50",
       "source": "Hacker News Official",
-      "title": "Consider the Lobster (2004) [pdf]",
-      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50879699\">Comments</a>"
+      "title": "Technical Review at Oxide",
+      "link": "https://rfd.shared.oxide.computer/rfd/0801",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50895419\">Comments</a>"
     },
     {
-      "id": "a88e502ae11cf1f2",
+      "id": "706c871b252b9b07",
       "source": "Hacker News Official",
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50881178\">Comments</a>"
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "link": "https://github.com/ds-kimi/keytremor",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50896804\">Comments</a>"
     },
     {
-      "id": "60426da06f1ff86e",
+      "id": "f0108664c27bcf3b",
       "source": "Hacker News Official",
-      "title": "First steps on a new server",
-      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50876802\">Comments</a>"
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50897197\">Comments</a>"
     },
     {
-      "id": "6eee45bf3d50905c",
+      "id": "1ec34529822cf97f",
       "source": "Hacker News Official",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50876644\">Comments</a>"
+      "title": "Gemini Agent",
+      "link": "https://gemini.google/overview/agent/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50893169\">Comments</a>"
     },
     {
-      "id": "0aa2ded1846da5a2",
+      "id": "15508f5a46788735",
       "source": "Hacker News Official",
-      "title": "A guide through civil court for people who show up alone",
-      "link": "https://free.law/justice-initiatives/litigant-portal/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50872748\">Comments</a>"
+      "title": "No home",
+      "link": "https://ethanmarcotte.com/wrote/no-home/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50894248\">Comments</a>"
     },
     {
-      "id": "895a7d965e81d044",
+      "id": "0cf82899bf295632",
       "source": "Hacker News Official",
-      "title": "Rust Needs to Decentralize",
-      "link": "https://jyn.dev/rust-needs-to-decentralize/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50877748\">Comments</a>"
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50899849\">Comments</a>"
     }
   ]
 }
