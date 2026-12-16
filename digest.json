@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-15 03:11 UTC",
-  "count": 35,
-  "html": "<b>GPT‑6.3 Astra — мощный генератор видео и 3D‑моделей</b> <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">источник</a> — новая модель от OpenAI демонстрирует уровень качества видеоконтента и трехмерных сцен, сопоставимый с профессиональными инструментами, открывая новые возможности для автоматизации контента в проектах.<br>\n<b>DeepSeek‑v4.1‑Flash‑1214 — ускоренный LLM</b> <a href=\"https://api-docs.deepseek.com/zh-cn/updates/\">источник</a> — обновлённая версия модели DeepSeek предлагает вдвое быстрее инференс и улучшенную точность, что делает её привлекательной для интеграции в микросервисы и блокчейн‑приложения с ограниченными ресурсами.<br>\n<b>Gemini Agent — агентный AI от Google</b> <a href=\"https://gemini.google/overview/agent/\">источник</a> — платформа позволяет создавать автономные агенты, способные выполнять цепочки задач, включая взаимодействие с Web‑API и смарт‑контрактами, упрощая построение сложных децентрализованных сервисов.<br>\n<b>Trezor сообщает о новой утечке данных из Skladon, затронувшей 114 000 пользователей</b> <a href=\"https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers\">источник</a> — инцидент подчёркивает необходимость усиления практик безопасного хранения ключей и мониторинга фишинговых атак в криптовалютных проектах.<br>\n<b>Регулятор США запускает лицензирование стейблкоинов по новым федеральным правилам</b> <a href=\"https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules\">источник</a> — новые требования к прозрачности, резервам и аудиту влияют на архитектуру и комплаенс‑стратегию всех проектов, работающих со стейблкоинами в США.",
+  "updated_at": "2026-12-16 02:48 UTC",
+  "count": 31,
+  "html": "<b>Researcher releases iOS zero‑day after no response from Apple</b> – <a href=\"https://github.com/lostfnm/hotd0g\">источник</a>: опубликован полностью эксплуатируемый iOS‑zero‑day, демонстрирующий уязвимость в ядре и вызывающий тревогу у мобильных разработчиков.<br>\n<b>OpenPilot 1.0 – открытая автопилотная платформа</b> – <a href=\"https://blog.comma.ai/openpilot1.0/\">источник</a>: представлена первая стабильная версия OpenPilot с поддержкой широкого спектра автомобилей и открытым SDK для интеграции.<br>\n<b>Go Contributions in the LLM Era</b> – <a href=\"https://go.dev/blog/llm-era\">источник</a>: анализ того, как большие языковые модели меняют процесс разработки на Go, включая автоматизацию кода и новые инструменты.<br>\n<b>Ethereum tests faster staking exits as $2B in ETH awaits withdrawal</b> – <a href=\"https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal\">источник</a>: тестируется ускоренный механизм вывода стейкинга в рамках обновления Glamsterdam, что важно для инфраструктуры валидаторов.<br>\n<b>Rushing to quantum‑safe wallets isn’t worth the risk, Ethereum dev says</b> – <a href=\"https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>: разработчик Ethereum предупреждает о преждевременном переходе к пост‑квантовым кошелькам из‑за потенциальных уязвимостей и несовместимостей.",
   "items": [
     {
-      "id": "6ceea96c451e1a2d",
+      "id": "194efc893e42c172",
       "source": "Habr Лучшее за сутки",
-      "title": "Вайб‑импотенция",
-      "link": "https://habr.com/ru/articles/1119526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119526",
-      "desc": "<p>Термин «вайб-импотенция», конечно, выдуманный. Я не смог подобрать более ёмкого определения для явления, о котором хочу поговорить. Надеюсь, в тексте мне удастся передать его суть, хоть это и нелегко.</p><p>Нелегко потому, что явление это – очень свежее. Оно буквально рождается на наших глазах, прямо сейчас. Кратко, вайб-импотенция – это неспособность решить сложную рабочую задачу без нейросети"
+      "title": "C 1 января многие Telegram-каналы потихоньку закроются. YouTube тоже подожмется",
+      "link": "https://habr.com/ru/articles/1120266/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120266",
+      "desc": "<img src=\"https://habrastorage.org/extt/bd/13/d5/bd13d506e06e40f7cf8195e68d19649d.jpg\" /><p>Да и вообще некоторой части блогерского контента, скорее всего, придет конец. Кратко о причине, а также о том, почему в России за четыре года так и не появилось аналога YouTube.</p> <a href=\"https://habr.com/ru/articles/1120266/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120266#habracut\">Чита"
     },
     {
-      "id": "28c8be9974a314ac",
+      "id": "affdad283e62f1d5",
       "source": "Habr Лучшее за сутки",
-      "title": "На что способна расцензуренная AI ОПГ?",
-      "link": "https://habr.com/ru/articles/1119590/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119590",
-      "desc": "<img src=\"https://habrastorage.org/extt/ed/a3/99/eda39950407200b7cf843a8c57825adc.png\" /><p>В прошлый раз я собирал умную штуку, которая умеет круглосуточно заниматься поиском и эксплуатацией извне уязвимостей чужих систем и после тех экспериментов я остался со слегка гнетущим внутри ощущением. </p><p>Но спустя некоторое время руки снова зачесались совместить треш и угар с тяжелой AI-инженерией. О"
+      "title": "Обход белых списков через Яндекс станцию",
+      "link": "https://habr.com/ru/articles/1119602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119602",
+      "desc": "<img src=\"https://habrastorage.org/extt/d4/2e/03/d42e0392bfa094ef2a2b0e3a1d6bc668.png\" /><p>Сделал обход белых списков через звонок на рутированную Яндекс станцию через прокси поверх SIP / RTP</p> <a href=\"https://habr.com/ru/articles/1119602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119602#habracut\">Читать далее</a>"
     },
     {
-      "id": "58727279f7204f84",
-      "source": "Habr Лучшее за сутки",
-      "title": "Как человечество договаривалось, который час. Часть 1",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1117528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117528",
-      "desc": "<img src=\"https://habrastorage.org/extt/14/54/e5/1454e5e640ef3a2e554a36ae1644d506.jpg\" /><p>Вы когда-нибудь задумывались, что мы все, вообще все, живём в одинаковом времени? У нас могут быть разные часовые пояса (некоторые даже со сдвигом на 30 минут), однако если кто-то назначит встречу в 12:00 МСК, то предельно ясно, КОГДА человек будет ждать нас в условленном месте. Ну или сам же туда опоздает."
-    },
-    {
-      "id": "387496f3dbf4c25f",
-      "source": "Habr Лучшее за сутки",
-      "title": "Глазами противника: как в 1997 году без исходников вписали в DOOM2.EXE «картинку в картинке»",
-      "link": "https://habr.com/ru/articles/1119488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119488",
-      "desc": "<img src=\"https://habrastorage.org/extt/96/f1/9f/96f19f0795866943ac2e6afcdc704b21.png\" /><p>Кто играл в&nbsp;Doom II по&nbsp;модему, через нуль‑модемный кабель или&nbsp;по&nbsp;IPX в&nbsp;компьютерном классе, помнит deathmatch. Второй игрок прячется где‑то на&nbsp;MAP01, и единственное, что&nbsp;ты о&nbsp;нём знаешь, это цифра FRAG на&nbsp;статус‑баре.</p><p>А&nbsp;теперь представьте, что&nbsp;в&n"
-    },
-    {
-      "id": "b8e6a898eaef2099",
-      "source": "Habr Лучшее за сутки",
-      "title": "Изучили ВСЕ публичные каналы в MAX. Часть 1",
-      "link": "https://habr.com/ru/articles/1119362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119362",
-      "desc": "<img src=\"https://habrastorage.org/extt/5d/7d/a5/5d7da558ded546941646cb558072e3c9.png\" /><p>Изучили ВСЕ публичные каналы в MAX. Часть 1.</p><p>Привет, мы небольшая команда, ведущая паблик MadMaxDatamines, посвященный различным исследованиям и новостям про Макс в забавной форме. 8-9 октября мы скачали самый крупный агрегатор каналов в max - mxstat.ru (ныне maxads.ru) и хотим поделиться с вами тем, "
-    },
-    {
-      "id": "27cb297579ecb735",
-      "source": "Habr Лучшее за сутки",
-      "title": "Гид по накопителям энергии: Часть I. Гравитация против здравого смысла",
-      "link": "https://habr.com/ru/articles/1119302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119302",
-      "desc": "<img src=\"https://habrastorage.org/extt/23/98/5f/23985f643f785b5001acb17901cbd0a0.webp\" /><p>Литий-ионная батарея — лучшее, что случилось с вашим смартфоном и худшее, что может произойти с энергосистемой целой страны.</p><p>Я серьёзно. Пока техноблогеры обсуждают ёмкость очередного iPhone, инженеры-энергетики решают задачу другого порядка: как запитать десятимиллионный мегаполис безветренной пасму"
-    },
-    {
-      "id": "e778e8e8502a35e8",
+      "id": "1331141b491dc772",
       "source": "Hacker News Official",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50899404\">Comments</a>"
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50912948\">Comments</a>"
     },
     {
-      "id": "d508b7de7adced7d",
+      "id": "924706e51d050e78",
       "source": "Hacker News Official",
-      "title": "Skydive",
-      "link": "https://openai.com/index/meet-skydive/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50895017\">Comments</a>"
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50906571\">Comments</a>"
     },
     {
-      "id": "289eaaa56b94bb30",
+      "id": "aac0e6565cdfb04a",
       "source": "Hacker News Official",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50889013\">Comments</a>"
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50910525\">Comments</a>"
     },
     {
-      "id": "3f43d82ac2e19c50",
+      "id": "2a0063895b87f7fc",
       "source": "Hacker News Official",
-      "title": "Technical Review at Oxide",
-      "link": "https://rfd.shared.oxide.computer/rfd/0801",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50895419\">Comments</a>"
+      "title": "OpenPilot 1.0",
+      "link": "https://blog.comma.ai/openpilot1.0/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50909348\">Comments</a>"
     },
     {
-      "id": "706c871b252b9b07",
+      "id": "9c626afa46de0734",
       "source": "Hacker News Official",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "link": "https://github.com/ds-kimi/keytremor",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50896804\">Comments</a>"
+      "title": "Gemini Decision 2",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50911482\">Comments</a>"
     },
     {
-      "id": "f0108664c27bcf3b",
+      "id": "e76a8dd793ac2ea5",
       "source": "Hacker News Official",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50897197\">Comments</a>"
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50913048\">Comments</a>"
     },
     {
-      "id": "1ec34529822cf97f",
+      "id": "15c0b4cb70ffa8d6",
       "source": "Hacker News Official",
-      "title": "Gemini Agent",
-      "link": "https://gemini.google/overview/agent/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50893169\">Comments</a>"
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50913660\">Comments</a>"
     },
     {
-      "id": "15508f5a46788735",
+      "id": "d950c4f64ab1c15d",
       "source": "Hacker News Official",
-      "title": "No home",
-      "link": "https://ethanmarcotte.com/wrote/no-home/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50894248\">Comments</a>"
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50912733\">Comments</a>"
     },
     {
-      "id": "0cf82899bf295632",
+      "id": "186008b2d11dcc3e",
       "source": "Hacker News Official",
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50899849\">Comments</a>"
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50913292\">Comments</a>"
+    },
+    {
+      "id": "9089fde58a2ad381",
+      "source": "Hacker News Official",
+      "title": "AI was cheap until we couldn't work without it",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50911359\">Comments</a>"
+    },
+    {
+      "id": "6dee9d87e9d020e0",
+      "source": "Hacker News Official",
+      "title": "Go Contributions in the LLM Era",
+      "link": "https://go.dev/blog/llm-era",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50905666\">Comments</a>"
+    },
+    {
+      "id": "3acaee064f26dab6",
+      "source": "Hacker News Official",
+      "title": "Principles of Loop Engineering",
+      "link": "https://jonathannen.com/principles-of-loop-engineering/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50903585\">Comments</a>"
+    },
+    {
+      "id": "01d3261e1aeab97f",
+      "source": "Hacker News Official",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "link": "https://news.ycombinator.com/item?id=50905886",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50905886\">Comments</a>"
     }
   ]
 }
