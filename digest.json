@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-16 02:48 UTC",
-  "count": 31,
-  "html": "<b>Researcher releases iOS zero‑day after no response from Apple</b> – <a href=\"https://github.com/lostfnm/hotd0g\">источник</a>: опубликован полностью эксплуатируемый iOS‑zero‑day, демонстрирующий уязвимость в ядре и вызывающий тревогу у мобильных разработчиков.<br>\n<b>OpenPilot 1.0 – открытая автопилотная платформа</b> – <a href=\"https://blog.comma.ai/openpilot1.0/\">источник</a>: представлена первая стабильная версия OpenPilot с поддержкой широкого спектра автомобилей и открытым SDK для интеграции.<br>\n<b>Go Contributions in the LLM Era</b> – <a href=\"https://go.dev/blog/llm-era\">источник</a>: анализ того, как большие языковые модели меняют процесс разработки на Go, включая автоматизацию кода и новые инструменты.<br>\n<b>Ethereum tests faster staking exits as $2B in ETH awaits withdrawal</b> – <a href=\"https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal\">источник</a>: тестируется ускоренный механизм вывода стейкинга в рамках обновления Glamsterdam, что важно для инфраструктуры валидаторов.<br>\n<b>Rushing to quantum‑safe wallets isn’t worth the risk, Ethereum dev says</b> – <a href=\"https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>: разработчик Ethereum предупреждает о преждевременном переходе к пост‑квантовым кошелькам из‑за потенциальных уязвимостей и несовместимостей.",
+  "updated_at": "2026-12-16 17:46 UTC",
+  "count": 26,
+  "html": "<b>Похоже, для Oracle VirtualBox настал конец пути</b> – <a href=\"https://habr.com/ru/articles/1120172/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120172\">Habr</a>: проект виртуализации от Oracle, открытый код, может быть прекращён, что повлияет на инфраструктуру разработки и тестирования.  \n\n<b>Viridian-8B: современная архитектура локальных LLM‑моделей</b> – <a href=\"https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112484\">Habr</a>: открытая локальная LLM‑модель 8 B параметров, превзошла аналогичные открытые модели и сопоставима с крупными коммерческими, полезна для внедрения ИИ‑функций без облака.  \n\n<b>Gemini Titanium</b> – <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">Google Blog</a>: новая серия моделей Gemini, ориентированная на кибер‑защиту и сложные задачи, демонстрирует прорыв в масштабируемости и безопасности ИИ‑систем.  \n\n<b>Decoupling the Unix Dynamic Linker from the C Library</b> – <a href=\"https://arxiv.org/abs/2612.23815\">arXiv</a>: исследование предлагает отделить динамический линкер от libc, что упрощает обновления и повышает безопасность системных бинарных файлов.  \n\n<b>ZKsync votes to end mandatory tokenholder approval for protocol upgrades</b> – <a href=\"https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">Cointelegraph</a>: протокол ZKsync меняет правила голосования, позволяя проводить апгрейды без обязательного одобрения держателей токенов, ускоряя развитие масштабируемых решений на базе zk‑rollup.",
   "items": [
     {
-      "id": "194efc893e42c172",
+      "id": "c2e0f8ff0a3f00e8",
       "source": "Habr Лучшее за сутки",
-      "title": "C 1 января многие Telegram-каналы потихоньку закроются. YouTube тоже подожмется",
-      "link": "https://habr.com/ru/articles/1120266/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120266",
-      "desc": "<img src=\"https://habrastorage.org/extt/bd/13/d5/bd13d506e06e40f7cf8195e68d19649d.jpg\" /><p>Да и вообще некоторой части блогерского контента, скорее всего, придет конец. Кратко о причине, а также о том, почему в России за четыре года так и не появилось аналога YouTube.</p> <a href=\"https://habr.com/ru/articles/1120266/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120266#habracut\">Чита"
+      "title": "Похоже, для Oracle VirtualBox настал конец пути",
+      "link": "https://habr.com/ru/articles/1120172/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120172",
+      "desc": "<img src=\"https://habrastorage.org/extt/aa/be/21/aabe21e609f2d598b7e7ce05b21870ec.jpg\" /><p>Похоже, для программного обеспечения виртуализации Oracle VirtualBox <a href=\"https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End\" rel=\"noopener nofollow\">настал</a> конец пути... Ещё один проект с открытым исходным кодом, доставшийся компании от Sun Microsystems, <a href=\"https://www.virtualbox.or"
     },
     {
-      "id": "affdad283e62f1d5",
+      "id": "e261f58f3d47a55f",
       "source": "Habr Лучшее за сутки",
-      "title": "Обход белых списков через Яндекс станцию",
-      "link": "https://habr.com/ru/articles/1119602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119602",
-      "desc": "<img src=\"https://habrastorage.org/extt/d4/2e/03/d42e0392bfa094ef2a2b0e3a1d6bc668.png\" /><p>Сделал обход белых списков через звонок на рутированную Яндекс станцию через прокси поверх SIP / RTP</p> <a href=\"https://habr.com/ru/articles/1119602/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119602#habracut\">Читать далее</a>"
+      "title": "Viridian-8B: современная архитектура локальных LLM-моделей",
+      "link": "https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112484",
+      "desc": "<img src=\"https://habrastorage.org/extt/73/34/3c/73343c876d63f090f8895c54a817c728.png\" /><p>Привет, Хабр! Сегодня мы выкладываем preview-версию <strong>полностью открытой локальной LLM</strong> — <strong>Viridian-8B</strong>, которая превосходит по основным бенчмаркам открытые модели схожего размера и токен-бюджета и по отдельным показателям сравнима с более крупными и дорогими моделями. Мы <stron"
     },
     {
-      "id": "1331141b491dc772",
-      "source": "Hacker News Official",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50912948\">Comments</a>"
+      "id": "c7520290364bd584",
+      "source": "Habr Лучшее за сутки",
+      "title": "Как я сделал себе Н.Музыку вместо всем известного приложения и стал немного счастливее",
+      "link": "https://habr.com/ru/articles/1120506/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120506",
+      "desc": "<img src=\"https://habrastorage.org/extt/29/1a/d9/291ad9530aa9df7e5e51e5177f9984bf.png\" /><p>После нескольких лет на&nbsp;Яндекс Музыке и двух месяцев ожидания черного экрана по 30–40&nbsp;секунд на&nbsp;iPhone 17&nbsp;Pro я не&nbsp;выдержал и собрал себе свой собственный iOS‑плеер, с&nbsp;переносом библиотеки из&nbsp;Яндекс музыки, мультиисточниковым поиском, компактным хранением треков и нормальн"
     },
     {
-      "id": "924706e51d050e78",
-      "source": "Hacker News Official",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "link": "https://github.com/lostfnm/hotd0g",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50906571\">Comments</a>"
+      "id": "a3acc55514874a68",
+      "source": "Habr Лучшее за сутки",
+      "title": "Лабораторный откачной пост своими руками. Часть 2. Средний вакуум",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1114574/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114574",
+      "desc": "<img src=\"https://habrastorage.org/extt/5f/82/a6/5f82a659967a6db7b150c1c22fcbaf82.jpg\" /><p>Ниже, почтенной&nbsp;публике представлен промежуточный отчёт о проделанной работе по сборке вакуумной установки для любительских домашних экспериментов. Установки&nbsp;<em>(откачного поста)</em>, в том числе и для обработки кустарных электровакуумных и газонаполненных приборов&nbsp;<em>(ламп)</em>. Собран и"
     },
     {
-      "id": "aac0e6565cdfb04a",
+      "id": "ebba7d7b1d91adf3",
       "source": "Hacker News Official",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "link": "https://www.health100.com/phr_privacy_policy",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50910525\">Comments</a>"
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921547\">Comments</a>"
     },
     {
-      "id": "2a0063895b87f7fc",
+      "id": "137ac446390a37cd",
       "source": "Hacker News Official",
-      "title": "OpenPilot 1.0",
-      "link": "https://blog.comma.ai/openpilot1.0/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50909348\">Comments</a>"
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "link": "https://www.allstate.com/serviceupdate",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921788\">Comments</a>"
     },
     {
-      "id": "9c626afa46de0734",
+      "id": "1f799485aff43d49",
       "source": "Hacker News Official",
-      "title": "Gemini Decision 2",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50911482\">Comments</a>"
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50920167\">Comments</a>"
     },
     {
-      "id": "e76a8dd793ac2ea5",
+      "id": "d753bf71acade803",
       "source": "Hacker News Official",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "link": "https://openintelligence.foundation/protect-open-models/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50913048\">Comments</a>"
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "link": "https://github.com/saadkamal/opensky",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50920909\">Comments</a>"
     },
     {
-      "id": "15c0b4cb70ffa8d6",
+      "id": "aaa6c19cded24313",
       "source": "Hacker News Official",
-      "title": "Way faster lossless compression with LLMs",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50913660\">Comments</a>"
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921426\">Comments</a>"
     },
     {
-      "id": "d950c4f64ab1c15d",
+      "id": "c3b58ac48be9a6e9",
       "source": "Hacker News Official",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50912733\">Comments</a>"
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "link": "https://arxiv.org/abs/2612.23815",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50919789\">Comments</a>"
     },
     {
-      "id": "186008b2d11dcc3e",
+      "id": "9fe2ff1a1a733f20",
       "source": "Hacker News Official",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50913292\">Comments</a>"
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "link": "https://www.workatastartup.com/jobs/130698",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50922351\">Comments</a>"
     },
     {
-      "id": "9089fde58a2ad381",
+      "id": "65813f7641660250",
       "source": "Hacker News Official",
-      "title": "AI was cheap until we couldn't work without it",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50911359\">Comments</a>"
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "link": "https://blog.ui.com/article/introducing-unifi-remote",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50918356\">Comments</a>"
     },
     {
-      "id": "6dee9d87e9d020e0",
+      "id": "76b5e6c25a21ec2b",
       "source": "Hacker News Official",
-      "title": "Go Contributions in the LLM Era",
-      "link": "https://go.dev/blog/llm-era",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50905666\">Comments</a>"
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921804\">Comments</a>"
     },
     {
-      "id": "3acaee064f26dab6",
+      "id": "11a94563aec9dbf1",
       "source": "Hacker News Official",
-      "title": "Principles of Loop Engineering",
-      "link": "https://jonathannen.com/principles-of-loop-engineering/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50903585\">Comments</a>"
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "link": "https://cloud-lab-lovis.vercel.app",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50917360\">Comments</a>"
     },
     {
-      "id": "01d3261e1aeab97f",
+      "id": "cd87ee94e4fbf958",
       "source": "Hacker News Official",
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "link": "https://news.ycombinator.com/item?id=50905886",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50905886\">Comments</a>"
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50919046\">Comments</a>"
     }
   ]
 }
