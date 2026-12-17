@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-16 17:46 UTC",
-  "count": 26,
-  "html": "<b>Похоже, для Oracle VirtualBox настал конец пути</b> – <a href=\"https://habr.com/ru/articles/1120172/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120172\">Habr</a>: проект виртуализации от Oracle, открытый код, может быть прекращён, что повлияет на инфраструктуру разработки и тестирования.  \n\n<b>Viridian-8B: современная архитектура локальных LLM‑моделей</b> – <a href=\"https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112484\">Habr</a>: открытая локальная LLM‑модель 8 B параметров, превзошла аналогичные открытые модели и сопоставима с крупными коммерческими, полезна для внедрения ИИ‑функций без облака.  \n\n<b>Gemini Titanium</b> – <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">Google Blog</a>: новая серия моделей Gemini, ориентированная на кибер‑защиту и сложные задачи, демонстрирует прорыв в масштабируемости и безопасности ИИ‑систем.  \n\n<b>Decoupling the Unix Dynamic Linker from the C Library</b> – <a href=\"https://arxiv.org/abs/2612.23815\">arXiv</a>: исследование предлагает отделить динамический линкер от libc, что упрощает обновления и повышает безопасность системных бинарных файлов.  \n\n<b>ZKsync votes to end mandatory tokenholder approval for protocol upgrades</b> – <a href=\"https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">Cointelegraph</a>: протокол ZKsync меняет правила голосования, позволяя проводить апгрейды без обязательного одобрения держателей токенов, ускоряя развитие масштабируемых решений на базе zk‑rollup.",
+  "updated_at": "2026-12-17 13:58 UTC",
+  "count": 31,
+  "html": "<b>Linux privilege escalation on every kernel from v4.20</b> – <a href=\"https://seclists.org/oss-sec/2026/q4/1214\">источник</a>. Уязвимость позволяет получить root‑доступ на всех версиях ядра Linux, начиная с 4.20, что критично для системных разработчиков.  \n\n<b>PgBouncer 1.26.2 fixes 10 CVEs, including login with the password “MD5”</b> – <a href=\"https://www.pgbouncer.org/changelog.html#pgbouncer-126x\">источник</a>. Обновление устраняет десятки уязвимостей, среди которых исправлена возможность аутентификации с паролем «MD5», важная для безопасного масштабирования PostgreSQL.  \n\n<b>Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</b> – <a href=\"https://redis.io/blog/security-incident-redis-development-systems-122026/\">источник</a>. Инцидент раскрывает утечку резервных копий, подчёркивая необходимость строгого контроля доступа к инфраструктуре Redis.  \n\n<b>Fireblocks claims its security tool prevented $500 M in potential crypto theft</b> – <a href=\"https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Компания демонстрирует, как их API‑защита блокирует AI‑поддерживаемые атаки, что актуально для разработчиков крипто‑инфраструктур.  \n\n<b>Zcash activates quantum‑resistant payments in latest network upgrade</b> – <a href=\"https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Обновление вводит постквантовые подписи, позволяя разработчикам интегрировать устойчивые к квантовым атакам транзакции.",
   "items": [
     {
-      "id": "c2e0f8ff0a3f00e8",
+      "id": "3e6511196248da6c",
       "source": "Habr Лучшее за сутки",
-      "title": "Похоже, для Oracle VirtualBox настал конец пути",
-      "link": "https://habr.com/ru/articles/1120172/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120172",
-      "desc": "<img src=\"https://habrastorage.org/extt/aa/be/21/aabe21e609f2d598b7e7ce05b21870ec.jpg\" /><p>Похоже, для программного обеспечения виртуализации Oracle VirtualBox <a href=\"https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End\" rel=\"noopener nofollow\">настал</a> конец пути... Ещё один проект с открытым исходным кодом, доставшийся компании от Sun Microsystems, <a href=\"https://www.virtualbox.or"
+      "title": "Карта школьного курса физики",
+      "link": "https://habr.com/ru/articles/1120870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120870",
+      "desc": "<img src=\"https://habrastorage.org/extt/08/3c/e8/083ce894b3bc0504268ca9961c98c93e.png\" /><p><a href=\"https://alphabet-physics.ru/physics-map/\" rel=\"noopener nofollow\">https://alphabet-physics.ru/physics-map/</a><br><br>Я учитель физики и из проблем, с которой я регулярно сталкиваюсь в своей работе, — фрагментарность знаний учеников.</p><p>Ученик может прекрасно решать задачи на закон сохранения эн"
     },
     {
-      "id": "e261f58f3d47a55f",
+      "id": "3f5f1550f479ed33",
       "source": "Habr Лучшее за сутки",
-      "title": "Viridian-8B: современная архитектура локальных LLM-моделей",
-      "link": "https://habr.com/ru/companies/sberbank/articles/1112484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112484",
-      "desc": "<img src=\"https://habrastorage.org/extt/73/34/3c/73343c876d63f090f8895c54a817c728.png\" /><p>Привет, Хабр! Сегодня мы выкладываем preview-версию <strong>полностью открытой локальной LLM</strong> — <strong>Viridian-8B</strong>, которая превосходит по основным бенчмаркам открытые модели схожего размера и токен-бюджета и по отдельным показателям сравнима с более крупными и дорогими моделями. Мы <stron"
+      "title": "«Вы в эфире, продолжайте печатать». Клавиатура за 600 рублей как пособие по радиоперехвату",
+      "link": "https://habr.com/ru/companies/bastion/articles/1117112/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117112",
+      "desc": "<img src=\"https://habrastorage.org/extt/fd/f3/0a/fdf30a08ccda802f661e117777cee192.png\" /><p>Всем привет! Я Иван Глинкин, руководитель отдела прикладных исследований в «Бастионе». На летней практике мы со студентами взяли популярную платформу YiCHiP YC1085, на базе которой выпускаются десятки моделей клавиатур по всему миру, и доказали, что нажатия клавиш можно перехватывать в диапазоне 2,4 ГГц.&nb"
     },
     {
-      "id": "c7520290364bd584",
-      "source": "Habr Лучшее за сутки",
-      "title": "Как я сделал себе Н.Музыку вместо всем известного приложения и стал немного счастливее",
-      "link": "https://habr.com/ru/articles/1120506/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120506",
-      "desc": "<img src=\"https://habrastorage.org/extt/29/1a/d9/291ad9530aa9df7e5e51e5177f9984bf.png\" /><p>После нескольких лет на&nbsp;Яндекс Музыке и двух месяцев ожидания черного экрана по 30–40&nbsp;секунд на&nbsp;iPhone 17&nbsp;Pro я не&nbsp;выдержал и собрал себе свой собственный iOS‑плеер, с&nbsp;переносом библиотеки из&nbsp;Яндекс музыки, мультиисточниковым поиском, компактным хранением треков и нормальн"
-    },
-    {
-      "id": "a3acc55514874a68",
-      "source": "Habr Лучшее за сутки",
-      "title": "Лабораторный откачной пост своими руками. Часть 2. Средний вакуум",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1114574/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114574",
-      "desc": "<img src=\"https://habrastorage.org/extt/5f/82/a6/5f82a659967a6db7b150c1c22fcbaf82.jpg\" /><p>Ниже, почтенной&nbsp;публике представлен промежуточный отчёт о проделанной работе по сборке вакуумной установки для любительских домашних экспериментов. Установки&nbsp;<em>(откачного поста)</em>, в том числе и для обработки кустарных электровакуумных и газонаполненных приборов&nbsp;<em>(ламп)</em>. Собран и"
-    },
-    {
-      "id": "ebba7d7b1d91adf3",
+      "id": "2934b9bf608131d3",
       "source": "Hacker News Official",
-      "title": "Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921547\">Comments</a>"
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>"
     },
     {
-      "id": "137ac446390a37cd",
+      "id": "ce029cb48018689e",
       "source": "Hacker News Official",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "link": "https://www.allstate.com/serviceupdate",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921788\">Comments</a>"
+      "title": "The end of Anna's Archive",
+      "link": "https://annas-archive.gl/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>"
     },
     {
-      "id": "1f799485aff43d49",
+      "id": "3d390c18efc3bce3",
       "source": "Hacker News Official",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50920167\">Comments</a>"
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50933107\">Comments</a>"
     },
     {
-      "id": "d753bf71acade803",
+      "id": "27e88fcdd4c75603",
       "source": "Hacker News Official",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "link": "https://github.com/saadkamal/opensky",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50920909\">Comments</a>"
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>"
     },
     {
-      "id": "aaa6c19cded24313",
+      "id": "66a7447e9d8bc4a3",
       "source": "Hacker News Official",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921426\">Comments</a>"
+      "title": "2027 is prime year",
+      "link": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50877720\">Comments</a>"
     },
     {
-      "id": "c3b58ac48be9a6e9",
+      "id": "113fa313f9bdecc1",
       "source": "Hacker News Official",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "link": "https://arxiv.org/abs/2612.23815",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50919789\">Comments</a>"
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50926931\">Comments</a>"
     },
     {
-      "id": "9fe2ff1a1a733f20",
+      "id": "0a572194eb253719",
       "source": "Hacker News Official",
-      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-      "link": "https://www.workatastartup.com/jobs/130698",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50922351\">Comments</a>"
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50928210\">Comments</a>"
     },
     {
-      "id": "65813f7641660250",
+      "id": "3a8822909f40e043",
       "source": "Hacker News Official",
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "link": "https://blog.ui.com/article/introducing-unifi-remote",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50918356\">Comments</a>"
+      "title": "Thailand to charge $13 entry fee",
+      "link": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50935665\">Comments</a>"
     },
     {
-      "id": "76b5e6c25a21ec2b",
+      "id": "e6bf2837a792c432",
       "source": "Hacker News Official",
-      "title": "AI Undermines Decades of Research on Effective Problem Solving",
-      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50921804\">Comments</a>"
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "link": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50866380\">Comments</a>"
     },
     {
-      "id": "11a94563aec9dbf1",
+      "id": "0ef50927254c66b4",
       "source": "Hacker News Official",
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "link": "https://cloud-lab-lovis.vercel.app",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50917360\">Comments</a>"
+      "title": "FreeBSD 15.2",
+      "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50900902\">Comments</a>"
     },
     {
-      "id": "cd87ee94e4fbf958",
+      "id": "2786623d50990ac8",
       "source": "Hacker News Official",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50919046\">Comments</a>"
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50928992\">Comments</a>"
+    },
+    {
+      "id": "8c3e034efc42cc5f",
+      "source": "Hacker News Official",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50924548\">Comments</a>"
+    },
+    {
+      "id": "c81a3d17ff63a6c8",
+      "source": "Hacker News Official",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50927560\">Comments</a>"
     }
   ]
 }
