@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-17 13:58 UTC",
-  "count": 31,
-  "html": "<b>Linux privilege escalation on every kernel from v4.20</b> – <a href=\"https://seclists.org/oss-sec/2026/q4/1214\">источник</a>. Уязвимость позволяет получить root‑доступ на всех версиях ядра Linux, начиная с 4.20, что критично для системных разработчиков.  \n\n<b>PgBouncer 1.26.2 fixes 10 CVEs, including login with the password “MD5”</b> – <a href=\"https://www.pgbouncer.org/changelog.html#pgbouncer-126x\">источник</a>. Обновление устраняет десятки уязвимостей, среди которых исправлена возможность аутентификации с паролем «MD5», важная для безопасного масштабирования PostgreSQL.  \n\n<b>Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</b> – <a href=\"https://redis.io/blog/security-incident-redis-development-systems-122026/\">источник</a>. Инцидент раскрывает утечку резервных копий, подчёркивая необходимость строгого контроля доступа к инфраструктуре Redis.  \n\n<b>Fireblocks claims its security tool prevented $500 M in potential crypto theft</b> – <a href=\"https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Компания демонстрирует, как их API‑защита блокирует AI‑поддерживаемые атаки, что актуально для разработчиков крипто‑инфраструктур.  \n\n<b>Zcash activates quantum‑resistant payments in latest network upgrade</b> – <a href=\"https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Обновление вводит постквантовые подписи, позволяя разработчикам интегрировать устойчивые к квантовым атакам транзакции.",
+  "updated_at": "2026-12-17 20:56 UTC",
+  "count": 21,
+  "html": "<b>Mistral 5 Nano and Flash</b> – <a href=\"https://mistral.ai/news/mistral-5/\">источник</a>. Новый набор моделей от Mistral обещает ускоренный inference и улучшенную эффективность, что актуально для разработки LLM‑приложений.  \n\n<b>Mojo v1.3.0</b> – <a href=\"https://mojolang.org/releases/v1.3.0/\">источник</a>. Выпуск добавил поддержку асинхронных задач и улучшения в системе типов, делая язык более пригодным для системного и AI‑программирования.  \n\n<b>Go 1.28 Release Candidate</b> – <a href=\"https://go.dev/doc/go1.28\">источник</a>. В версии 1.28 представлена новая сборка мусора и улучшения в работе с модулями, что ускорит разработку масштабируемых сервисов.  \n\n<b>S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base</b> – <a href=\"https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитика S&P подтверждает устойчивость Ethereum как платформы для DeFi, важной для инженеров, работающих с финансовыми смарт‑контрактами.  \n\n<b>Crypto theft hits record $10 B in 2026 as AI reshapes security threats: Chainalysis</b> – <a href=\"https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Отчёт Chainalysis показывает, как AI‑инструменты усиливают атаки на крипто‑активы, подчеркивая необходимость новых методов защиты в разработке.",
   "items": [
     {
-      "id": "3e6511196248da6c",
+      "id": "de3328e16fa12856",
       "source": "Habr Лучшее за сутки",
-      "title": "Карта школьного курса физики",
-      "link": "https://habr.com/ru/articles/1120870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120870",
-      "desc": "<img src=\"https://habrastorage.org/extt/08/3c/e8/083ce894b3bc0504268ca9961c98c93e.png\" /><p><a href=\"https://alphabet-physics.ru/physics-map/\" rel=\"noopener nofollow\">https://alphabet-physics.ru/physics-map/</a><br><br>Я учитель физики и из проблем, с которой я регулярно сталкиваюсь в своей работе, — фрагментарность знаний учеников.</p><p>Ученик может прекрасно решать задачи на закон сохранения эн"
+      "title": "Домиленд+: как Яндекс превратил удобное приложение для ЖКХ в рекламный баннер",
+      "link": "https://habr.com/ru/articles/1119348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119348",
+      "desc": "<img src=\"https://habrastorage.org/extt/14/35/f0/1435f08cb27dac32ef9f48e682670ce9.png\" /><p>С 2021 года я являюсь счастливым обладателем приложения “Домиленд” - приложение от УК с основными фичами: посмотреть камеры в онлайне, открыть дверь/калитку, посмотреть показания по счётчикам, платёжки, сделать заявку на пропуск, заявку в УК и тд. И вот, <a href=\"https://yandex.ru/company/news/01-12-05-2025"
     },
     {
-      "id": "3f5f1550f479ed33",
-      "source": "Habr Лучшее за сутки",
-      "title": "«Вы в эфире, продолжайте печатать». Клавиатура за 600 рублей как пособие по радиоперехвату",
-      "link": "https://habr.com/ru/companies/bastion/articles/1117112/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117112",
-      "desc": "<img src=\"https://habrastorage.org/extt/fd/f3/0a/fdf30a08ccda802f661e117777cee192.png\" /><p>Всем привет! Я Иван Глинкин, руководитель отдела прикладных исследований в «Бастионе». На летней практике мы со студентами взяли популярную платформу YiCHiP YC1085, на базе которой выпускаются десятки моделей клавиатур по всему миру, и доказали, что нажатия клавиш можно перехватывать в диапазоне 2,4 ГГц.&nb"
-    },
-    {
-      "id": "2934b9bf608131d3",
+      "id": "d2c5683a0005f254",
       "source": "Hacker News Official",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "link": "https://news.ycombinator.com/item?id=50927980",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>"
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50940325\">Comments</a>"
     },
     {
-      "id": "ce029cb48018689e",
+      "id": "de8f6d27aee50bd0",
       "source": "Hacker News Official",
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>"
+      "title": "Bill C-22's passage is a generational mistake",
+      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>"
     },
     {
-      "id": "3d390c18efc3bce3",
+      "id": "a510a3146ad2bf78",
       "source": "Hacker News Official",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50933107\">Comments</a>"
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>"
     },
     {
-      "id": "27e88fcdd4c75603",
+      "id": "699859a80f98f8df",
       "source": "Hacker News Official",
-      "title": "Own Your Phone",
-      "link": "https://www.ownyourphone.org/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>"
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50938868\">Comments</a>"
     },
     {
-      "id": "66a7447e9d8bc4a3",
+      "id": "9856517398c022d8",
       "source": "Hacker News Official",
-      "title": "2027 is prime year",
-      "link": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50877720\">Comments</a>"
+      "title": "Google Search now forcing login after 30 results",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50928360\">Comments</a>"
     },
     {
-      "id": "113fa313f9bdecc1",
+      "id": "293e9cf8213772ef",
       "source": "Hacker News Official",
-      "title": "Windscribe Is Leaving Canada",
-      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50926931\">Comments</a>"
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50939439\">Comments</a>"
     },
     {
-      "id": "0a572194eb253719",
+      "id": "1562478d0af338d4",
       "source": "Hacker News Official",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "link": "https://seclists.org/oss-sec/2026/q4/1214",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50928210\">Comments</a>"
+      "title": "Unshredding the Epstein Files",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50930817\">Comments</a>"
     },
     {
-      "id": "3a8822909f40e043",
+      "id": "2b09f70be9c11bce",
       "source": "Hacker News Official",
-      "title": "Thailand to charge $13 entry fee",
-      "link": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50935665\">Comments</a>"
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50927911\">Comments</a>"
     },
     {
-      "id": "e6bf2837a792c432",
+      "id": "7f313bc976df277f",
       "source": "Hacker News Official",
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "link": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50866380\">Comments</a>"
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50940786\">Comments</a>"
     },
     {
-      "id": "0ef50927254c66b4",
+      "id": "2d5691fa8074f856",
       "source": "Hacker News Official",
-      "title": "FreeBSD 15.2",
-      "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50900902\">Comments</a>"
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "link": "https://news.ycombinator.com/item?id=50936177",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50936177\">Comments</a>"
     },
     {
-      "id": "2786623d50990ac8",
+      "id": "eb570c8874224c4b",
       "source": "Hacker News Official",
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50928992\">Comments</a>"
+      "title": "Go 1.28 Release Candidate is released",
+      "link": "https://go.dev/doc/go1.28",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50938897\">Comments</a>"
     },
     {
-      "id": "8c3e034efc42cc5f",
+      "id": "076a31435fcbbde2",
       "source": "Hacker News Official",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50924548\">Comments</a>"
+      "title": "Evolving a Coding Font for Astigmatism",
+      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50926093\">Comments</a>"
     },
     {
-      "id": "c81a3d17ff63a6c8",
+      "id": "382d0e7773967fd4",
       "source": "Hacker News Official",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "link": "https://wisdomtable.ai/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50927560\">Comments</a>"
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "link": "https://tasklet.ai/careers/customer-success-engineer",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50938786\">Comments</a>"
+    },
+    {
+      "id": "968f3faff706db5a",
+      "source": "Hacker News Official",
+      "title": "Internet Friends",
+      "link": "https://xkcd.com/3338/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50924121\">Comments</a>"
     }
   ]
 }
