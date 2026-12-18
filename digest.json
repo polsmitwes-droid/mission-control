@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-18 13:38 UTC",
-  "count": 24,
-  "html": "<b>Bitcoin‑разработчики представили «Waystone» — защиту от квантовых атак</b> <a href=\"https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – новый протокол, позволяющий пользователям управлять пост‑квантовыми ключами и защищать свои BTC от потенциальных квантовых угроз.  \n\n<b>Aave планирует вложить $53 млн в погашение долга Kelp на Ethereum</b> <a href=\"https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – решение, которое покажет, как крупные DeFi‑протоколы могут использовать свои резервы для стабилизации экосистемы после эксплойтов.  \n\n<b>IP‑адреса пользователей могут храниться провайдерами в Германии</b> <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\">источник</a> – закон, который изменит требования к конфиденциальности и логированию в сетевых сервисах, важный для разработчиков, работающих с пользовательскими данными.  \n\n<b>Уязвимость в Keycloak: обход аутентификации и захват аккаунтов</b> <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-127227\">источник</a> – критический баг, позволяющий атакующим получить полный контроль над системами, использующими популярный Identity‑Provider.  \n\n<b>NoModem – LTE на ESP32‑S3 без модема и SIM‑карты за $5</b> <a href=\"https://github.com/jonathanmuller/NoModem\">источник</a> – открытый проект, демонстрирующий, как построить полностью программный LTE‑модуль, открывающий новые возможности для IoT‑устройств.",
+  "updated_at": "2026-12-18 20:56 UTC",
+  "count": 18,
+  "html": "<b>Gemini Helium – новые модели от Google</b> <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">источник</a> – анонс серии моделей Gemini с улучшенной архитектурой и поддержкой более эффективных запросов, важных для разработки AI‑приложений.  \n\n<b>Run Gemma 4 быстрее на десктопе с LiteRT‑ускорителями</b> <a href=\"https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/\">источник</a> – Google представил ускорители LiteRT, позволяющие запускать крупную модель Gemma 4 в реальном времени на обычных ПК, что открывает новые возможности локального AI.  \n\n<b>GPT‑Live‑1.2 с полно‑дуплексным видео</b> <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">источник</a> – обновление GPT‑Live, добавляющее одновременную обработку видеопотока и текста, полезное для интерактивных приложений и мультимедийных сервисов.  \n\n<b>Bitget получает лицензию VASP в Дубае для спотовой и маржинальной торговли</b> <a href=\"https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara\">источник</a> – первая в ОАЭ лицензия, позволяющая Bitget предлагать маржинальную торговлю с кредитным плечом до 5×, важная новость для крипто‑инженеров, работающих с регуляцией и инфраструктурой.  \n\n<b>SEC staff одобрил облегчение для токенизации акций Bullish и Equiniti</b> <a href=\"https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization\">источник</a> – регуляторный прецедент, упрощающий выпуск токенизированных ценных бумаг, что влияет на дизайн и комплаенс крипто‑платформ.",
   "items": [
     {
-      "id": "35d022ca269c156a",
+      "id": "32b84501f72833ad",
       "source": "Habr Лучшее за сутки",
-      "title": "Пользователи пожаловались на списания до 60 тыс. рублей за долги по «Яндекс Станциям»",
-      "link": "https://habr.com/ru/articles/1121210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121210",
-      "desc": "<img src=\"https://habrastorage.org/extt/47/5c/ac/475cac544afef13bd7883f39cd776bf5.jpg\" /><p>Пользователи «Яндекса» массово жалуются на&nbsp;попытки списать с&nbsp;их карт от 7&nbsp;тыс. до 60&nbsp;тыс. рублей за «Яндекс Плюс». Об&nbsp;этом <a href=\"https://kod.ru/yandex-plus-spisaniya\" rel=\"noopener nofollow\">сообщает</a> «Код.ру» со ссылкой на&nbsp;посты из&nbsp;соцсетей.</p> <a href=\"https://hab"
+      "title": "Конец математики какой мы ее знаем",
+      "link": "https://habr.com/ru/articles/1120816/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120816",
+      "desc": "<img src=\"https://habrastorage.org/extt/59/34/76/59347691833fbb8b27dce4c5418da7fa.jpg\" /><p>Этой осенью меня завалило новостями про то что математики вместе с нейросетями надоказывали кучу всякого важного и решили аж две проблемы тысячелетия. Я мало в этом понимал и решил разобраться поподробнее, потому что ну уж слишком хайповые новости. <br><br>Мне стало интересно насколько это все правда и наск"
     },
     {
-      "id": "db163c40d8611060",
-      "source": "Habr Лучшее за сутки",
-      "title": "Anna's Archive объявил о прекращении работы",
-      "link": "https://habr.com/ru/articles/1121032/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121032",
-      "desc": "<img src=\"https://habrastorage.org/extt/b8/7c/9a/b87c9ae0f72c9a2391f9ff9945f7cc14.png\" /><p>Открытый научно-популярный проект Anna’s Archive <a href=\"https://annas-archive.gl/\" rel=\"noopener nofollow\">объявил</a> о прекращении работы. Команда потеряла доступ к серверам, данным и большей части пожертвований. Уже несколько лет с открытой библиотекой боролись издательства, компании и правоохранительн"
-    },
-    {
-      "id": "0be6e21ab9878e0b",
+      "id": "422c14a3f6ccdcf8",
       "source": "Hacker News Official",
-      "title": "Show HN: Everything Is Shit Now",
-      "link": "https://enshittification.peng.ly/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950460\">Comments</a>"
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50955002\">Comments</a>"
     },
     {
-      "id": "cdad49cf9370fcc8",
+      "id": "f6de8fae77277eed",
       "source": "Hacker News Official",
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950000\">Comments</a>"
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50956530\">Comments</a>"
     },
     {
-      "id": "a42ddbd5edf496d4",
+      "id": "bcd83a8c656f002a",
       "source": "Hacker News Official",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50948647\">Comments</a>"
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50954980\">Comments</a>"
     },
     {
-      "id": "174b9762978ab635",
+      "id": "54074e258ff9ea75",
       "source": "Hacker News Official",
-      "title": "The Hacker News community in your city",
-      "link": "https://meet.hn",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50947153\">Comments</a>"
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50953208\">Comments</a>"
     },
     {
-      "id": "38ecc9cd9f7ba667",
+      "id": "d5f66f509930544b",
       "source": "Hacker News Official",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "link": "https://github.com/jonathanmuller/NoModem",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50947421\">Comments</a>"
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50953587\">Comments</a>"
     },
     {
-      "id": "742a545ebc32d344",
+      "id": "dac1308081e24a48",
       "source": "Hacker News Official",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "link": "https://news.ycombinator.com/item?id=50950472",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950472\">Comments</a>"
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50955223\">Comments</a>"
     },
     {
-      "id": "2a26ba02543d4e69",
+      "id": "3a13c726594b47ff",
       "source": "Hacker News Official",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "link": "https://github.com/web-casa/divemakeup",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50947359\">Comments</a>"
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50952346\">Comments</a>"
     },
     {
-      "id": "c6be603130dc4e0d",
+      "id": "7b7d152b61d75f88",
       "source": "Hacker News Official",
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950255\">Comments</a>"
+      "title": "The Future of Libjpeg-Turbo",
+      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50951802\">Comments</a>"
     },
     {
-      "id": "ff5abac2887fdba5",
+      "id": "496e24f305498e1d",
       "source": "Hacker News Official",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "link": "https://support.google.com/mail/answer/17101213?hl=en",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50931799\">Comments</a>"
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50953345\">Comments</a>"
     },
     {
-      "id": "d13e3b05480296f0",
+      "id": "7d0d14a724acd389",
       "source": "Hacker News Official",
-      "title": "Show HN: I built a calendar where to-do list is part of the event",
-      "link": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50951007\">Comments</a>"
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50955630\">Comments</a>"
     },
     {
-      "id": "2ea3de41600aa857",
+      "id": "5865c988e0ab065d",
       "source": "Hacker News Official",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50942394\">Comments</a>"
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50956920\">Comments</a>"
     },
     {
-      "id": "048797806f15a804",
+      "id": "4e36d5f598b1890b",
       "source": "Hacker News Official",
-      "title": "My first hardware project in Shenzhen",
-      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50946561\">Comments</a>"
+      "title": "I Love APL and Tacit Programming [video]",
+      "link": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50903730\">Comments</a>"
     },
     {
-      "id": "ab180b96157d92ef",
+      "id": "e568cd5039d6d5fa",
       "source": "Cointelegraph",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg\" alt=\"Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum\" class=\"type:primaryImage\"></p><p>Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, "
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg\" alt=\"French Parliament passes 2027 budget without stablecoin swap tax\" class=\"type:primaryImage\"></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodie"
+    },
+    {
+      "id": "319cd91e6e604354",
+      "source": "Cointelegraph",
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png\" alt=\"SEC staff grants relief for Bullish, Equiniti stock tokenization\" class=\"type:primaryImage\"></p><p>The decision marks the second instance of regulatory relief involving tokenized securities this week, following a simil"
     }
   ]
 }
