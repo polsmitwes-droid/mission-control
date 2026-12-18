@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-17 20:56 UTC",
-  "count": 21,
-  "html": "<b>Mistral 5 Nano and Flash</b> – <a href=\"https://mistral.ai/news/mistral-5/\">источник</a>. Новый набор моделей от Mistral обещает ускоренный inference и улучшенную эффективность, что актуально для разработки LLM‑приложений.  \n\n<b>Mojo v1.3.0</b> – <a href=\"https://mojolang.org/releases/v1.3.0/\">источник</a>. Выпуск добавил поддержку асинхронных задач и улучшения в системе типов, делая язык более пригодным для системного и AI‑программирования.  \n\n<b>Go 1.28 Release Candidate</b> – <a href=\"https://go.dev/doc/go1.28\">источник</a>. В версии 1.28 представлена новая сборка мусора и улучшения в работе с модулями, что ускорит разработку масштабируемых сервисов.  \n\n<b>S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base</b> – <a href=\"https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Аналитика S&P подтверждает устойчивость Ethereum как платформы для DeFi, важной для инженеров, работающих с финансовыми смарт‑контрактами.  \n\n<b>Crypto theft hits record $10 B in 2026 as AI reshapes security threats: Chainalysis</b> – <a href=\"https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Отчёт Chainalysis показывает, как AI‑инструменты усиливают атаки на крипто‑активы, подчеркивая необходимость новых методов защиты в разработке.",
+  "updated_at": "2026-12-18 13:38 UTC",
+  "count": 24,
+  "html": "<b>Bitcoin‑разработчики представили «Waystone» — защиту от квантовых атак</b> <a href=\"https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – новый протокол, позволяющий пользователям управлять пост‑квантовыми ключами и защищать свои BTC от потенциальных квантовых угроз.  \n\n<b>Aave планирует вложить $53 млн в погашение долга Kelp на Ethereum</b> <a href=\"https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – решение, которое покажет, как крупные DeFi‑протоколы могут использовать свои резервы для стабилизации экосистемы после эксплойтов.  \n\n<b>IP‑адреса пользователей могут храниться провайдерами в Германии</b> <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\">источник</a> – закон, который изменит требования к конфиденциальности и логированию в сетевых сервисах, важный для разработчиков, работающих с пользовательскими данными.  \n\n<b>Уязвимость в Keycloak: обход аутентификации и захват аккаунтов</b> <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-127227\">источник</a> – критический баг, позволяющий атакующим получить полный контроль над системами, использующими популярный Identity‑Provider.  \n\n<b>NoModem – LTE на ESP32‑S3 без модема и SIM‑карты за $5</b> <a href=\"https://github.com/jonathanmuller/NoModem\">источник</a> – открытый проект, демонстрирующий, как построить полностью программный LTE‑модуль, открывающий новые возможности для IoT‑устройств.",
   "items": [
     {
-      "id": "de3328e16fa12856",
+      "id": "35d022ca269c156a",
       "source": "Habr Лучшее за сутки",
-      "title": "Домиленд+: как Яндекс превратил удобное приложение для ЖКХ в рекламный баннер",
-      "link": "https://habr.com/ru/articles/1119348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119348",
-      "desc": "<img src=\"https://habrastorage.org/extt/14/35/f0/1435f08cb27dac32ef9f48e682670ce9.png\" /><p>С 2021 года я являюсь счастливым обладателем приложения “Домиленд” - приложение от УК с основными фичами: посмотреть камеры в онлайне, открыть дверь/калитку, посмотреть показания по счётчикам, платёжки, сделать заявку на пропуск, заявку в УК и тд. И вот, <a href=\"https://yandex.ru/company/news/01-12-05-2025"
+      "title": "Пользователи пожаловались на списания до 60 тыс. рублей за долги по «Яндекс Станциям»",
+      "link": "https://habr.com/ru/articles/1121210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121210",
+      "desc": "<img src=\"https://habrastorage.org/extt/47/5c/ac/475cac544afef13bd7883f39cd776bf5.jpg\" /><p>Пользователи «Яндекса» массово жалуются на&nbsp;попытки списать с&nbsp;их карт от 7&nbsp;тыс. до 60&nbsp;тыс. рублей за «Яндекс Плюс». Об&nbsp;этом <a href=\"https://kod.ru/yandex-plus-spisaniya\" rel=\"noopener nofollow\">сообщает</a> «Код.ру» со ссылкой на&nbsp;посты из&nbsp;соцсетей.</p> <a href=\"https://hab"
     },
     {
-      "id": "d2c5683a0005f254",
-      "source": "Hacker News Official",
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50940325\">Comments</a>"
+      "id": "db163c40d8611060",
+      "source": "Habr Лучшее за сутки",
+      "title": "Anna's Archive объявил о прекращении работы",
+      "link": "https://habr.com/ru/articles/1121032/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121032",
+      "desc": "<img src=\"https://habrastorage.org/extt/b8/7c/9a/b87c9ae0f72c9a2391f9ff9945f7cc14.png\" /><p>Открытый научно-популярный проект Anna’s Archive <a href=\"https://annas-archive.gl/\" rel=\"noopener nofollow\">объявил</a> о прекращении работы. Команда потеряла доступ к серверам, данным и большей части пожертвований. Уже несколько лет с открытой библиотекой боролись издательства, компании и правоохранительн"
     },
     {
-      "id": "de8f6d27aee50bd0",
+      "id": "0be6e21ab9878e0b",
       "source": "Hacker News Official",
-      "title": "Bill C-22's passage is a generational mistake",
-      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>"
+      "title": "Show HN: Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950460\">Comments</a>"
     },
     {
-      "id": "a510a3146ad2bf78",
+      "id": "cdad49cf9370fcc8",
       "source": "Hacker News Official",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "link": "https://opencode.ai/changelog/v2.6.0",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>"
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950000\">Comments</a>"
     },
     {
-      "id": "699859a80f98f8df",
+      "id": "a42ddbd5edf496d4",
       "source": "Hacker News Official",
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50938868\">Comments</a>"
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50948647\">Comments</a>"
     },
     {
-      "id": "9856517398c022d8",
+      "id": "174b9762978ab635",
       "source": "Hacker News Official",
-      "title": "Google Search now forcing login after 30 results",
-      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50928360\">Comments</a>"
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50947153\">Comments</a>"
     },
     {
-      "id": "293e9cf8213772ef",
+      "id": "38ecc9cd9f7ba667",
       "source": "Hacker News Official",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50939439\">Comments</a>"
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50947421\">Comments</a>"
     },
     {
-      "id": "1562478d0af338d4",
+      "id": "742a545ebc32d344",
       "source": "Hacker News Official",
-      "title": "Unshredding the Epstein Files",
-      "link": "https://thijs.net/posts/epstein-files-unshredded",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50930817\">Comments</a>"
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "link": "https://news.ycombinator.com/item?id=50950472",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950472\">Comments</a>"
     },
     {
-      "id": "2b09f70be9c11bce",
+      "id": "2a26ba02543d4e69",
       "source": "Hacker News Official",
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50927911\">Comments</a>"
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50947359\">Comments</a>"
     },
     {
-      "id": "7f313bc976df277f",
+      "id": "c6be603130dc4e0d",
       "source": "Hacker News Official",
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50940786\">Comments</a>"
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950255\">Comments</a>"
     },
     {
-      "id": "2d5691fa8074f856",
+      "id": "ff5abac2887fdba5",
       "source": "Hacker News Official",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "link": "https://news.ycombinator.com/item?id=50936177",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50936177\">Comments</a>"
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "link": "https://support.google.com/mail/answer/17101213?hl=en",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50931799\">Comments</a>"
     },
     {
-      "id": "eb570c8874224c4b",
+      "id": "d13e3b05480296f0",
       "source": "Hacker News Official",
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50938897\">Comments</a>"
+      "title": "Show HN: I built a calendar where to-do list is part of the event",
+      "link": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50951007\">Comments</a>"
     },
     {
-      "id": "076a31435fcbbde2",
+      "id": "2ea3de41600aa857",
       "source": "Hacker News Official",
-      "title": "Evolving a Coding Font for Astigmatism",
-      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50926093\">Comments</a>"
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50942394\">Comments</a>"
     },
     {
-      "id": "382d0e7773967fd4",
+      "id": "048797806f15a804",
       "source": "Hacker News Official",
-      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-      "link": "https://tasklet.ai/careers/customer-success-engineer",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50938786\">Comments</a>"
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50946561\">Comments</a>"
     },
     {
-      "id": "968f3faff706db5a",
-      "source": "Hacker News Official",
-      "title": "Internet Friends",
-      "link": "https://xkcd.com/3338/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50924121\">Comments</a>"
+      "id": "ab180b96157d92ef",
+      "source": "Cointelegraph",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg\" alt=\"Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum\" class=\"type:primaryImage\"></p><p>Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, "
     }
   ]
 }
