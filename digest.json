@@ -1,105 +1,112 @@
 {
-  "updated_at": "2026-12-19 20:01 UTC",
-  "count": 14,
-  "html": "<b>MIT + NO CLAUDE License (MITNC-1.0)</b> – <a href=\"https://github.com/the-shop/mitnc\">источник</a>: новый открытый лицензийный шаблон, запрещающий использование кода в проектах, связанных с Claude, что важно для управления юридическими рисками в крипто‑проектах.  \n\n<b>Manifold Open‑Sources Chicane to Help Defend Against AI‑Powered Attacks</b> – <a href=\"https://www.manifold.security/blog/chicane-open-source-web-decoy\">источник</a>: открытый инструмент‑ловушка, имитирующий уязвимые сервисы, чтобы отвлекать и изучать автоматизированные атаки, полезный для защиты смарт‑контрактов и инфраструктуры.  \n\n<b>Expanding our safeguards on AI research</b> – <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">источник</a>: Anthropic объявляет о новых ограничениях и проверках при публикации моделей, что влияет на интеграцию генеративного ИИ в децентрализованные приложения.  \n\n<b>The Law of Leaky Abstractions (2002)</b> – <a href=\"https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/\">источник</a>: классический эссе Джоэла Спольски о том, как скрытые детали реализации «протекают» сквозь абстракции, критично для разработки надёжных блокчейн‑протоколов.  \n\n<b>Lisperati 1000 DIY handheld computer (2021)</b> – <a href=\"https://github.com/drcode/lisperati-1000-diy\">источник</a>: открытый проект портативного LISP‑устройства, демонстрирующий возможности низкоуровневой разработки и кастомизации, интересные для крипто‑инженеров, работающих с встраиваемыми системами.",
+  "updated_at": "2026-12-20 13:01 UTC",
+  "count": 19,
+  "html": "<b>Microsoft ускоряет разработку пост‑квантового шифрования</b> – <a href=\"https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Microsoft планирует перейти к гибридной криптографии уже к концу 2027 г., что критично для защиты блокчейн‑инфраструктур от будущих квантовых атак.  \n\n<b>Ethereum‑кошельки должны стать квантово‑защищёнными к 2027 году</b> – <a href=\"https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Разработчики готовят два обновления форка Hegótá, позволяющих обеспечить безопасность средств без необходимости их миграции.  \n\n<b>TypeScript представил новый Content Mapper API</b> – <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">источник</a>. API упрощает работу с динамическим контентом, автоматически выводя типы из шаблонов, что повышает надёжность и ускоряет разработку крупных фронтенд‑проектов.  \n\n<b>Show HN: Tiny Camera с LiDAR и SLAM для дронов и роботов</b> – <a href=\"https://mightycamera.com/pro\">источник</a>. Компактная система объединяет видеосъёмку, 3‑D‑сканирование и одновременную локализацию, открывая новые возможности для автономных крипто‑устройств и IoT‑решений.  \n\n<b>Block Anthropic traffic from your websites</b> – <a href=\"https://github.com/LEXUGE/robotic\">источник</a>. Инструмент позволяет блокировать запросы от моделей Anthropic, защищая сервисы от нежелательной генерации контента и снижения производительности.",
   "items": [
     {
-      "id": "da8a37e0b4973d67",
-      "source": "Hacker News Official",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "link": "https://github.com/the-shop/mitnc",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50966598\">Comments</a>"
+      "id": "03e100d19a4a7a48",
+      "source": "Habr Лучшее за сутки",
+      "title": "Что может локальный Qwen4 35B (A)Obliterated",
+      "link": "https://habr.com/ru/articles/1122040/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122040",
+      "desc": "<img src=\"https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp\" /><p>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt<br>Это uncensored версия, отказов: 0%<br>Мое оборудование (5060 TI 16GB VRAM + 64GB RAM)<br>Скорость токенов в секунду: ____</p><p>Зачем мне это: многие вещи обычные модели делать отазываются. Даже безобидные - проверка собственного когда на "
     },
     {
-      "id": "74ceec1c306f237a",
-      "source": "Hacker News Official",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50968353\">Comments</a>"
+      "id": "09f7b3dd06f0bcc8",
+      "source": "Habr Лучшее за сутки",
+      "title": "Слово в защиту аудиофилов",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1119138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119138",
+      "desc": "<img src=\"https://habrastorage.org/extt/48/56/1f/48561f8c0349f35f148eacbe2c6964f8.png\" /><p>Изначально я разделял довольно распространённое и враждебное отношение к аудиофилам как к людям, которые плохо разбираются в матчасти и занимаются воспроизведением техномифов, попутно позволяя себя финансово эксплуатировать.</p><p>Но по мере изучения вопроса я понял, как глубока и интересна тема человеческо"
     },
     {
-      "id": "ef6a4e393de341ce",
+      "id": "964a64476890f2b0",
       "source": "Hacker News Official",
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50967977\">Comments</a>"
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50976255\">Comments</a>"
     },
     {
-      "id": "fc969e009acf4371",
+      "id": "e0ff94536337fb41",
       "source": "Hacker News Official",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50969015\">Comments</a>"
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "link": "https://news.ycombinator.com/item?id=50975131",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50975131\">Comments</a>"
     },
     {
-      "id": "5e63ddd64ea6a6dd",
+      "id": "49611ffbc6911667",
       "source": "Hacker News Official",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50965083\">Comments</a>"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50974454\">Comments</a>"
     },
     {
-      "id": "5bad7d6c4642545a",
+      "id": "f7835f65d95f51d2",
       "source": "Hacker News Official",
-      "title": "The Law of Leaky Abstractions (2002)",
-      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50908720\">Comments</a>"
+      "title": "We Still Need to Memorise",
+      "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50945257\">Comments</a>"
     },
     {
-      "id": "2134ee52dfd1c03f",
+      "id": "b066535fcf9f3683",
       "source": "Hacker News Official",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50965782\">Comments</a>"
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "link": "https://news.ycombinator.com/item?id=50929628",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50929628\">Comments</a>"
     },
     {
-      "id": "79a492afc8fc760e",
+      "id": "15077c69a83d5e21",
       "source": "Hacker News Official",
-      "title": "Low Tech Webring Directory",
-      "link": "https://emreed.net/LowTech_Directory",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50966622\">Comments</a>"
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "link": "https://mightycamera.com/pro",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50939404\">Comments</a>"
     },
     {
-      "id": "c12de907679754cd",
+      "id": "751ffd4355838b23",
       "source": "Hacker News Official",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50967788\">Comments</a>"
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "link": "https://github.com/jordanful/supergif",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950997\">Comments</a>"
     },
     {
-      "id": "853bf86fa86683b7",
+      "id": "881f2e4eec902c03",
       "source": "Hacker News Official",
-      "title": "The Shoebox Mindset",
-      "link": "https://brennan.day/the-shoebox-mindset/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50920046\">Comments</a>"
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50975635\">Comments</a>"
     },
     {
-      "id": "3f72e688acf299c6",
+      "id": "8c1f3026f979d679",
       "source": "Hacker News Official",
-      "title": "Lisperati 1000 DIY handheld computer (2021)",
-      "link": "https://github.com/drcode/lisperati-1000-diy",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50952429\">Comments</a>"
+      "title": "Great Stalacpipe Organ",
+      "link": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950128\">Comments</a>"
     },
     {
-      "id": "bb07ac3fc64ecc6c",
+      "id": "e02888c435286b8e",
       "source": "Hacker News Official",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50966333\">Comments</a>"
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50972208\">Comments</a>"
     },
     {
-      "id": "ef603cd61e23cc98",
+      "id": "45c01e825064ed1a",
       "source": "Hacker News Official",
-      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-      "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50967791\">Comments</a>"
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50975457\">Comments</a>"
     },
     {
-      "id": "d6aa18c5f02ff355",
+      "id": "f73704486afa6302",
       "source": "Hacker News Official",
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50960304\">Comments</a>"
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50961166\">Comments</a>"
+    },
+    {
+      "id": "652ec890b5badd90",
+      "source": "Hacker News Official",
+      "title": "What code looks like when you're blind",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50965110\">Comments</a>"
     }
   ]
 }
