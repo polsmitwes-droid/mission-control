@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-20 13:01 UTC",
-  "count": 19,
-  "html": "<b>Microsoft ускоряет разработку пост‑квантового шифрования</b> – <a href=\"https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Microsoft планирует перейти к гибридной криптографии уже к концу 2027 г., что критично для защиты блокчейн‑инфраструктур от будущих квантовых атак.  \n\n<b>Ethereum‑кошельки должны стать квантово‑защищёнными к 2027 году</b> – <a href=\"https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Разработчики готовят два обновления форка Hegótá, позволяющих обеспечить безопасность средств без необходимости их миграции.  \n\n<b>TypeScript представил новый Content Mapper API</b> – <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">источник</a>. API упрощает работу с динамическим контентом, автоматически выводя типы из шаблонов, что повышает надёжность и ускоряет разработку крупных фронтенд‑проектов.  \n\n<b>Show HN: Tiny Camera с LiDAR и SLAM для дронов и роботов</b> – <a href=\"https://mightycamera.com/pro\">источник</a>. Компактная система объединяет видеосъёмку, 3‑D‑сканирование и одновременную локализацию, открывая новые возможности для автономных крипто‑устройств и IoT‑решений.  \n\n<b>Block Anthropic traffic from your websites</b> – <a href=\"https://github.com/LEXUGE/robotic\">источник</a>. Инструмент позволяет блокировать запросы от моделей Anthropic, защищая сервисы от нежелательной генерации контента и снижения производительности.",
+  "updated_at": "2026-12-20 20:27 UTC",
+  "count": 15,
+  "html": "<b>OpenCode откажется от Electron в пользу Rust</b> – <a href=\"https://habr.com/ru/articles/1121878/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121878\">источник</a>. ИИ‑инструмент OpenCode переходит на Rust, избавляясь от тяжёлого Electron‑стека для настольных приложений.  \n\n<b>3FS: High‑Performance Distributed Filesystem</b> – <a href=\"https://github.com/deepseek-ai/3fs\">источник</a>. Новый распределённый ФС, оптимизированный под AI‑нагрузки, обещает низкую латентность и масштабируемость на уровне петабайт.  \n\n<b>Mistral 5 Architecture Notes</b> – <a href=\"https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\">источник</a>. Подробный разбор архитектуры модели Mistral 5, включая детали токенизации, обучения и оптимизаций для ускорения вывода.  \n\n<b>Luxir: Open‑source, Full‑text, vector and faceted search with analytics engine</b> – <a href=\"https://luxir.org/\">источник</a>. Платформа объединяет традиционный полнотекстовый поиск, векторные запросы и аналитические фасеты, что полезно для построения поисковых сервисов в блокчейн‑проектах.  \n\n<b>Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything</b> – <a href=\"https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Обзор года в криптоиндустрии: рост Bitcoin, влияние AI и политических факторов на рынок, а также ключевые тренды для инвесторов и инженеров.",
   "items": [
     {
-      "id": "03e100d19a4a7a48",
+      "id": "b33ff8cc2cdee8f1",
       "source": "Habr Лучшее за сутки",
-      "title": "Что может локальный Qwen4 35B (A)Obliterated",
-      "link": "https://habr.com/ru/articles/1122040/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122040",
-      "desc": "<img src=\"https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp\" /><p>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt<br>Это uncensored версия, отказов: 0%<br>Мое оборудование (5060 TI 16GB VRAM + 64GB RAM)<br>Скорость токенов в секунду: ____</p><p>Зачем мне это: многие вещи обычные модели делать отазываются. Даже безобидные - проверка собственного когда на "
+      "title": "Почему пейджер не умер до конца",
+      "link": "https://habr.com/ru/companies/selectel/articles/1117136/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117136",
+      "desc": "<img src=\"https://habrastorage.org/extt/58/70/45/587045f0bdbc8b7c70c98b081d0e5e11.jpg\" /><p>В конце «Войны бесконечности» половина вселенной рассыпается в пыль. <a href=\"https://www.youtube.com/watch?v=l6i_a8KQlDo\">Ник Фьюри видит, как на улице исчезают люди</a>, и в последние секунды достает пейджер. Успевает отправить сигнал и исчезает сам.</p><p>Фильм вышел в 2018 году, когда пейджер на поясе н"
     },
     {
-      "id": "09f7b3dd06f0bcc8",
+      "id": "165114d3e8d84321",
       "source": "Habr Лучшее за сутки",
-      "title": "Слово в защиту аудиофилов",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1119138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119138",
-      "desc": "<img src=\"https://habrastorage.org/extt/48/56/1f/48561f8c0349f35f148eacbe2c6964f8.png\" /><p>Изначально я разделял довольно распространённое и враждебное отношение к аудиофилам как к людям, которые плохо разбираются в матчасти и занимаются воспроизведением техномифов, попутно позволяя себя финансово эксплуатировать.</p><p>Но по мере изучения вопроса я понял, как глубока и интересна тема человеческо"
+      "title": "В OpenCode откажутся от Electron в пользу Rust",
+      "link": "https://habr.com/ru/articles/1121878/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121878",
+      "desc": "<img src=\"https://habrastorage.org/extt/ad/4b/68/ad4b68b502358a6a23f3afb83bfa8ff6.JPG\" /><p>ИИ‑инструмент для&nbsp;написания кода OpenCode <a href=\"https://opencode.ai/changelog\" rel=\"noopener nofollow\">отказывается</a> от&nbsp;использования фреймворка Electron при&nbsp;разработке настольных приложений в&nbsp;пользу языка программирования Rust.</p> <a href=\"https://habr.com/ru/articles/1121878/?ut"
     },
     {
-      "id": "964a64476890f2b0",
+      "id": "99f1a62b562e3763",
       "source": "Hacker News Official",
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50976255\">Comments</a>"
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50979897\">Comments</a>"
     },
     {
-      "id": "e0ff94536337fb41",
+      "id": "a618081ed92c5b7c",
       "source": "Hacker News Official",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "link": "https://news.ycombinator.com/item?id=50975131",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50975131\">Comments</a>"
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50952276\">Comments</a>"
     },
     {
-      "id": "49611ffbc6911667",
+      "id": "99b4fe875c25f203",
       "source": "Hacker News Official",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50974454\">Comments</a>"
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50979750\">Comments</a>"
     },
     {
-      "id": "f7835f65d95f51d2",
+      "id": "fdee3fd67833330c",
       "source": "Hacker News Official",
-      "title": "We Still Need to Memorise",
-      "link": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50945257\">Comments</a>"
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50977627\">Comments</a>"
     },
     {
-      "id": "b066535fcf9f3683",
+      "id": "108560924c6740e7",
       "source": "Hacker News Official",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "link": "https://news.ycombinator.com/item?id=50929628",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50929628\">Comments</a>"
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50979538\">Comments</a>"
     },
     {
-      "id": "15077c69a83d5e21",
+      "id": "cfe41e9e26c3a777",
       "source": "Hacker News Official",
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "link": "https://mightycamera.com/pro",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50939404\">Comments</a>"
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50980867\">Comments</a>"
     },
     {
-      "id": "751ffd4355838b23",
+      "id": "bc58681e9d19bb4d",
       "source": "Hacker News Official",
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "link": "https://github.com/jordanful/supergif",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950997\">Comments</a>"
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50937697\">Comments</a>"
     },
     {
-      "id": "881f2e4eec902c03",
+      "id": "5a89bc1beb5ff3bd",
       "source": "Hacker News Official",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50975635\">Comments</a>"
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50977830\">Comments</a>"
     },
     {
-      "id": "8c1f3026f979d679",
+      "id": "94dea7922ccb8b30",
       "source": "Hacker News Official",
-      "title": "Great Stalacpipe Organ",
-      "link": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50950128\">Comments</a>"
+      "title": "The next version of Bluetooth will stream video",
+      "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50960527\">Comments</a>"
     },
     {
-      "id": "e02888c435286b8e",
+      "id": "2b22f3eb30e3d4c8",
       "source": "Hacker News Official",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50972208\">Comments</a>"
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50965179\">Comments</a>"
     },
     {
-      "id": "45c01e825064ed1a",
+      "id": "0871548cf1baf7b9",
       "source": "Hacker News Official",
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50975457\">Comments</a>"
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50979374\">Comments</a>"
     },
     {
-      "id": "f73704486afa6302",
-      "source": "Hacker News Official",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50961166\">Comments</a>"
+      "id": "958623f1882022f7",
+      "source": "Cointelegraph",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png\" alt=\"Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything\" class=\"type:primaryImage\"></p><p>It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now "
     },
     {
-      "id": "652ec890b5badd90",
-      "source": "Hacker News Official",
-      "title": "What code looks like when you're blind",
-      "link": "https://quin.fyi/posts/what-code-looks-like.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50965110\">Comments</a>"
+      "id": "9f62d1ffe17e0381",
+      "source": "Cointelegraph",
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg\" alt=\"How the fight against financial crime is helping criminals\" class=\"type:primaryImage\"></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re a"
     }
   ]
 }
