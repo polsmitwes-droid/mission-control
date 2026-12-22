@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-21 23:27 UTC",
-  "count": 22,
-  "html": "<b>IACR Board Statement on AI and the Future of Open Cryptographic Research</b> – <a href=\"https://iacr.org/policy/ai_statement.html\">источник</a>. AI‑технологии меняют процесс криптографических исследований, и IACR призывает к открытой, безопасной и этичной работе в этой сфере.  \n\n<b>Old Intel Datasheets Are a Mess</b> – <a href=\"https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/\">источник</a>. Статья раскрывает, как устаревшие и неполные технические описания процессоров Intel усложняют разработку низкоуровневого программного обеспечения и требуют внимательного анализа.  \n\n<b>Nvidia and SpaceXSI Join the Frontier Model Forum</b> – <a href=\"https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/\">источник</a>. Крупные игроки объявили о сотрудничестве в рамках Frontier Model Forum, что ускорит развитие открытых моделей ИИ и их интеграцию в инфраструктуру облачных и космических вычислений.  \n\n<b>Bank cyber incidents double in Europe as ECB flags AI, crypto risks</b> – <a href=\"https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Европейский центральный банк предупредил, что рост применения ИИ и криптотехнологий повышает сложность кибератак на финансовый сектор, требуя новых методов защиты.  \n\n<b>JPMorgan extends blockchain deposit services to Japanese lenders: Report</b> – <a href=\"https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. JPMorgan расширил доступ к своей блокчейн‑платформе Kinexys для японских банков, открывая новые возможности для межбанковских депозитов и токенизации активов.",
+  "updated_at": "2026-12-22 14:47 UTC",
+  "count": 29,
+  "html": "<b>Разработчик попросил Anthropic удалить язык Rattle и получил самую большую поддержку сообщества в истории GitHub</b> – <a href=\"https://habr.com/ru/articles/1123078/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123078\">источник</a>. Шутливый pull‑request на удаление языка Rattle стал самым лайкнутым в истории GitHub, собрав более 1500 одобрений.\n\n<b>Linux on Apple Silicon M1‑M6</b> – <a href=\"https://aurorasilicon.org/\">источник</a>. Обзор текущего состояния и практических решений по запуску полноценного Linux‑дистрибутива на процессорах Apple Silicon от M1 до M6.\n\n<b>Bosch launches official heat pump APIs for local and remote access</b> – <a href=\"https://developer.bosch-homecomfortgroup.com/\">источник</a>. Bosch открывает набор REST‑API, позволяющих интегрировать управление тепловыми насосами в домашние автоматизации и сторонние IoT‑платформы.\n\n<b>USDC issuer Circle commits $300M to Arc derivatives deal with Variational</b> – <a href=\"https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Circle инвестирует $300 млн в совместный проект с Variational, создавая новые деривативные продукты на базе стабильной монеты USDC.\n\n<b>Stacks moves up post‑quantum upgrade target to Q1 2027</b> – <a href=\"https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Stacks Labs объявила о переносе даты выпуска квантово‑устойчивого обновления, которое обеспечит пост‑квантовую безопасность Bitcoin‑совместимых транзакций.",
   "items": [
     {
-      "id": "344b4cbd40e868f2",
+      "id": "782bc58f9aaa0b5f",
       "source": "Habr Лучшее за сутки",
-      "title": "8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX",
-      "link": "https://habr.com/ru/companies/redatlas/articles/1122314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122314",
-      "desc": "<img src=\"https://habrastorage.org/extt/48/c6/b6/48c6b6bd9634eebdb13bfe99e2ea2bf6.jpg\" /><p>Если из российской сети спросить у 8.8.8.8 адрес youtube.com или whatsapp.com, в 41% случаев придет NXDOMAIN, «такого домена нет». Отвечает при этом вовсе не Google. В подписи ответа стоят серверы ix.ru, а узлы MSK-IX с адресов 195.208.4.1 и 195.208.5.1 откликаются за пару миллисекунд, хотя до настоящего Go"
+      "title": "Разработчик попросил Anthropic удалить язык Rattle и получил самую большую поддержку сообщества в истории GitHub",
+      "link": "https://habr.com/ru/articles/1123078/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123078",
+      "desc": "<img src=\"https://habrastorage.org/extt/7e/af/f9/7eaff943e0ac453fe737ad38ecefd009.jpg\" /><p>Разработчик в шутку попросил Anthropic <a href=\"https://github.com/anthropics/rattle/pull/27\" rel=\"noopener nofollow\">удалить</a> их язык программирования Rattle. Спустя некоторое время это действие стало самым залайканным pull request в&nbsp;истории GitHub. 1500+ разработчиков официально одобрили код на ре"
     },
     {
-      "id": "5685e97eef09b169",
+      "id": "98d1c56caafc5240",
+      "source": "Habr Лучшее за сутки",
+      "title": "Последний гений горэлектротранса",
+      "link": "https://habr.com/ru/articles/1122544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122544",
+      "desc": "<img src=\"https://habrastorage.org/extt/2e/f8/ac/2ef8acfc3512c889ff99f671525e8384.png\" /><p>Владимир Филиппович Веклич сделал для своей отрасли не меньше, чем Туполев для авиации или Королёв для космонавтики. Думаю, читатели вспомнят ещё дюжину, а то и не одну, великих инженеров «оборонки», но многие ли из вас знают Веклича, который тащил к новым вершинам прогресса и близко не столь прославленный "
+    },
+    {
+      "id": "70e131aa37b62c6f",
+      "source": "Habr Лучшее за сутки",
+      "title": "Первое нормальное исследование найма, зарплат, влияния ИИ и перспектив IT‑отрасли в России и мире",
+      "link": "https://habr.com/ru/articles/1122204/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122204",
+      "desc": "<img src=\"https://habrastorage.org/extt/72/0a/04/720a04089425ae2b85fadf273ff98f37.jpeg\" /><p>Многие из нас в текущей ситуации испытывают беспокойство. Уважаемые доны в последнее время опубликовали ряд статей на Хабре, и массу комментариев, посвященных судьбе IT-индустрии в целом, и специалистов в частности.</p><p>Но практически все эти статьи или глубоко эмоциональны, или опирались на узкий корпус"
+    },
+    {
+      "id": "8b2808fad620a8ee",
       "source": "Hacker News Official",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50995718\">Comments</a>"
+      "title": "Linux on Apple Silicon M1-M6",
+      "link": "https://aurorasilicon.org/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51006486\">Comments</a>"
     },
     {
-      "id": "09678c69dbdbe07c",
+      "id": "c29f4b23a5aef264",
       "source": "Hacker News Official",
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50997088\">Comments</a>"
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51002442\">Comments</a>"
     },
     {
-      "id": "fa3810a23f369f11",
+      "id": "9977487bdcb96aca",
       "source": "Hacker News Official",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50996047\">Comments</a>"
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "link": "https://www.intechopen.com/chapters/1241764",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51006911\">Comments</a>"
     },
     {
-      "id": "5cc96a65f76fa242",
+      "id": "7968179aa1bb1178",
       "source": "Hacker News Official",
-      "title": "Pi Roam",
-      "link": "https://pi.dev/roam",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50993391\">Comments</a>"
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51005157\">Comments</a>"
     },
     {
-      "id": "6ecc5aaf4616b388",
+      "id": "2fff01a0f22d1059",
       "source": "Hacker News Official",
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50997270\">Comments</a>"
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51004044\">Comments</a>"
     },
     {
-      "id": "5b074f15725cc063",
+      "id": "2d83cc92713d29fb",
       "source": "Hacker News Official",
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50997451\">Comments</a>"
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50999227\">Comments</a>"
     },
     {
-      "id": "3fc99634c5c67d06",
+      "id": "fa68a83edd6526f1",
       "source": "Hacker News Official",
-      "title": "Google Antigravity on Android and iOS",
-      "link": "https://antigravity.google/blog/antigravity-mobile/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50994007\">Comments</a>"
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51000839\">Comments</a>"
     },
     {
-      "id": "8d01f4ba37d21199",
+      "id": "d883ed7472ca991e",
       "source": "Hacker News Official",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50995231\">Comments</a>"
+      "title": "I'm canceling my Anthropic Max subscription",
+      "link": "https://news.ycombinator.com/item?id=51002983",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51002983\">Comments</a>"
     },
     {
-      "id": "eeaf74455786d063",
+      "id": "7b8f6bed15377215",
       "source": "Hacker News Official",
-      "title": "Old Intel Datasheets Are a Mess",
-      "link": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50969929\">Comments</a>"
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51002896\">Comments</a>"
     },
     {
-      "id": "713f7e188f17eb3e",
+      "id": "4ac5b262c4fe0017",
       "source": "Hacker News Official",
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "link": "https://support.apple.com/en-us/150285",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50997263\">Comments</a>"
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51000756\">Comments</a>"
     },
     {
-      "id": "cb48398d1c16e61e",
+      "id": "ff7dbcf416a19d28",
       "source": "Hacker News Official",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50998800\">Comments</a>"
+      "title": "Simulated Violin",
+      "link": "https://www.virtu.is/p/simulated-violin",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50988579\">Comments</a>"
     },
     {
-      "id": "bac8b72a4abca64d",
+      "id": "c4be88a329f7690a",
       "source": "Hacker News Official",
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50997945\">Comments</a>"
-    },
-    {
-      "id": "f6c96cfd186acd40",
-      "source": "Hacker News Official",
-      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50994499\">Comments</a>"
-    },
-    {
-      "id": "01bdbaac8c4fbac6",
-      "source": "Cointelegraph",
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png\" alt=\"Bank cyber incidents double in Europe as ECB flags AI, crypto risks\" class=\"type:primaryImage\"></p><p>An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated"
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50999634\">Comments</a>"
     }
   ]
 }
