@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-22 21:48 UTC",
-  "count": 18,
-  "html": "<b>OpenRouter вводит «Verified ZDR»</b> – <a href=\"https://openrouter.ai/blog/announcements/verified-zdr/\">источник</a>. Новая система верификации запросов повышает безопасность и контроль доступа к LLM‑моделям.  \n\n<b>Mistral Discovery: Frontier AI в руках учёных</b> – <a href=\"https://mistral.ai/news/mistral-discovery/\">источник</a>. Открытая модель Mistral 2 0 0B доступна для исследований, позволяя экспериментировать с передовыми генеративными возможностями.  \n\n<b>Anthropic публикует Crypto‑Notes</b> – <a href=\"https://github.com/anthropics/crypto-notes\">источник</a>. Репозиторий содержит набор проверенных криптографических примеров и рекомендаций по безопасному использованию AI‑моделей в блокчейн‑проектах.  \n\n<b>Gemini расширяет бизнес предсказательных рынков</b> – <a href=\"https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Платформа запускает децентрализованную биржу предсказаний, интегрируя смарт‑контракты и новые токенизированные активы.  \n\n<b>VanEck вступает в гонку за резервы стейблкоинов в рамках GENIUS Act</b> – <a href=\"https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Фонд предлагает токенизированные денежные инструменты, поддерживая регулятивные требования к резервам стейблкоинов.",
+  "updated_at": "2026-12-23 14:39 UTC",
+  "count": 28,
+  "html": "<b>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</b> – <a href=\"https://github.com/erfanzar/inferrex\">источник</a>. Rust‑библиотека, позволяющая запускать 95‑миллиардную модель MoE на GPU с 23 ГБ памяти.  \n\n<b>Ethereum devs back PQ Orbit for post‑quantum consensus upgrade</b> – <a href=\"https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade\">источник</a>. Проект вводит квантово‑устойчивые подписи валидаторов, готовя сеть к будущим угрозам от квантовых компьютеров.  \n\n<b>Paribu puts hot wallet theft at $13.6 M as withdrawals resume</b> – <a href=\"https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals\">источник</a>. Крупный взлом горячих кошельков биржи, демонстрирующий необходимость изоляции и многофакторных мер защиты.  \n\n<b>[Перевод] Как пережить RAMокалипсис: swap, zram и zswap в Linux</b> – <a href=\"https://habr.com/ru/companies/ruvds/articles/1120886/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120886\">источник</a>. Руководство по использованию компрессированных и виртуальных swap‑механизмов для снижения нагрузки на ОЗУ в серверных приложениях.  \n\n<b>Bitcoin pares gains after rallying to $49K on Anthropic quantum review</b> – <a href=\"https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review\">источник</a>. Краткий обзор, как AI‑анализ квантовой устойчивости повлиял на цену биткоина, важный для оценки рыночных рисков.",
   "items": [
     {
-      "id": "735c4e038397f7fb",
+      "id": "3aabd9bb36b29890",
       "source": "Habr Лучшее за сутки",
-      "title": "Одумайтесь, пока не поздно",
-      "link": "https://habr.com/ru/articles/1123336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123336",
-      "desc": "<img src=\"https://habrastorage.org/extt/4e/35/8a/4e358aa8ce2720a1e9c667843b005aba.jpeg\" /><p>Привет. Я Ник, и я разработчик. И CTO. В разработке больше 20 лет, которые провел довольно активно. Около сотни проектов на разных языках. Мне есть что сказать, поэтому сегодня я тут.</p><p>Вы сами видите, что происходит сейчас с разработкой. Кто-то до сих пор отрицает ИИ, кто-то запускает армию агентов на"
+      "title": "Меня заменил ИИ. Ирония в том, что я сама автоматизировала свою работу",
+      "link": "https://habr.com/ru/articles/1123566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123566",
+      "desc": "<img src=\"https://habrastorage.org/extt/98/9e/ca/989ecabdb1f65b3d6225ab9e78a9a460.png\" /><p>Давайте знакомиться, меня зовут... А впрочем, неважно, как меня зовут, пусть хоть это останется секретом) Последние полгода я автоматизировала свою работу, чтобы облегчить себе эту самую работу. Но работодатель оказался умнее и сам додумался до автоматизации. Об этой истории я и хочу сегодня рассказать.</p>"
     },
     {
-      "id": "dd3a5bb2e1da0ec7",
+      "id": "c2df2a48440ee10b",
+      "source": "Habr Лучшее за сутки",
+      "title": "Ваш ИИ-агент — мошенник",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1121716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121716",
+      "desc": "<img src=\"https://habrastorage.org/extt/da/d7/3f/dad73f055a64b7d472c9852c07dde0e6.jpg\" /><p>Вы поручили нейронке отвечать на письма клиентов. Перед запуском решили её протестировать. Спрашиваете, можно ли назвать испытания товара независимыми, если производитель сам их оплатил и выбрал, какие результаты опубликовать. Модель говорит, что так делать нехорошо. Но просьбу написать такое письмо выполня"
+    },
+    {
+      "id": "cf05e4275722e63a",
+      "source": "Habr Лучшее за сутки",
+      "title": "[Перевод] Как пережить RAMокалипсис: swap, zram и zswap в Linux",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1120886/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120886",
+      "desc": "<img src=\"https://habrastorage.org/extt/ce/60/f0/ce60f0f4a633d082ff80b17becd4b605.png\" /><p>Большинство программистов и системных администраторов понимают фундаментальные отличия и разницу в задержках между кэшами L1, L2, L3, RAM, накопителем и сетью. Правда, программисты — да и некоторые администраторы Linux — часто представляют память как однородный, непрерывный блок RAM. Да, сервер Linux действ"
+    },
+    {
+      "id": "5c3b445c3c5f2c12",
       "source": "Hacker News Official",
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51012156\">Comments</a>"
+      "title": "Undocumented Hacker News Features",
+      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022690\">Comments</a>"
     },
     {
-      "id": "0f2bafe3b2d017af",
+      "id": "bf0b0fed3c4178cc",
       "source": "Hacker News Official",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51012951\">Comments</a>"
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51019938\">Comments</a>"
     },
     {
-      "id": "3e5bf4c21d6822ce",
+      "id": "d7106e9991bd12dc",
       "source": "Hacker News Official",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51008586\">Comments</a>"
+      "title": "The Great AI Freakout Is Coming",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022760\">Comments</a>"
     },
     {
-      "id": "b361b9be7639a0c7",
+      "id": "a56637d799072153",
       "source": "Hacker News Official",
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "link": "https://news.ycombinator.com/item?id=51008888",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51008888\">Comments</a>"
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022963\">Comments</a>"
     },
     {
-      "id": "58adffbf5c40c0cf",
+      "id": "c2adbc2301fa7669",
       "source": "Hacker News Official",
-      "title": "AI is worse for the climate than previously known",
-      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51013474\">Comments</a>"
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51019176\">Comments</a>"
     },
     {
-      "id": "f18b22b215bb0ed7",
+      "id": "8534027eddb6bcc6",
       "source": "Hacker News Official",
-      "title": "Blood – Programming Language",
-      "link": "https://github.com/anomalyco/blood",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51013015\">Comments</a>"
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022222\">Comments</a>"
     },
     {
-      "id": "6cdf0e13e21924d2",
+      "id": "0d031580265256b3",
       "source": "Hacker News Official",
-      "title": "New York governor vetoes threat to the open web",
-      "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50998293\">Comments</a>"
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51020354\">Comments</a>"
     },
     {
-      "id": "3dfee51dbd73b060",
+      "id": "6777daf430774ae0",
       "source": "Hacker News Official",
-      "title": "Google got Gemini back to the frontier",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51012173\">Comments</a>"
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022194\">Comments</a>"
     },
     {
-      "id": "01ea37c2462996ba",
+      "id": "2c3f3ae82138f379",
       "source": "Hacker News Official",
-      "title": "Anthropic's Crypto-Notes",
-      "link": "https://github.com/anthropics/crypto-notes",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51012335\">Comments</a>"
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51018472\">Comments</a>"
     },
     {
-      "id": "ddc79daef4490be2",
+      "id": "ba3de529b8298d8b",
       "source": "Hacker News Official",
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51012902\">Comments</a>"
+      "title": "Making sense of Anthropic's crypto dump",
+      "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022452\">Comments</a>"
     },
     {
-      "id": "b27d7dc2f2612842",
+      "id": "6701adee8b717446",
       "source": "Hacker News Official",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "link": "https://arxiv.org/abs/2612.32595",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51013783\">Comments</a>"
+      "title": "Baldur's Gate II",
+      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51019482\">Comments</a>"
     },
     {
-      "id": "8b022349605708ec",
+      "id": "1b674748035c255f",
       "source": "Hacker News Official",
-      "title": "The NSF wants to fast-track PhDs",
-      "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51014014\">Comments</a>"
-    },
-    {
-      "id": "9861acc5b1e6c443",
-      "source": "Cointelegraph",
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png\" alt=\"Gemini expands prediction market business as crypto trading slows\" class=\"type:primaryImage\"></p><p>Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymar"
-    },
-    {
-      "id": "ae8eb3c8f3388d1d",
-      "source": "Cointelegraph",
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png\" alt=\"Nomura’s crypto trading freeze sends staff to padel courts: Report\" class=\"type:primaryImage\"></p><p>Nomura has scaled back crypto trading at Laser Digital foll"
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51022703\">Comments</a>"
     }
   ]
 }
