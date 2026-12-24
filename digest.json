@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24 14:38 UTC",
-  "count": 23,
-  "html": "<b>Jensen Huang: Nvidia станет компанией‑производителем передовых AI‑моделей</b> – <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">источник</a>. Nvidia объявила о переходе от производства только GPU к разработке и развертыванию собственных крупномасштабных моделей ИИ.  \n\n<b>Neutrino‑2: Frontier 26B Reasoning в 4.8 GB</b> – <a href=\"https://www.fermionresearch.com/research/neutrino-2/\">источник</a>. Исследователи представили 26‑млрд‑параметровую модель, способную выполнять сложные рассуждения, при этом её вес составляет всего 4,8 ГБ, что открывает возможности запуска на обычных серверах.  \n\n<b>Сбербанк запускает торговлю Bitcoin и Ether в мобильном приложении</b> – <a href=\"https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Крупнейший российский банк интегрировал криптовалютные операции в свой банковский сервис, предоставив клиентам возможность покупать, продавать и хранить BTC и ETH.  \n\n<b>US Treasury завершил правила надзора над стейблкоинами на уровне штатов</b> – <a href=\"https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Новый нормативный акт позволяет лицензированным эмитентам стейблкоинов работать в штатах до года без федерального одобрения, упрощая их правовое регулирование.  \n\n<b>Сингапурская полиция и Tether восстановили $3,8 млн украденных криптовалют за 6 часов</b> – <a href=\"https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Совместные действия правоохранительных органов и эмитента Tether привели к быстрому замораживанию и возврату средств, демонстрируя эффективность реагирования на киберпреступления в сфере криптовалют.",
+  "updated_at": "2026-12-24 21:49 UTC",
+  "count": 19,
+  "html": "<b>Qwen4 35B (A)Obliterated — локальная LLM с 126 ток/сек на RTX 5060 Ti</b> <a href=\"https://habr.com/ru/articles/1122040/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122040\">источник</a> – автор делится настройкой и реальными метриками работы открытой модели Qwen4 35B без цензуры.  \n\n<b>Getting Started with Open Models — практический гайд</b> <a href=\"https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0\">источник</a> – набор скриптов и рекомендаций для быстрого развертывания и использования открытых AI‑моделей в продакшене.  \n\n<b>Roc is sans‑io — библиотека без зависимостей от I/O</b> <a href=\"https://arjunbajaj.com/roc-is-sans-io/\">источник</a> – обзор лёгкой, полностью независимой от ввода‑вывода библиотеки, полезной для построения высокопроизводительных сетевых и криптографических сервисов.  \n\n<b>Backdoor in upstream anacron since Dec 2025 — новый вектор атак</b> <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">источник</a> – исследователи обнаружили скрытый бекдор в системном планировщике anacron, что требует срочного обновления серверов и контейнеров.  \n\n<b>AI advances put banks’ quantum security plans on a 2027 fast track</b> <a href=\"https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – аналитика о том, как ускоренное развитие ИИ заставляет финансовый сектор ускорять переход к квантово‑устойчивой криптографии, важной для крипто‑инженеров.",
   "items": [
     {
       "id": "03e100d19a4a7a48",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp\" /><p>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt<br>Это uncensored версия, отказов: 0%<br>Мое оборудование (5060 TI 16GB VRAM + 64GB RAM)<br>Скорость токенов в секунду:  в среднем <strong>126.9 tok/s</strong> (до очистки VRAM, см. в комментариях)</p><p>Зачем мне это: многие вещи обычные мод"
     },
     {
-      "id": "52a177fb42bfec4f",
+      "id": "09f7b3dd06f0bcc8",
       "source": "Habr Лучшее за сутки",
-      "title": "Забытый конкурент Spectrum: история компьютера Camputers Lynx",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1119866/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119866",
-      "desc": "<img src=\"https://habrastorage.org/extt/39/a6/fa/39a6fa1fd2c51406bed8ee146ffa5f54.jpg\" /><p>На заре восьмидесятых многие британские инженеры и даже целые компании пытались составить конкуренцию набиравшим популярность компьютерам ZX Spectrum, и у некоторых это даже почти получилось. Один из таких проектов запустили в 1982 году: никому не известная компания Camputers представила восьмибитную домашн"
+      "title": "Слово в защиту аудиофилов",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1119138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119138",
+      "desc": "<img src=\"https://habrastorage.org/extt/48/56/1f/48561f8c0349f35f148eacbe2c6964f8.png\" /><p>Изначально я разделял довольно распространённое и враждебное отношение к аудиофилам как к людям, которые плохо разбираются в матчасти и занимаются воспроизведением техномифов, попутно позволяя себя финансово эксплуатировать.</p><p>Но по мере изучения вопроса я понял, как глубока и интересна тема человеческо"
     },
     {
-      "id": "a0d2b7f1009dc7ff",
+      "id": "bb09db96aa13ddc2",
       "source": "Habr Лучшее за сутки",
-      "title": "Первый массовый советский мультиметр",
-      "link": "https://habr.com/ru/companies/timeweb/articles/1120608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120608",
-      "desc": "<img src=\"https://habrastorage.org/extt/1a/ce/3d/1ace3d11ed34a3a04a23a7140cb362fc.jpg\" /><p>Приветствую всех!</p><p>Хоть я и особо не интересуюсь древними стрелочными приборами, пройти мимо этого девайса я не смог. Это ТТ-1, первый массовый советский комбинированный прибор. Именно с него началась вся история отечественных стрелочных мультиметров.</p><p>Итак, сегодня мы узнаем, что умел этот прибор"
+      "title": "[Перевод] Разбираемся с незадокументированным военным китайским процессором",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1123470/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123470",
+      "desc": "<img src=\"https://habrastorage.org/extt/e9/1d/1a/e91d1a338938683c15cff547ec74489e.jpg\" /><p>Это процессор, созданный китайскими военными. Я имею в виду не то, что эти процессоры соответствуют военным стандартам, а то, что они были разработаны Народно-освободительной армией Китая и для её собственных нужд. В их основе лежит совершенно уникальная процессорная архитектура, отличная от x86_64 компаний"
     },
     {
-      "id": "abb76af518b8a46f",
+      "id": "12e8114589503195",
       "source": "Hacker News Official",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036197\">Comments</a>"
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51027595\">Comments</a>"
     },
     {
-      "id": "fd9eeb21f7a3e12f",
+      "id": "99c1cc26f3ee8195",
       "source": "Hacker News Official",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036170\">Comments</a>"
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51042083\">Comments</a>"
     },
     {
-      "id": "c0ab69096ab776de",
+      "id": "b21eeaaa71bef336",
       "source": "Hacker News Official",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036267\">Comments</a>"
+      "title": "Getting Started with Open Models",
+      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=50991550\">Comments</a>"
     },
     {
-      "id": "6b2164a3bdad2b54",
+      "id": "073f56fa4b20f446",
       "source": "Hacker News Official",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "link": "https://www.fermionresearch.com/research/neutrino-2/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51033885\">Comments</a>"
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51039008\">Comments</a>"
     },
     {
-      "id": "47c8381f149827fe",
+      "id": "bf43f2664d53af20",
       "source": "Hacker News Official",
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036136\">Comments</a>"
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51042528\">Comments</a>"
     },
     {
-      "id": "033c47c46bd6dfba",
+      "id": "8aa6203422530566",
       "source": "Hacker News Official",
-      "title": "Loyal Puli 1.5",
-      "link": "https://loyal.ai/puli1.5",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51037432\">Comments</a>"
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51040075\">Comments</a>"
     },
     {
-      "id": "a654de4df459ad18",
+      "id": "536a87cb69b468cf",
       "source": "Hacker News Official",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51035653\">Comments</a>"
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51030842\">Comments</a>"
     },
     {
-      "id": "f46febfc29e20fc7",
+      "id": "0dd318e1707a535c",
       "source": "Hacker News Official",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51034783\">Comments</a>"
+      "title": "Show HN: Say Sans – see how English sounds",
+      "link": "https://adam.am/saysans/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51028540\">Comments</a>"
     },
     {
-      "id": "ed5093f09a0ab083",
+      "id": "fc8f89ffe3474714",
       "source": "Hacker News Official",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "link": "https://mackgrenfell.com/berlin-wall",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51035998\">Comments</a>"
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51028723\">Comments</a>"
     },
     {
-      "id": "cd3ab7a2324ceb2c",
+      "id": "ba7dd503c22ae71f",
       "source": "Hacker News Official",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036098\">Comments</a>"
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51041924\">Comments</a>"
     },
     {
-      "id": "fd1d71762ddf5bd1",
+      "id": "bd93e82c33eabd48",
       "source": "Hacker News Official",
-      "title": "OpenAI has banned composing music in Codex",
-      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036911\">Comments</a>"
+      "title": "Cutting files is a broken abstraction",
+      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51021064\">Comments</a>"
     },
     {
-      "id": "b2665c23b2acdb51",
+      "id": "27091eefde465477",
       "source": "Hacker News Official",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51010247\">Comments</a>"
+      "title": "I built a live commentator for my kids' table hockey game",
+      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51035762\">Comments</a>"
     }
   ]
 }
