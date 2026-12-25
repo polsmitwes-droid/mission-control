@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 14:31 UTC",
-  "count": 20,
-  "html": "<b>Ruby 4.1.0 Released</b> – <a href=\"https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/\">источник</a> – Новый мажорный релиз Ruby добавил JIT‑компилятор, улучшения в типизации и ускоренную сборку мусора, что важно для разработки высокопроизводительных сервисов.  \n\n<b>What’s New in Ruby 4.1</b> – <a href=\"https://nithinbekal.com/posts/ruby-4-1/\">источник</a> – Обзор ключевых изменений: статический анализ, улучшения в Fiber‑моделях и новые возможности для безопасного многопоточности.  \n\n<b>Bitcoin ETFs draw $282 M on Christmas Eve, reversing weekly outflows</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\">источник</a> – Инвестиционные потоки в спотовые Bitcoin‑ETF резко выросли, что свидетельствует о растущем институциональном интересе к криптовалюте.  \n\n<b>6 of the biggest crypto security questions this year</b> – <a href=\"https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year\">источник</a> – Аналитика по самым актуальным угрозам: компрометация приватных ключей, уязвимости смарт‑контрактов и проблемы с хранением средств.  \n\n<b>A full 0‑click AirDrop chain from a TLS bug</b> – <a href=\"https://calif.io/research/airdrop\">источник</a> – Исследователи продемонстрировали цепочку атак без пользовательского взаимодействия, использующую уязвимость TLS, что важно для оценки риска в сетевых протоколах и криптографических сервисах.",
+  "updated_at": "2026-12-25 21:49 UTC",
+  "count": 19,
+  "html": "<b>Inference Cooperative – открытая платформа для совместного использования вычислительных ресурсов LLM</b> <a href=\"https://docs.inference.coop/\">источник</a> – сервис позволяет объединять мощности GPU‑серверов и предоставлять дешёвый доступ к инференсу больших языковых моделей через единый API.  \n\n<b>Rogue LM – редактирование открытых языковых моделей без вектор‑отказов</b> <a href=\"https://github.com/italianconcerto/roguelm\">источник</a> – инструмент, который меняет веса уже обученной модели, устраняя необходимость в отдельном рефузионном слое и упрощая кастомизацию LLM.  \n\n<b>Hy4.1 Flash – ускоренный инференс для моделей от Tencent Hunyuan</b> <a href=\"https://github.com/Tencent-Hunyuan/Hy4.1-flash\">источник</a> – репозиторий с оптимизированными ядрами CUDA, дающими более 2× прирост скорости при работе с крупными трансформерами на RTX 30‑ серии.  \n\n<b>Bitcoin ETFs привлекли $282 млн в канун Рождества, сменив отток средств</b> <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\">источник</a> – аналитика показывает, что спотовые ETF стали главным притоком капитала в биткоин, что важно для оценки ликвидности и рыночных стратегий.  \n\n<b>Bitcoin went mainstream, but can it stay revolutionary?</b> <a href=\"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – статья рассматривает, как массовое принятие биткоина меняет его технологический ландшафт и какие вызовы это создаёт для разработчиков криптопротоколов.",
   "items": [
     {
       "id": "03e100d19a4a7a48",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp\" /><p>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt<br>Это uncensored версия, отказов: 0%<br>Мое оборудование (5060 TI 16GB VRAM + 64GB RAM)<br>Скорость токенов в секунду:  в среднем <strong>126.9 tok/s</strong> (до очистки VRAM, см. в комментариях)</p><p>Зачем мне это: многие вещи обычные мод"
     },
     {
-      "id": "aa0d3fbdebeda513",
+      "id": "18178198455fb52a",
       "source": "Habr Лучшее за сутки",
-      "title": "История письма, часть 18. Как это делали в Америке: письменности майя, ацтеков, чероки, и чем кипу инков похожи на Excel",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1122156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122156",
-      "desc": "<img src=\"https://habrastorage.org/extt/4d/77/be/4d77bec75c9a34e66714f432c7297f0c.jpg\" /><p>Два американских континента с прилегающими островами относительно Старого Света до Колумба можно было сравнить с другой планетой. Определённые контакты бывали и раньше: плавания скандинавов к Ньюфаундленду считаются доказанными, да и сами предки коренных американцев в древности пришли на новые бескрайние зе"
+      "title": "2026 год — последний нормальный год в истории человечества",
+      "link": "https://habr.com/ru/articles/1124948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124948",
+      "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "7170ad966d2d5b13",
-      "source": "Habr Лучшее за сутки",
-      "title": "Графический 253×63 VFD дисплей за 500 рублей",
-      "link": "https://habr.com/ru/articles/1123302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123302",
-      "desc": "<img src=\"https://habrastorage.org/extt/15/d3/f4/15d3f4fb6e2be57ed69ca11a59319512.jpg\" /><p>И снова я с магнитолами и дисплеями, но на этот раз - Toyota и VFD. На Авито можно легко найти десятки штатных магнитол Toyota Rav 4 за 500 рублей, и в каждой из них стоит японский VFD дисплей Futaba GP1247AI. </p> <a href=\"https://habr.com/ru/articles/1123302/?utm_source=habrahabr&amp;utm_medium=rss&amp;ut"
-    },
-    {
-      "id": "86a27c802e8ff243",
-      "source": "Habr Лучшее за сутки",
-      "title": "Мой компьютер принадлежит мне. Ну… по крайней мере, я за него заплатила",
-      "link": "https://habr.com/ru/articles/1123836/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123836",
-      "desc": "<img src=\"https://habrastorage.org/extt/a2/d7/50/a2d7504e76705d9b79e2c5d77878b9a3.png\" /><p>Есть у меня одна странная привычка: когда я покупаю какую-нибудь вещь, мне начинает казаться, что она теперь моя. Возможно, меня просто плохо воспитали...</p><p>Сейчас, купив принтер, желательно еще уточнить у производителя, какой маркой чернил его заправлять, а купив игру, неплохо бы поинтересоваться, как "
-    },
-    {
-      "id": "c22ae496be597c04",
-      "source": "Habr Лучшее за сутки",
-      "title": "Вайс‑Сити глазами инженера связи: насколько реалистична телеком‑инфраструктура в GTA VI",
-      "link": "https://habr.com/ru/companies/yadro/articles/1123444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123444",
-      "desc": "<img src=\"https://habrastorage.org/extt/2e/8b/6c/2e8b6c46848d078bd0b7c5d497024e06.jpg\" /><p>Rockstar славится скрупулезным подходом к деталям: студия может позволить себе 13 лет не выпускать новую часть GTA, чтобы проработать мир до мелочей. Багов в GTA 6 игроки уже нашли немало, но детализацию мира критики хвалят практически единодушно.</p><p>Вайс-Сити узнаваемо списан с Майами, вплоть до конкрет"
-    },
-    {
-      "id": "8561ce065e3cd2a9",
+      "id": "1f702447bc5ab4c1",
       "source": "Hacker News Official",
-      "title": "The Grug Brained Developer",
-      "link": "https://grugbrain.dev/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049398\">Comments</a>"
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052051\">Comments</a>"
     },
     {
-      "id": "f535926134f0822c",
+      "id": "e6a8a0b4e6ef860a",
       "source": "Hacker News Official",
-      "title": "Ruby 4.1.0 Released",
-      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049178\">Comments</a>"
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053272\">Comments</a>"
     },
     {
-      "id": "a756c2995a7bc765",
+      "id": "62f77d4ddf9d91aa",
       "source": "Hacker News Official",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "link": "https://japan.kfc.co.jp/news_release/8208",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048325\">Comments</a>"
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51050669\">Comments</a>"
     },
     {
-      "id": "c98b06a8815b28fb",
+      "id": "1dc9561e31705e0b",
       "source": "Hacker News Official",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048937\">Comments</a>"
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052363\">Comments</a>"
     },
     {
-      "id": "873d3ef410f6b1e7",
+      "id": "7a57b88e52bc068a",
       "source": "Hacker News Official",
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048456\">Comments</a>"
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51051998\">Comments</a>"
     },
     {
-      "id": "1de0b9dfff513ac7",
+      "id": "e9ba83e83ad21958",
       "source": "Hacker News Official",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51046440\">Comments</a>"
+      "title": "Post-Millennium Problem 1",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049767\">Comments</a>"
     },
     {
-      "id": "59dfe4b3e1da1147",
+      "id": "c84cd62b2429dd7b",
       "source": "Hacker News Official",
-      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "link": "https://github.com/cl3m/swift-native",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049676\">Comments</a>"
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052301\">Comments</a>"
     },
     {
-      "id": "c6ce3d5b87104ca1",
+      "id": "30c9e9989bca1a5d",
       "source": "Hacker News Official",
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51045612\">Comments</a>"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053511\">Comments</a>"
     },
     {
-      "id": "525c6cccb8035dcb",
+      "id": "587793a830dfcc14",
       "source": "Hacker News Official",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51043148\">Comments</a>"
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053961\">Comments</a>"
     },
     {
-      "id": "a38c0f5271e59745",
+      "id": "da2f7bc08c9ff95b",
       "source": "Hacker News Official",
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51039205\">Comments</a>"
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51050196\">Comments</a>"
+    },
+    {
+      "id": "cb652fa7356336f9",
+      "source": "Hacker News Official",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "link": "https://github.com/italianconcerto/roguelm",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51051890\">Comments</a>"
+    },
+    {
+      "id": "1037b143aebbada5",
+      "source": "Hacker News Official",
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51046184\">Comments</a>"
+    },
+    {
+      "id": "b98bdf9ce46405d1",
+      "source": "Hacker News Official",
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "link": "https://github.com/D-Modem",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048204\">Comments</a>"
     }
   ]
 }
