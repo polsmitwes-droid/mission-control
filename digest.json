@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24 21:49 UTC",
-  "count": 19,
-  "html": "<b>Qwen4 35B (A)Obliterated — локальная LLM с 126 ток/сек на RTX 5060 Ti</b> <a href=\"https://habr.com/ru/articles/1122040/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122040\">источник</a> – автор делится настройкой и реальными метриками работы открытой модели Qwen4 35B без цензуры.  \n\n<b>Getting Started with Open Models — практический гайд</b> <a href=\"https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0\">источник</a> – набор скриптов и рекомендаций для быстрого развертывания и использования открытых AI‑моделей в продакшене.  \n\n<b>Roc is sans‑io — библиотека без зависимостей от I/O</b> <a href=\"https://arjunbajaj.com/roc-is-sans-io/\">источник</a> – обзор лёгкой, полностью независимой от ввода‑вывода библиотеки, полезной для построения высокопроизводительных сетевых и криптографических сервисов.  \n\n<b>Backdoor in upstream anacron since Dec 2025 — новый вектор атак</b> <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">источник</a> – исследователи обнаружили скрытый бекдор в системном планировщике anacron, что требует срочного обновления серверов и контейнеров.  \n\n<b>AI advances put banks’ quantum security plans on a 2027 fast track</b> <a href=\"https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – аналитика о том, как ускоренное развитие ИИ заставляет финансовый сектор ускорять переход к квантово‑устойчивой криптографии, важной для крипто‑инженеров.",
+  "updated_at": "2026-12-25 14:31 UTC",
+  "count": 20,
+  "html": "<b>Ruby 4.1.0 Released</b> – <a href=\"https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/\">источник</a> – Новый мажорный релиз Ruby добавил JIT‑компилятор, улучшения в типизации и ускоренную сборку мусора, что важно для разработки высокопроизводительных сервисов.  \n\n<b>What’s New in Ruby 4.1</b> – <a href=\"https://nithinbekal.com/posts/ruby-4-1/\">источник</a> – Обзор ключевых изменений: статический анализ, улучшения в Fiber‑моделях и новые возможности для безопасного многопоточности.  \n\n<b>Bitcoin ETFs draw $282 M on Christmas Eve, reversing weekly outflows</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\">источник</a> – Инвестиционные потоки в спотовые Bitcoin‑ETF резко выросли, что свидетельствует о растущем институциональном интересе к криптовалюте.  \n\n<b>6 of the biggest crypto security questions this year</b> – <a href=\"https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year\">источник</a> – Аналитика по самым актуальным угрозам: компрометация приватных ключей, уязвимости смарт‑контрактов и проблемы с хранением средств.  \n\n<b>A full 0‑click AirDrop chain from a TLS bug</b> – <a href=\"https://calif.io/research/airdrop\">источник</a> – Исследователи продемонстрировали цепочку атак без пользовательского взаимодействия, использующую уязвимость TLS, что важно для оценки риска в сетевых протоколах и криптографических сервисах.",
   "items": [
     {
       "id": "03e100d19a4a7a48",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp\" /><p>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt<br>Это uncensored версия, отказов: 0%<br>Мое оборудование (5060 TI 16GB VRAM + 64GB RAM)<br>Скорость токенов в секунду:  в среднем <strong>126.9 tok/s</strong> (до очистки VRAM, см. в комментариях)</p><p>Зачем мне это: многие вещи обычные мод"
     },
     {
-      "id": "09f7b3dd06f0bcc8",
+      "id": "aa0d3fbdebeda513",
       "source": "Habr Лучшее за сутки",
-      "title": "Слово в защиту аудиофилов",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1119138/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119138",
-      "desc": "<img src=\"https://habrastorage.org/extt/48/56/1f/48561f8c0349f35f148eacbe2c6964f8.png\" /><p>Изначально я разделял довольно распространённое и враждебное отношение к аудиофилам как к людям, которые плохо разбираются в матчасти и занимаются воспроизведением техномифов, попутно позволяя себя финансово эксплуатировать.</p><p>Но по мере изучения вопроса я понял, как глубока и интересна тема человеческо"
+      "title": "История письма, часть 18. Как это делали в Америке: письменности майя, ацтеков, чероки, и чем кипу инков похожи на Excel",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1122156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122156",
+      "desc": "<img src=\"https://habrastorage.org/extt/4d/77/be/4d77bec75c9a34e66714f432c7297f0c.jpg\" /><p>Два американских континента с прилегающими островами относительно Старого Света до Колумба можно было сравнить с другой планетой. Определённые контакты бывали и раньше: плавания скандинавов к Ньюфаундленду считаются доказанными, да и сами предки коренных американцев в древности пришли на новые бескрайние зе"
     },
     {
-      "id": "bb09db96aa13ddc2",
+      "id": "7170ad966d2d5b13",
       "source": "Habr Лучшее за сутки",
-      "title": "[Перевод] Разбираемся с незадокументированным военным китайским процессором",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1123470/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123470",
-      "desc": "<img src=\"https://habrastorage.org/extt/e9/1d/1a/e91d1a338938683c15cff547ec74489e.jpg\" /><p>Это процессор, созданный китайскими военными. Я имею в виду не то, что эти процессоры соответствуют военным стандартам, а то, что они были разработаны Народно-освободительной армией Китая и для её собственных нужд. В их основе лежит совершенно уникальная процессорная архитектура, отличная от x86_64 компаний"
+      "title": "Графический 253×63 VFD дисплей за 500 рублей",
+      "link": "https://habr.com/ru/articles/1123302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123302",
+      "desc": "<img src=\"https://habrastorage.org/extt/15/d3/f4/15d3f4fb6e2be57ed69ca11a59319512.jpg\" /><p>И снова я с магнитолами и дисплеями, но на этот раз - Toyota и VFD. На Авито можно легко найти десятки штатных магнитол Toyota Rav 4 за 500 рублей, и в каждой из них стоит японский VFD дисплей Futaba GP1247AI. </p> <a href=\"https://habr.com/ru/articles/1123302/?utm_source=habrahabr&amp;utm_medium=rss&amp;ut"
     },
     {
-      "id": "12e8114589503195",
-      "source": "Hacker News Official",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51027595\">Comments</a>"
+      "id": "86a27c802e8ff243",
+      "source": "Habr Лучшее за сутки",
+      "title": "Мой компьютер принадлежит мне. Ну… по крайней мере, я за него заплатила",
+      "link": "https://habr.com/ru/articles/1123836/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123836",
+      "desc": "<img src=\"https://habrastorage.org/extt/a2/d7/50/a2d7504e76705d9b79e2c5d77878b9a3.png\" /><p>Есть у меня одна странная привычка: когда я покупаю какую-нибудь вещь, мне начинает казаться, что она теперь моя. Возможно, меня просто плохо воспитали...</p><p>Сейчас, купив принтер, желательно еще уточнить у производителя, какой маркой чернил его заправлять, а купив игру, неплохо бы поинтересоваться, как "
     },
     {
-      "id": "99c1cc26f3ee8195",
-      "source": "Hacker News Official",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51042083\">Comments</a>"
+      "id": "c22ae496be597c04",
+      "source": "Habr Лучшее за сутки",
+      "title": "Вайс‑Сити глазами инженера связи: насколько реалистична телеком‑инфраструктура в GTA VI",
+      "link": "https://habr.com/ru/companies/yadro/articles/1123444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123444",
+      "desc": "<img src=\"https://habrastorage.org/extt/2e/8b/6c/2e8b6c46848d078bd0b7c5d497024e06.jpg\" /><p>Rockstar славится скрупулезным подходом к деталям: студия может позволить себе 13 лет не выпускать новую часть GTA, чтобы проработать мир до мелочей. Багов в GTA 6 игроки уже нашли немало, но детализацию мира критики хвалят практически единодушно.</p><p>Вайс-Сити узнаваемо списан с Майами, вплоть до конкрет"
     },
     {
-      "id": "b21eeaaa71bef336",
+      "id": "8561ce065e3cd2a9",
       "source": "Hacker News Official",
-      "title": "Getting Started with Open Models",
-      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=50991550\">Comments</a>"
+      "title": "The Grug Brained Developer",
+      "link": "https://grugbrain.dev/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049398\">Comments</a>"
     },
     {
-      "id": "073f56fa4b20f446",
+      "id": "f535926134f0822c",
       "source": "Hacker News Official",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51039008\">Comments</a>"
+      "title": "Ruby 4.1.0 Released",
+      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049178\">Comments</a>"
     },
     {
-      "id": "bf43f2664d53af20",
+      "id": "a756c2995a7bc765",
       "source": "Hacker News Official",
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51042528\">Comments</a>"
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "link": "https://japan.kfc.co.jp/news_release/8208",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048325\">Comments</a>"
     },
     {
-      "id": "8aa6203422530566",
+      "id": "c98b06a8815b28fb",
       "source": "Hacker News Official",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51040075\">Comments</a>"
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048937\">Comments</a>"
     },
     {
-      "id": "536a87cb69b468cf",
+      "id": "873d3ef410f6b1e7",
       "source": "Hacker News Official",
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51030842\">Comments</a>"
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048456\">Comments</a>"
     },
     {
-      "id": "0dd318e1707a535c",
+      "id": "1de0b9dfff513ac7",
       "source": "Hacker News Official",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "link": "https://adam.am/saysans/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51028540\">Comments</a>"
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51046440\">Comments</a>"
     },
     {
-      "id": "fc8f89ffe3474714",
+      "id": "59dfe4b3e1da1147",
       "source": "Hacker News Official",
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51028723\">Comments</a>"
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "link": "https://github.com/cl3m/swift-native",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049676\">Comments</a>"
     },
     {
-      "id": "ba7dd503c22ae71f",
+      "id": "c6ce3d5b87104ca1",
       "source": "Hacker News Official",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51041924\">Comments</a>"
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51045612\">Comments</a>"
     },
     {
-      "id": "bd93e82c33eabd48",
+      "id": "525c6cccb8035dcb",
       "source": "Hacker News Official",
-      "title": "Cutting files is a broken abstraction",
-      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51021064\">Comments</a>"
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51043148\">Comments</a>"
     },
     {
-      "id": "27091eefde465477",
+      "id": "a38c0f5271e59745",
       "source": "Hacker News Official",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51035762\">Comments</a>"
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51039205",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51039205\">Comments</a>"
     }
   ]
 }
