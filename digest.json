@@ -1,98 +1,84 @@
 {
-  "updated_at": "2026-12-25 21:49 UTC",
-  "count": 19,
-  "html": "<b>Inference Cooperative – открытая платформа для совместного использования вычислительных ресурсов LLM</b> <a href=\"https://docs.inference.coop/\">источник</a> – сервис позволяет объединять мощности GPU‑серверов и предоставлять дешёвый доступ к инференсу больших языковых моделей через единый API.  \n\n<b>Rogue LM – редактирование открытых языковых моделей без вектор‑отказов</b> <a href=\"https://github.com/italianconcerto/roguelm\">источник</a> – инструмент, который меняет веса уже обученной модели, устраняя необходимость в отдельном рефузионном слое и упрощая кастомизацию LLM.  \n\n<b>Hy4.1 Flash – ускоренный инференс для моделей от Tencent Hunyuan</b> <a href=\"https://github.com/Tencent-Hunyuan/Hy4.1-flash\">источник</a> – репозиторий с оптимизированными ядрами CUDA, дающими более 2× прирост скорости при работе с крупными трансформерами на RTX 30‑ серии.  \n\n<b>Bitcoin ETFs привлекли $282 млн в канун Рождества, сменив отток средств</b> <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\">источник</a> – аналитика показывает, что спотовые ETF стали главным притоком капитала в биткоин, что важно для оценки ликвидности и рыночных стратегий.  \n\n<b>Bitcoin went mainstream, but can it stay revolutionary?</b> <a href=\"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a> – статья рассматривает, как массовое принятие биткоина меняет его технологический ландшафт и какие вызовы это создаёт для разработчиков криптопротоколов.",
+  "updated_at": "2026-12-26 13:57 UTC",
+  "count": 16,
+  "html": "<b>Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня</b> – <a href=\"https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902\">источник</a>. Инженеры разрабатывают новые протоколы связи и оптимизации программного обеспечения, позволяющие управлять зондом «Вояджер‑1», находящимся на расстоянии светового дня от Земли.  \n\n<b>Simpler, Faster, Alternative to Nix</b> – <a href=\"https://namios.dev/#\">источник</a>. Представлен новый менеджер пакетов, обещающий более простую конфигурацию и ускоренную сборку по сравнению с Nix, что может заинтересовать разработчиков, работающих с репродуцируемыми окружениями.  \n\n<b>Happy Eyeballs v3 in Firefox</b> – <a href=\"https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\">источник</a>. В Firefox реализована третья версия алгоритма Happy Eyeballs, улучшившего переключение между IPv4 и IPv6 и снижающего задержки соединения, важную для веб‑разработчиков и сетевых инженеров.  \n\n<b>Glibc cbrt is not monotonic</b> – <a href=\"https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic\">источник</a>. Обнаружен баг в функции cbrt библиотеки glibc, где она нарушает монотонность, что может привести к ошибкам в численных расчётах и требует внимания при компиляции критически важных приложений.  \n\n<b>Lido operator Launchnodes to exit Ethereum validators following security breach</b> – <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. После серьёзного инцидента с безопасностью Launchnodes выводит свои валидаторы из сети Ethereum, что подчёркивает важность надёжного управления ключами и мониторинга в стейкинге.",
   "items": [
     {
-      "id": "03e100d19a4a7a48",
+      "id": "dc814c9224dcd117",
       "source": "Habr Лучшее за сутки",
-      "title": "Что может локальный Qwen4 35B (A)Obliterated",
-      "link": "https://habr.com/ru/articles/1122040/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122040",
-      "desc": "<img src=\"https://habrastorage.org/extt/1c/a7/64/1ca7646b088ab1ee6eed218ed317a76d.webp\" /><p>Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt<br>Это uncensored версия, отказов: 0%<br>Мое оборудование (5060 TI 16GB VRAM + 64GB RAM)<br>Скорость токенов в секунду:  в среднем <strong>126.9 tok/s</strong> (до очистки VRAM, см. в комментариях)</p><p>Зачем мне это: многие вещи обычные мод"
+      "title": "Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня",
+      "link": "https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902",
+      "desc": "<img src=\"https://habrastorage.org/extt/20/06/00/200600776ea670aaedf6357f9a3cdad4.png\" /><p>В ноябре 2026 года «Вояджер-1» преодолел исторический рубеж: аппарат удалился от Земли на <strong>25,9 миллиарда километров</strong> — ровно на <strong>один световой день</strong>. Радиосигнал, летящий со скоростью света, добирается до зонда больше 24 часов. Столько же времени уходит на то, чтобы услышать о"
     },
     {
-      "id": "18178198455fb52a",
+      "id": "ecc7e5dc235e6e1d",
       "source": "Habr Лучшее за сутки",
-      "title": "2026 год — последний нормальный год в истории человечества",
-      "link": "https://habr.com/ru/articles/1124948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124948",
-      "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
+      "title": "Наши админы на Земле Франца-Иосифа (возвращаемый стратосферный модем)",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1124152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124152",
+      "desc": "<img src=\"https://habrastorage.org/extt/13/56/d7/1356d7103d13a0699b933874e110f88c.png\" /><p>Итак, <a href=\"https://habr.com/ru/companies/ruvds/articles/1123032/\">в предыдущей серии</a>: мы поехали на Северный полюс вместе с экспедицией Росатома «Ледокол знаний» запускать экспериментальный стратосферный зонд с возвращаемой 16-килограммовой платформой (БПЛА самолётного типа), чтобы проверить возможн"
     },
     {
-      "id": "1f702447bc5ab4c1",
+      "id": "ee52b32892d2027c",
       "source": "Hacker News Official",
-      "title": "Freenet 1.0",
-      "link": "https://freenet.org/about/news/freenet-1-0/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052051\">Comments</a>"
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51059526\">Comments</a>"
     },
     {
-      "id": "e6a8a0b4e6ef860a",
+      "id": "699c3c38bef265ad",
       "source": "Hacker News Official",
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053272\">Comments</a>"
+      "title": "Simpler, Faster, Alternative to Nix",
+      "link": "https://namios.dev/#",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51060641\">Comments</a>"
     },
     {
-      "id": "62f77d4ddf9d91aa",
+      "id": "d71b1494e47c5cb5",
       "source": "Hacker News Official",
-      "title": "Inference Cooperative",
-      "link": "https://docs.inference.coop/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51050669\">Comments</a>"
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053147\">Comments</a>"
     },
     {
-      "id": "1dc9561e31705e0b",
+      "id": "e7303f4598385f62",
       "source": "Hacker News Official",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052363\">Comments</a>"
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51054158\">Comments</a>"
     },
     {
-      "id": "7a57b88e52bc068a",
+      "id": "66eb8a957501e37f",
       "source": "Hacker News Official",
-      "title": "World's largest telescope dome perform its first half-turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51051998\">Comments</a>"
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058181\">Comments</a>"
     },
     {
-      "id": "e9ba83e83ad21958",
+      "id": "4166e72dd96ffbbc",
       "source": "Hacker News Official",
-      "title": "Post-Millennium Problem 1",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51049767\">Comments</a>"
+      "title": "Glibc cbrt is not monotonic",
+      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058956\">Comments</a>"
     },
     {
-      "id": "c84cd62b2429dd7b",
+      "id": "7958a00f0c77dfec",
       "source": "Hacker News Official",
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052301\">Comments</a>"
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51055742\">Comments</a>"
     },
     {
-      "id": "30c9e9989bca1a5d",
+      "id": "fc364985d621feec",
       "source": "Hacker News Official",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053511\">Comments</a>"
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "link": "https://9mothers.com/careers",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51060154\">Comments</a>"
     },
     {
-      "id": "587793a830dfcc14",
+      "id": "5cbbb58745fb0d6a",
       "source": "Hacker News Official",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "link": "https://aaryan1524.github.io/Visualize/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053961\">Comments</a>"
-    },
-    {
-      "id": "da2f7bc08c9ff95b",
-      "source": "Hacker News Official",
-      "title": "Found a backdoor on my NixOS laptop",
-      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51050196\">Comments</a>"
-    },
-    {
-      "id": "cb652fa7356336f9",
-      "source": "Hacker News Official",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "link": "https://github.com/italianconcerto/roguelm",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51051890\">Comments</a>"
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51060935\">Comments</a>"
     },
     {
       "id": "1037b143aebbada5",
@@ -102,11 +88,25 @@
       "desc": "<a href=\"https://news.ycombinator.com/item?id=51046184\">Comments</a>"
     },
     {
-      "id": "b98bdf9ce46405d1",
+      "id": "9b74696003489a3a",
       "source": "Hacker News Official",
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
-      "link": "https://github.com/D-Modem",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51048204\">Comments</a>"
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058031\">Comments</a>"
+    },
+    {
+      "id": "db54ef1857067a76",
+      "source": "Cointelegraph",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png\" alt=\"EU’s MiCA crypto register shows cracks 2 years after rollout\" class=\"type:primaryImage\"></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator pr"
+    },
+    {
+      "id": "d08ddaf0df5cfa13",
+      "source": "Cointelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg\" alt=\"Lido operator Launchnodes to exit Ethereum validators following security breach\" class=\"type:primaryImage\"></p><p>An onchain analysis estimates that validators holding $289 million in"
     }
   ]
 }
