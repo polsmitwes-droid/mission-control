@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-26 13:57 UTC",
-  "count": 16,
-  "html": "<b>Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня</b> – <a href=\"https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902\">источник</a>. Инженеры разрабатывают новые протоколы связи и оптимизации программного обеспечения, позволяющие управлять зондом «Вояджер‑1», находящимся на расстоянии светового дня от Земли.  \n\n<b>Simpler, Faster, Alternative to Nix</b> – <a href=\"https://namios.dev/#\">источник</a>. Представлен новый менеджер пакетов, обещающий более простую конфигурацию и ускоренную сборку по сравнению с Nix, что может заинтересовать разработчиков, работающих с репродуцируемыми окружениями.  \n\n<b>Happy Eyeballs v3 in Firefox</b> – <a href=\"https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\">источник</a>. В Firefox реализована третья версия алгоритма Happy Eyeballs, улучшившего переключение между IPv4 и IPv6 и снижающего задержки соединения, важную для веб‑разработчиков и сетевых инженеров.  \n\n<b>Glibc cbrt is not monotonic</b> – <a href=\"https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic\">источник</a>. Обнаружен баг в функции cbrt библиотеки glibc, где она нарушает монотонность, что может привести к ошибкам в численных расчётах и требует внимания при компиляции критически важных приложений.  \n\n<b>Lido operator Launchnodes to exit Ethereum validators following security breach</b> – <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. После серьёзного инцидента с безопасностью Launchnodes выводит свои валидаторы из сети Ethereum, что подчёркивает важность надёжного управления ключами и мониторинга в стейкинге.",
+  "updated_at": "2026-12-26 20:38 UTC",
+  "count": 17,
+  "html": "<b>Proxmox VE flaw lets container console users run commands as root on the host</b> – <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">источник</a>. Уязвимость в Proxmox VE 8.x позволяет пользователям консоли контейнеров выполнить произвольные команды от имени root на хосте, требуя срочного патча и обновления.\n\n<b>Project Skymetal: Incrementally Porting Bazel from Java to Rust</b> – <a href=\"https://github.com/bazelbuild/bazel/issues/32824\">источник</a>. Инициатива по переносу ядра сборочной системы Bazel на Rust обещает улучшить безопасность и производительность, что актуально для разработки масштабируемых CI/CD‑инфраструктур.\n\n<b>HORNET: High-Speed Onion Routing at the Network Layer (2016)</b> – <a href=\"https://arxiv.org/abs/1507.05724\">источник</a>. Статья описывает протокол HORNET, позволяющий реализовать микросекундные задержки в анонимных сетях, полезный при построении высокопроизводительных криптографических туннелей.\n\n<b>US crypto regulation: The year in review and what’s at stake in 2027</b> – <a href=\"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Обзор ключевых нормативных инициатив США в 2026 году (стабильные монеты, хранение, торговля) и прогнозы влияния на рынок к 2027 году, важный для планирования compliance‑стратегий.\n\n<b>Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. За сутки перед Рождеством спотовые Bitcoin‑ETF привлекли $282 млн, что меняет динамику оттоков и указывает на растущий интерес институциональных инвесторов.",
   "items": [
     {
-      "id": "dc814c9224dcd117",
-      "source": "Habr Лучшее за сутки",
-      "title": "Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня",
-      "link": "https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902",
-      "desc": "<img src=\"https://habrastorage.org/extt/20/06/00/200600776ea670aaedf6357f9a3cdad4.png\" /><p>В ноябре 2026 года «Вояджер-1» преодолел исторический рубеж: аппарат удалился от Земли на <strong>25,9 миллиарда километров</strong> — ровно на <strong>один световой день</strong>. Радиосигнал, летящий со скоростью света, добирается до зонда больше 24 часов. Столько же времени уходит на то, чтобы услышать о"
-    },
-    {
-      "id": "ecc7e5dc235e6e1d",
-      "source": "Habr Лучшее за сутки",
-      "title": "Наши админы на Земле Франца-Иосифа (возвращаемый стратосферный модем)",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1124152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124152",
-      "desc": "<img src=\"https://habrastorage.org/extt/13/56/d7/1356d7103d13a0699b933874e110f88c.png\" /><p>Итак, <a href=\"https://habr.com/ru/companies/ruvds/articles/1123032/\">в предыдущей серии</a>: мы поехали на Северный полюс вместе с экспедицией Росатома «Ледокол знаний» запускать экспериментальный стратосферный зонд с возвращаемой 16-килограммовой платформой (БПЛА самолётного типа), чтобы проверить возможн"
-    },
-    {
-      "id": "ee52b32892d2027c",
+      "id": "45cdc552181d9f31",
       "source": "Hacker News Official",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51059526\">Comments</a>"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51062875\">Comments</a>"
     },
     {
-      "id": "699c3c38bef265ad",
+      "id": "770d7f9cca48f893",
       "source": "Hacker News Official",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "link": "https://namios.dev/#",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51060641\">Comments</a>"
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51055663\">Comments</a>"
     },
     {
-      "id": "d71b1494e47c5cb5",
+      "id": "e81b43a442df600c",
       "source": "Hacker News Official",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053147\">Comments</a>"
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "link": "https://news.ycombinator.com/item?id=51061881",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51061881\">Comments</a>"
     },
     {
-      "id": "e7303f4598385f62",
+      "id": "3f483554b01dc027",
       "source": "Hacker News Official",
-      "title": "End of an Era",
-      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51054158\">Comments</a>"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51063954\">Comments</a>"
     },
     {
-      "id": "66eb8a957501e37f",
+      "id": "7921737e25ee16be",
       "source": "Hacker News Official",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058181\">Comments</a>"
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51057952\">Comments</a>"
     },
     {
-      "id": "4166e72dd96ffbbc",
+      "id": "d96594ff22b0d19a",
       "source": "Hacker News Official",
-      "title": "Glibc cbrt is not monotonic",
-      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058956\">Comments</a>"
+      "title": "We Built the Saturn V",
+      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51032454\">Comments</a>"
     },
     {
-      "id": "7958a00f0c77dfec",
+      "id": "abf7fd7c871abb0c",
       "source": "Hacker News Official",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51055742\">Comments</a>"
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51061657\">Comments</a>"
     },
     {
-      "id": "fc364985d621feec",
+      "id": "a92e7cbafeb2985b",
       "source": "Hacker News Official",
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "link": "https://9mothers.com/careers",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51060154\">Comments</a>"
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "link": "https://roughlyhere.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053815\">Comments</a>"
     },
     {
-      "id": "5cbbb58745fb0d6a",
+      "id": "f40a1eaee09ee893",
       "source": "Hacker News Official",
-      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-      "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51060935\">Comments</a>"
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "link": "https://github.com/bazelbuild/bazel/issues/32824",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052680\">Comments</a>"
     },
     {
-      "id": "1037b143aebbada5",
+      "id": "7d149a8ab636e807",
       "source": "Hacker News Official",
-      "title": "A proposal for a new KDE design system",
-      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51046184\">Comments</a>"
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "link": "https://arxiv.org/abs/1507.05724",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51054650\">Comments</a>"
     },
     {
-      "id": "9b74696003489a3a",
+      "id": "a1b953cc9c440dc0",
       "source": "Hacker News Official",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058031\">Comments</a>"
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "link": "https://news.ycombinator.com/item?id=51063812",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51063812\">Comments</a>"
     },
     {
-      "id": "db54ef1857067a76",
+      "id": "006354c9316f6c19",
+      "source": "Hacker News Official",
+      "title": "Logic Theorist",
+      "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51059688\">Comments</a>"
+    },
+    {
+      "id": "83e34cfa249d2c6d",
+      "source": "Hacker News Official",
+      "title": "Moonotype: A font that runs Lua",
+      "link": "https://moonotype.jross.dev/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058779\">Comments</a>"
+    },
+    {
+      "id": "b0f0e181bb7a71e8",
+      "source": "Hacker News Official",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "link": "https://status.gem.com",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51061402\">Comments</a>"
+    },
+    {
+      "id": "e3422f223132efad",
       "source": "Cointelegraph",
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png\" alt=\"EU’s MiCA crypto register shows cracks 2 years after rollout\" class=\"type:primaryImage\"></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator pr"
-    },
-    {
-      "id": "d08ddaf0df5cfa13",
-      "source": "Cointelegraph",
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg\" alt=\"Lido operator Launchnodes to exit Ethereum validators following security breach\" class=\"type:primaryImage\"></p><p>An onchain analysis estimates that validators holding $289 million in"
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg\" alt=\"US crypto regulation: The year in review and what’s at stake in 2027\" class=\"type:primaryImage\"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional"
     }
   ]
 }
