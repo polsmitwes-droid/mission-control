@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-26 20:38 UTC",
-  "count": 17,
-  "html": "<b>Proxmox VE flaw lets container console users run commands as root on the host</b> – <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">источник</a>. Уязвимость в Proxmox VE 8.x позволяет пользователям консоли контейнеров выполнить произвольные команды от имени root на хосте, требуя срочного патча и обновления.\n\n<b>Project Skymetal: Incrementally Porting Bazel from Java to Rust</b> – <a href=\"https://github.com/bazelbuild/bazel/issues/32824\">источник</a>. Инициатива по переносу ядра сборочной системы Bazel на Rust обещает улучшить безопасность и производительность, что актуально для разработки масштабируемых CI/CD‑инфраструктур.\n\n<b>HORNET: High-Speed Onion Routing at the Network Layer (2016)</b> – <a href=\"https://arxiv.org/abs/1507.05724\">источник</a>. Статья описывает протокол HORNET, позволяющий реализовать микросекундные задержки в анонимных сетях, полезный при построении высокопроизводительных криптографических туннелей.\n\n<b>US crypto regulation: The year in review and what’s at stake in 2027</b> – <a href=\"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Обзор ключевых нормативных инициатив США в 2026 году (стабильные монеты, хранение, торговля) и прогнозы влияния на рынок к 2027 году, важный для планирования compliance‑стратегий.\n\n<b>Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. За сутки перед Рождеством спотовые Bitcoin‑ETF привлекли $282 млн, что меняет динамику оттоков и указывает на растущий интерес институциональных инвесторов.",
+  "updated_at": "2026-12-27 14:13 UTC",
+  "count": 23,
+  "html": "<b>New Collision Attacks on SHA‑512 (37‑ and 38‑step practical collisions)</b> – <a href=\"https://eprint.iacr.org/2026/3595\">источник</a>. Практические коллизии SHA‑512 ставят под вопрос безопасность многих криптографических протоколов.  \n\n<b>Asahi Linux Progress Linux 7.4</b> – <a href=\"https://asahilinux.org/2026/12/progress-report-7-4/\">источник</a>. Обновление добавило поддержку новых драйверов и улучшило совместимость ARM‑устройств с Linux‑ядром.  \n\n<b>Dav1d 1.6.0 Concorde</b> – <a href=\"https://jbkempf.com/blog/2026/dav1d-1.6.0/\">источник</a>. Выпуск ускорил декодирование AV1‑видео на CPU и включил новые оптимизации для современных процессоров.  \n\n<b>Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\">источник</a>. Институциональные потоки вернулись в Bitcoin‑ETF, что свидетельствует о росте интереса к регулируемым крипто‑активам.  \n\n<b>Bitcoin’s government adoption came with a hefty price tag in 2026</b> – <a href=\"https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026\">источник</a>. Анализ показывает, как государственное хранение Bitcoin привело к новым рискам для рыночной ликвидности и регулятивных вызовов.",
   "items": [
     {
-      "id": "45cdc552181d9f31",
-      "source": "Hacker News Official",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51062875\">Comments</a>"
+      "id": "18178198455fb52a",
+      "source": "Habr Лучшее за сутки",
+      "title": "2026 год — последний нормальный год в истории человечества",
+      "link": "https://habr.com/ru/articles/1124948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124948",
+      "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "770d7f9cca48f893",
-      "source": "Hacker News Official",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51055663\">Comments</a>"
+      "id": "50b1009b7e1693f6",
+      "source": "Habr Лучшее за сутки",
+      "title": "Радио почти из ничего. Самодельные радиодетали 1920-х. Выпрямители",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1121754/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121754",
+      "desc": "<img src=\"https://habrastorage.org/extt/a7/99/3e/a7993e4aa1f7f1542bba2802658e4b61.png\" /><p>Продолжим нашу экскурсию к истокам радиолюбительства, во времена оные, когда почти любой элемент схемы обычно приходилось изготовлять собственноручно, в том числе и резисторы, конденсаторы, детекторы, а питали первые ламповые приборы от гальванических элементов, также&nbsp;нередко, самодельных. Любопытно, ч"
     },
     {
-      "id": "e81b43a442df600c",
-      "source": "Hacker News Official",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "link": "https://news.ycombinator.com/item?id=51061881",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51061881\">Comments</a>"
+      "id": "8a060e41617196db",
+      "source": "Habr Лучшее за сутки",
+      "title": "Программисты стали не нужны? Отлично. Давайте уберем еще и менеджеров",
+      "link": "https://habr.com/ru/articles/1124934/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124934",
+      "desc": "<img src=\"https://habrastorage.org/extt/44/d4/52/44d452827a9695b2bd6d5b0f3c208d92.jpeg\" /><p>Помните песенку про прекрасное далеко? Надеюсь, кому-то я сейчас разблокировала воспоминание об этом прекрасном сериале. Я же родилась несколько поздновато, чтобы напевать эту песенку в детстве, зато как раз вовремя, чтобы напевать ее сейчас.</p><p>А вообще, не замечаете иронии? Человечество несколько стол"
     },
     {
-      "id": "3f483554b01dc027",
-      "source": "Hacker News Official",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51063954\">Comments</a>"
+      "id": "32808f69a3765c00",
+      "source": "Habr Лучшее за сутки",
+      "title": "«Железная» замена KeePass, или почему «аппаратное» не всегда значит надежное",
+      "link": "https://habr.com/ru/companies/bastion/articles/1121930/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121930",
+      "desc": "<img src=\"https://habrastorage.org/extt/cd/fc/1a/cdfc1a964cab2dba172c6ff59d4788b7.png\" /><p>Значит, листал я как-то выдачу крупного маркетплейса… звучит знакомо, не правда ли?<br><br>После двух статей-исследований (<a href=\"https://habr.com/ru/companies/bastion/articles/1075824/\">1</a>, <a href=\"https://habr.com/ru/companies/bastion/articles/1062336/\">2</a>) алгоритмы стали понимать мои интересы н"
     },
     {
-      "id": "7921737e25ee16be",
+      "id": "dc60ce0ef1482f89",
       "source": "Hacker News Official",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51057952\">Comments</a>"
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51072633\">Comments</a>"
     },
     {
-      "id": "d96594ff22b0d19a",
+      "id": "36dccc3a1760037e",
       "source": "Hacker News Official",
-      "title": "We Built the Saturn V",
-      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51032454\">Comments</a>"
+      "title": "Asahi Linux Progress Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51072336\">Comments</a>"
     },
     {
-      "id": "abf7fd7c871abb0c",
+      "id": "6d5c5738df8658e4",
       "source": "Hacker News Official",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51061657\">Comments</a>"
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51071146\">Comments</a>"
     },
     {
-      "id": "a92e7cbafeb2985b",
+      "id": "97ffa512cd9bc88b",
       "source": "Hacker News Official",
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "link": "https://roughlyhere.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51053815\">Comments</a>"
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51073170\">Comments</a>"
     },
     {
-      "id": "f40a1eaee09ee893",
+      "id": "2c7076e17a15ba97",
       "source": "Hacker News Official",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "link": "https://github.com/bazelbuild/bazel/issues/32824",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51052680\">Comments</a>"
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51065904\">Comments</a>"
     },
     {
-      "id": "7d149a8ab636e807",
+      "id": "7e4de2c5936dd129",
       "source": "Hacker News Official",
-      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-      "link": "https://arxiv.org/abs/1507.05724",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51054650\">Comments</a>"
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51072509\">Comments</a>"
     },
     {
-      "id": "a1b953cc9c440dc0",
+      "id": "fdb1442a9156cc3b",
       "source": "Hacker News Official",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "link": "https://news.ycombinator.com/item?id=51063812",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51063812\">Comments</a>"
+      "title": "I spent 4 days trying to fake a human mouse",
+      "link": "https://sylvestre.dev/blog/human-mouse-movement",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51035710\">Comments</a>"
     },
     {
-      "id": "006354c9316f6c19",
+      "id": "eff8738410548677",
       "source": "Hacker News Official",
-      "title": "Logic Theorist",
-      "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51059688\">Comments</a>"
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51072023\">Comments</a>"
     },
     {
-      "id": "83e34cfa249d2c6d",
+      "id": "da35284c8b52ccb2",
       "source": "Hacker News Official",
-      "title": "Moonotype: A font that runs Lua",
-      "link": "https://moonotype.jross.dev/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51058779\">Comments</a>"
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "link": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51034370\">Comments</a>"
     },
     {
-      "id": "b0f0e181bb7a71e8",
+      "id": "347add1c54ca3942",
       "source": "Hacker News Official",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "link": "https://status.gem.com",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51061402\">Comments</a>"
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51070087\">Comments</a>"
     },
     {
-      "id": "e3422f223132efad",
-      "source": "Cointelegraph",
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg\" alt=\"US crypto regulation: The year in review and what’s at stake in 2027\" class=\"type:primaryImage\"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional"
+      "id": "79677c08cb4d6f0b",
+      "source": "Hacker News Official",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51035138\">Comments</a>"
     }
   ]
 }
