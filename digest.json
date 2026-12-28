@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27 21:14 UTC",
-  "count": 16,
-  "html": "<b>JSON Huang: an algorithm for parsing JSON on GPUs</b> – <a href=\"http://chunkofcoal.com/posts/gpu-json/\">источник</a>. Новый метод ускоряет разбор JSON‑документов в десятки раз, используя параллелизм современных графических процессоров.  \n\n<b>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</b> – <a href=\"https://epoch.ai/data-insights/nvidia-euv-capacity-share\">источник</a>. Рост доли EUV‑литографии у Nvidia свидетельствует о масштабировании производства AI‑чипов, что важно для планирования инфраструктуры и стоимости вычислений.  \n\n<b>Predictive store forwarding on Zen 3</b> – <a href=\"https://hexrat.cc/pages/blog/2026_12_23\">источник</a>. Подробный разбор микросхемных оптимизаций процессоров AMD Zen 3, позволяющих снизить задержки доступа к памяти и повысить производительность серверных и крипто‑минеров.  \n\n<b>Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\">источник</a>. Интерес к спотовым Bitcoin‑ETF резко вырос в праздничный период, что указывает на изменение настроений инвесторов и потенциальные возможности для арбитража.  \n\n<b>The $10B question: Where is crypto safe after 2026?</b> – <a href=\"https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Анализ крупнейших краж в криптосфере 2026 года, оценка уязвимостей бирж и аппаратных кошельков, а также роль ИИ в повышении и снижении безопасности.",
+  "updated_at": "2026-12-28 17:29 UTC",
+  "count": 31,
+  "html": "<b>OpenSSH 10.7 – важные исправления и новые возможности</b> <a href=\"https://www.openssh.org/releasenotes.html\">источник</a> – релиз содержит критические патчи безопасности и поддержку новых алгоритмов, что критично для безопасного деплоя серверов.  \n\n<b>FastAPI теперь поддерживает MCP (FastMCP)</b> <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">источник</a> – добавлена возможность масштабируемой многопоточной обработки запросов, ускоряющая высоконагруженные API.  \n\n<b>Hacking the Starlink User Terminal – практический доклад</b> <a href=\"https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/\">источник</a> – раскрыты уязвимости спутникового терминала и методы их эксплуатации, важные для защиты IoT‑устройств.  \n\n<b>Vietnam grants first crypto exchange license to SCEX</b> <a href=\"https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex\">источник</a> – первый в стране лицензированный обменник, открывающий новые возможности для интеграции и регулирования крипто‑сервисов в Юго‑Восточной Азии.  \n\n<b>eCash warns Cashtab breach may have exposed users’ seed phrases</b> <a href=\"https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases\">источник</a> – инцидент с веб‑кошельком, демонстрирующий риски утечки seed‑фраз и необходимость усиления практик безопасного хранения ключей.",
   "items": [
     {
       "id": "18178198455fb52a",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "6523d42fc51fa9b2",
+      "id": "da87177d5cb525e4",
       "source": "Habr Лучшее за сутки",
-      "title": "Как я выкачал 8,2 ТБ снимков Марса и поднял свою карту (5 м/пиксель) на домашнем Proxmox с TiTiler и Nginx",
-      "link": "https://habr.com/ru/articles/1125530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125530",
-      "desc": "<img src=\"https://habrastorage.org/extt/e7/ac/af/e7acaf5cb81ba5357362d029f290a4ed.jpg\" /><p>Летом я наткнулся на глобальную <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EA003555\" rel=\"noopener nofollow\">карту Марса</a>  от Лаборатории Брюса Мюррея при Калифорнийском технологическом институте (Caltech). Это самая подробная карта Красной планеты на сегодня: разрешение 5 метров на"
+      "title": "Наконец‑то они начали бояться",
+      "link": "https://habr.com/ru/articles/1125696/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125696",
+      "desc": "<img src=\"https://habrastorage.org/extt/a8/ef/26/a8ef26903364d5e1b7d5f604c8da8785.jpg\" /><p>Недавно разговаривала с техническим директором одной компании среднего размера. Сократили практически всех сеньоров, оставили пару опытных разработчиков и завалили их пул-реквестами. У меня тут же глаза стали круглыми, как плошки.</p><p>— А как вы теперь будете выращивать сеньоров из мидлов? — спрашиваю я.<"
     },
     {
-      "id": "da3636d12e63ff3c",
-      "source": "Habr Лучшее за сутки",
-      "title": "Три браузера, три клавиатуры и три гигабайта Яндекса на новом телефоне",
-      "link": "https://habr.com/ru/articles/1125504/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125504",
-      "desc": "<img src=\"https://habrastorage.org/extt/a3/c5/ff/a3c5ffcc3bd14e17d9b4e94acf8a9272.png\" /><p>Представьте, что&nbsp;<strong>вы решили подарить маме новый телефон</strong>. В&nbsp;конце концов, новогодние праздники&nbsp;— повод неплохой, да&nbsp;и её глазам на&nbsp;новом, крупном, ярком экране будет легче разобрать имена в&nbsp;телефонной книге и кнопки в&nbsp;интернет‑банке.</p><p>Понимая, что&nbsp;"
-    },
-    {
-      "id": "33dd5ce3a70dd88f",
+      "id": "61a019d1886f401b",
       "source": "Hacker News Official",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51075712\">Comments</a>"
+      "title": "OpenSSH 10.7",
+      "link": "https://www.openssh.org/releasenotes.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51087429\">Comments</a>"
     },
     {
-      "id": "eee27f571bfeb08a",
+      "id": "b0a25f471285ecf6",
       "source": "Hacker News Official",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51074546\">Comments</a>"
+      "title": "Claymation with Three.js",
+      "link": "https://github.com/fournarin/claymation",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51090336\">Comments</a>"
     },
     {
-      "id": "460595537776b91b",
+      "id": "845671c3f9d2d9f3",
       "source": "Hacker News Official",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51073598\">Comments</a>"
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51086990\">Comments</a>"
     },
     {
-      "id": "00cb2bc15e54cf86",
+      "id": "cd9c7ff0f350464f",
       "source": "Hacker News Official",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51074580\">Comments</a>"
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51086611\">Comments</a>"
     },
     {
-      "id": "4802b0d1fa08ce70",
+      "id": "2d429679d4d9dfec",
       "source": "Hacker News Official",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "link": "https://tinyapps.org/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51073734\">Comments</a>"
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036649\">Comments</a>"
     },
     {
-      "id": "a6a900ab69be646e",
+      "id": "cc1fd4fee0f67c8d",
       "source": "Hacker News Official",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51045308\">Comments</a>"
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51089303\">Comments</a>"
     },
     {
-      "id": "7daf4610eadb4a14",
+      "id": "2280bb37a1fce89a",
       "source": "Hacker News Official",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51076855\">Comments</a>"
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51081074\">Comments</a>"
     },
     {
-      "id": "3cfe295f23021aa8",
+      "id": "7caa7145fe19d928",
       "source": "Hacker News Official",
-      "title": "AI debt insurance cost surges to record level",
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51077249\">Comments</a>"
+      "title": "QBasically",
+      "link": "https://www.qbasically.com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51089265\">Comments</a>"
     },
     {
-      "id": "09821482d1c7be4d",
+      "id": "956fec7a26a52de6",
       "source": "Hacker News Official",
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51075346\">Comments</a>"
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51086720\">Comments</a>"
     },
     {
-      "id": "2d736305e738169c",
+      "id": "05df993cd63c51d2",
       "source": "Hacker News Official",
-      "title": "Predictive store forwarding on Zen 3",
-      "link": "https://hexrat.cc/pages/blog/2026_12_23",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51024725\">Comments</a>"
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51080048\">Comments</a>"
     },
     {
-      "id": "378de2b5c4d200e1",
+      "id": "6b62001479d20f91",
       "source": "Hacker News Official",
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "link": "https://github.com/LewisOrton/tailremote",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51036693\">Comments</a>"
+      "title": "U.S. has launched military strike on Cuba",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51084326\">Comments</a>"
     },
     {
-      "id": "a53815b6a6dbfae2",
-      "source": "Cointelegraph",
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png\" alt=\"The $10B question: Where is crypto safe after 2026?\" class=\"type:primaryImage\"></p><p>A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both a"
+      "id": "b580a9f98d168fc6",
+      "source": "Hacker News Official",
+      "title": "NetHack 5.0.1",
+      "link": "https://www.nethack.org/common/index.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51084462\">Comments</a>"
+    },
+    {
+      "id": "cc95ff06eb05a098",
+      "source": "Hacker News Official",
+      "title": "Joining Thinking Machines",
+      "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51084032\">Comments</a>"
     }
   ]
 }
