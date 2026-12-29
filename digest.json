@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29 15:37 UTC",
-  "count": 33,
-  "html": "<b>Пишем один «exe», который работает почти на всех ARM‑устройствах</b> – <a href=\"https://habr.com/ru/companies/timeweb/articles/1124344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124344\">источник</a>. Статья раскрывает хак, позволяющий собрать один бинарный файл, совместимый с широким спектром ARM‑платформ.  \n\n<b>PocketNT: Run Windows on ARM64 programs natively on Android</b> – <a href=\"https://github.com/everettjf/PocketNT\">источник</a>. Открытый проект, реализующий нативный запуск Windows‑приложений ARM64 на Android‑устройствах без эмуляции.  \n\n<b>ReBIOS: Get legacy BIOS back on UEFI‑only systems</b> – <a href=\"https://github.com/ReBIOS-Project/ReBIOS\">источник</a>. Инструмент, позволяющий восстановить традиционный BIOS на современных платформах, где доступен только UEFI, что упрощает работу с низкоуровневым программным обеспечением.  \n\n<b>Google says attacker copied Gemini 4 Hydrogen and Carbon code</b> – <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">источник</a>. Google раскрывает инцидент, когда злоумышленник скопировал часть кода моделей Gemini 4, подчёркивая важность защиты интеллектуальной собственности в AI‑проектах.  \n\n<b>Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co‑CEO</b> – <a href=\"https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\">источник</a>. Интервью с со‑гендиректором Kraken о том, как стабильные монеты влияют на стратегии крупных финансовых институтов и открывают новые возможности для крипто‑инженеров.",
+  "updated_at": "2026-12-29 22:34 UTC",
+  "count": 26,
+  "html": "<b><a href=\"https://wakefield.co/research/glibc-local-privilege-escalation\">A 26‑year‑old glibc bug that gives you root without a password</a></b> – критическая уязвимость в библиотеке glibc, позволяющая локальному пользователю получить привилегии root без пароля, что требует немедленного патча в системных образах.  \n\n<b><a href=\"https://www.openwall.com/lists/oss-security/2026/12/29/9\">ConfusedTCP: Linux remote kernel memory corruption on default configuration</a></b> – исследование показывает, как некорректно обработанные TCP‑пакеты могут привести к удалённому переполнению памяти ядра Linux даже при стандартных настройках, важное для hardening серверов.  \n\n<b><a href=\"https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns\">Ethereum to pause attester slashing amid AI security concerns</a></b> – после обнаружения потенциальных атак, использующих ИИ, сообщество Ethereum отложило механизм «attester slashing», что влияет на планирование валидаторов и разработку клиентского ПО.  \n\n<b><a href=\"https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks\">Solana lender Save to shut down after exploit, citing AI security risks</a></b> – платформа Save закрылась после эксплойта, позволившего украсть средства; в постмортеме подчёркнуты новые угрозы, связанные с генеративным ИИ в смарт‑контрактах.  \n\n<b><a href=\"https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments\">Polygon’s $1 T stablecoin year follows shift toward payments</a></b> – Polygon достиг объёма транзакций в 2,4 млрд за 2026 год, активно развивая инфраструктуру для массовых платежей и интеграцию stablecoin‑протоколов, что важно для разработчиков DeFi‑приложений.",
   "items": [
     {
       "id": "18178198455fb52a",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "e2bd9e1ef10fa673",
+      "id": "8c186eb719112569",
       "source": "Habr Лучшее за сутки",
-      "title": "Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей",
-      "link": "https://habr.com/ru/articles/1125872/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125872",
-      "desc": "<img src=\"https://habrastorage.org/extt/c3/ea/d6/c3ead6c912cdd09e5daa9f56228ffc5e.png\" /><p>Вместо вступления</p><p>Куплено на Авито:</p><p>Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб.</p><p>P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб.</p><p>Итого: 6 368 руб.</p><p>На Хабре постоянно выходят статьи про локальные нейросети. Почти всегда там рассказывают про барское жел"
+      "title": "Сколько я заработал в RuStore за год",
+      "link": "https://habr.com/ru/articles/1125544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125544",
+      "desc": "<img src=\"https://habrastorage.org/extt/f9/5b/18/f95b18c8dc9d9fee3c78d280a01deb0e.jpg\" /><p>Полгода назад я опубликовал статью «Сколько я заработал в&nbsp;RuStore за 6&nbsp;месяцев», где похвастался ошеломительным заработком в 10 131&nbsp;рубль за 6&nbsp;месяцев работы. Казалось, после таких «успехов» я должен был бросить идею с&nbsp;заработком на&nbsp;мобильных приложениях. Но&nbsp;я не&nbsp;брос"
     },
     {
-      "id": "b67e22ddc44b365f",
-      "source": "Habr Лучшее за сутки",
-      "title": "Пишем один «exe», который работает почти на всех ARM‑устройствах",
-      "link": "https://habr.com/ru/companies/timeweb/articles/1124344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124344",
-      "desc": "<img src=\"https://habrastorage.org/extt/b5/04/21/b50421c00263b860fa0ca0fc6a10a4bb.jpg\" /><p><strong>Нет, это не&nbsp;шутка и&nbsp;не&nbsp;кликбейт</strong>. Такое действительно возможно благодаря преемственности архитектуры ARM&nbsp;— пусть и&nbsp;через небольшой&nbsp;хак.</p><p>Недавно я&nbsp;рассказывал вам о&nbsp;том, как&nbsp;хакнул старый кнопочник от&nbsp;Samsung и&nbsp;превратил его в&nbsp;"
-    },
-    {
-      "id": "9edbedc475409a35",
-      "source": "Habr Лучшее за сутки",
-      "title": "Хабр — Итоги 2026",
-      "link": "https://habr.com/ru/companies/habr/articles/1124360/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124360",
-      "desc": "<img src=\"https://habrastorage.org/extt/2e/a0/59/2ea0594de910bd58230dfe40df1bcd6b.jpg\" /><p>Ещё не сингулярность, но уже дышит в спину: дата-центры растут как грибы после дождя, ИИ-агенты уже не «в экспериментах», а прямо на проде, нейрослоп заполнил ленты всех сервисов, кто-то вместо решения задач тысячелетия в очередной раз ушёл в сварщики или в фермеры; гонки моделей, неконтролируемые взломы, р"
-    },
-    {
-      "id": "75452d9bbb88a938",
-      "source": "Habr Лучшее за сутки",
-      "title": "Новогодний Брус",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1123886/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123886",
-      "desc": "<img src=\"https://habrastorage.org/extt/d3/c0/25/d3c0254167f50288c2e22bb3341af6ca.jpg\" /><p>Вот так, не успеешь глазом моргнуть, а на дворе опять декабрь, на носу Новый год, и незаметно наступило время для создания очередного небольшого новогоднего проекта. В прошлые годы по большей части это были программки-поздравлялки на ретро-компьютерах и игровых консолях. Решение проверенное, надёжное. Главн"
+      "id": "124e652b244193b5",
+      "source": "Hacker News Official",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51109070\">Comments</a>"
     },
     {
       "id": "06faff96d109c16e",
       "source": "Hacker News Official",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title": "Unauthorized exfiltration from a testing environment",
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "desc": "<a href=\"https://news.ycombinator.com/item?id=51104011\">Comments</a>"
     },
     {
-      "id": "8b9d52501178ccbe",
+      "id": "5f58fa730940db2c",
       "source": "Hacker News Official",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51102198\">Comments</a>"
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51109767\">Comments</a>"
     },
     {
-      "id": "424bd4d980979d4c",
+      "id": "b632104c08e37fb8",
       "source": "Hacker News Official",
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51103319\">Comments</a>"
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51106419\">Comments</a>"
     },
     {
-      "id": "014fff1eb78e78fd",
+      "id": "93be99a61526971a",
       "source": "Hacker News Official",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "link": "https://kantiai.com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51104266\">Comments</a>"
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51109304\">Comments</a>"
     },
     {
-      "id": "a767b0ce606a2e2f",
+      "id": "baca2b7d9f90a958",
       "source": "Hacker News Official",
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51063549\">Comments</a>"
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51106581\">Comments</a>"
     },
     {
-      "id": "7afdab6925373a38",
+      "id": "64097935d1203ba4",
       "source": "Hacker News Official",
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51101836\">Comments</a>"
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51108394\">Comments</a>"
     },
     {
-      "id": "e348331de84c7c66",
+      "id": "4d446709ec089601",
       "source": "Hacker News Official",
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51097445\">Comments</a>"
+      "title": "EWM – Emacs Wayland Manager",
+      "link": "https://codeberg.org/ezemtsov/ewm",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51099258\">Comments</a>"
     },
     {
-      "id": "96e2a92300be6b9e",
+      "id": "123a25d231950b96",
       "source": "Hacker News Official",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51104148\">Comments</a>"
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "link": "https://github.com/simeronAI/marlin",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51105330\">Comments</a>"
     },
     {
-      "id": "92df4471a4f9598b",
+      "id": "40ca5041fcdd22ae",
       "source": "Hacker News Official",
-      "title": "OpenRouter for Uncensored Models",
-      "link": "https://openuncensored.com",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51097527\">Comments</a>"
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51106023\">Comments</a>"
     },
     {
-      "id": "5f7be6b405c87c77",
+      "id": "e37a7ef576f08852",
       "source": "Hacker News Official",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51101985\">Comments</a>"
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51104263\">Comments</a>"
+    },
+    {
+      "id": "2ca769a3e3086593",
+      "source": "Hacker News Official",
+      "title": "I have been working on P vs. NP for 35 years",
+      "link": "https://twitter.com/LH/status/2137695738570449094",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51101111\">Comments</a>"
+    },
+    {
+      "id": "03065ba63c12c470",
+      "source": "Hacker News Official",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51102377\">Comments</a>"
     }
   ]
 }
