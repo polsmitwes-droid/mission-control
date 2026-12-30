@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30 14:52 UTC",
-  "count": 27,
-  "html": "<b><a href=\"https://wakefield.co/research/glibc-local-privilege-escalation\">26‑летний баг в glibc, дающий root без пароля</a></b> – критическая уязвимость локального повышения привилегий, позволяющая атакующим получить root‑доступ на любой системе с уязвимой версией библиотеки.<br>\n<b><a href=\"https://arxiv.org/abs/2612.42643\">Быстрый, формально верифицированный и надёжный Wasm‑компилятор</a></b> – исследование представляет новый компилятор WebAssembly, построенный с использованием формальных методов доказательства корректности и оптимизированный для высокой скорости.<br>\n<b><a href=\"https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks\">Со‑основатель Zcash планирует сделать приватные доказательства квантово‑устойчивыми за недели</a></b> – анонс проекта Hinoki, который заменит текущие zk‑SNARK‑протоколы Zcash на постквантовые доказательства, повышая долгосрочную безопасность сети.<br>\n<b><a href=\"https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit\">Bittensor приостановил производство блоков из‑за подозрения на крипто‑эксплойт</a></b> – в сети обнаружена утечка около $39 млн TAO, что привело к экстренной остановке блокчейна и расследованию потенциального векторa атаки.<br>\n<b><a href=\"https://news.ycombinator.com/item?id=51109070\">A 26‑year‑old glibc bug that gives you root without a password</a></b> – подробный разбор уязвимости, её эксплойт‑цепочка и рекомендации по миграции на безопасные версии библиотеки.",
+  "updated_at": "2026-12-30 22:39 UTC",
+  "count": 24,
+  "html": "<b>Как работают LLM: интуитивное и визуальное руководство</b> – <a href=\"https://www.jonathanlhuang.com/llms/\">источник</a>. Пошаговое объяснение архитектуры и принципов работы больших языковых моделей с визуальными примерами.  \n\n<b>Cryptography’s Main‑Character‑Syndrome Problem</b> – <a href=\"https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\">источник</a>. Анализ того, как в криптографии часто сосредотачиваются на одной «главной» уязвимости, игнорируя системные риски.  \n\n<b>Ethereum‑foundation researcher claims AI advance that could weaken crypto wallet security</b> – <a href=\"https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography\">источник</a>. Сообщается о потенциальном методе ускоренного взлома эллиптических кривых с помощью ИИ, что может поставить под угрозу безопасность кошельков.  \n\n<b>Down the USB‑C rabbit hole</b> – <a href=\"https://chuck.is/usb-c/\">источник</a>. Глубокий разбор спецификаций, подводных камней и практических рекомендаций по использованию USB‑C в аппаратных проектах.  \n\n<b>Ladybird is now available for Windows</b> – <a href=\"https://ladybird.org/posts/windows-alpha/\">источник</a>. Порт популярного браузера с открытым исходным кодом на Windows, полезный для разработчиков, желающих интегрировать современный движок в кроссплатформенные приложения.",
   "items": [
     {
       "id": "18178198455fb52a",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "3dd9cc9590681b79",
+      "id": "a9478737129b2ae1",
       "source": "Habr Лучшее за сутки",
-      "title": "Вероятно, я доживу до 50-х, и это меня пугает больше, чем апокалипсис…",
-      "link": "https://habr.com/ru/articles/1126346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126346",
-      "desc": "<img src=\"https://habrastorage.org/extt/d5/26/8e/d5268ee3ade2c509a182d063fdfea225.png\" /><p>…потому что он уже наступил.</p><p>На носу конец 20-х годов XXI века. Мне 33 года.</p><p>Кем я вижу себя через десять лет? Думаю, сегодня за такой вопрос можно бить в морду. Правда, этот вопрос все чаще я задаю себе сам.</p><p>Думая о 2050-х годах, среди прочего на ум приходят летающие машины, а куда мы, со"
+      "title": "Из невошедшего в «Made at Intel»",
+      "link": "https://habr.com/ru/articles/1126692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126692",
+      "desc": "<img src=\"https://habrastorage.org/extt/9d/a0/a8/9da0a8bef41bf0d2993dbb2c5165874a.jpg\" /><p>С момента выхода книги&nbsp;<a href=\"https://habr.com/ru/companies/neimark/articles/790812/\" rel=\"noopener nofollow\">Made at Intel</a>&nbsp;минуло уже почти три года. Тираж в 2 000 экземпляров практически разошёлся, хотя&nbsp;<a href=\"https://rudapub.ru/shop/product/made-at-intel\" rel=\"noopener nofollow\">ко"
     },
     {
-      "id": "b56ff3b636e32c4d",
+      "id": "14b6e0c5af3e65e4",
       "source": "Hacker News Official",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "link": "https://news.ycombinator.com/item?id=51090202",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51090202\">Comments</a>"
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51120999\">Comments</a>"
+    },
+    {
+      "id": "28164b2aad8fdf2c",
+      "source": "Hacker News Official",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51120884\">Comments</a>"
+    },
+    {
+      "id": "6bd636d2e3b0aa32",
+      "source": "Hacker News Official",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51125003\">Comments</a>"
+    },
+    {
+      "id": "5caebb96f7eb1f69",
+      "source": "Hacker News Official",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51123718\">Comments</a>"
+    },
+    {
+      "id": "dad85e551b979693",
+      "source": "Hacker News Official",
+      "title": "Down the USB-C rabbit hole",
+      "link": "https://chuck.is/usb-c/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51121362\">Comments</a>"
+    },
+    {
+      "id": "0c33e5b94be3f50e",
+      "source": "Hacker News Official",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51120843\">Comments</a>"
+    },
+    {
+      "id": "80d297eeeea26eae",
+      "source": "Hacker News Official",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "link": "https://massr.net/maths/two-synthetic-rh/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51123175\">Comments</a>"
+    },
+    {
+      "id": "2215a6659f921c20",
+      "source": "Hacker News Official",
+      "title": "My Dinner with Rasputin (1924)",
+      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51122861\">Comments</a>"
+    },
+    {
+      "id": "22deb240acba595a",
+      "source": "Hacker News Official",
+      "title": "Terminal Graphics Kit",
+      "link": "https://www.tgk.dev/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51123381\">Comments</a>"
+    },
+    {
+      "id": "57a598dafedce850",
+      "source": "Hacker News Official",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51125212\">Comments</a>"
+    },
+    {
+      "id": "5fd1cdea31e45f4c",
+      "source": "Hacker News Official",
+      "title": "Why Copenhagen is the coolest place to knit",
+      "link": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51102497\">Comments</a>"
     },
     {
       "id": "16a96d1370c9cc20",
       "source": "Hacker News Official",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "title": "A list of websites that are closed for the holidays",
       "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "desc": "<a href=\"https://news.ycombinator.com/item?id=51117176\">Comments</a>"
     },
     {
-      "id": "124e652b244193b5",
+      "id": "b374323a084a770c",
       "source": "Hacker News Official",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51109070\">Comments</a>"
-    },
-    {
-      "id": "542cfd84c15b0480",
-      "source": "Hacker News Official",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51118740\">Comments</a>"
-    },
-    {
-      "id": "fc261f44ef4278fd",
-      "source": "Hacker News Official",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51077779\">Comments</a>"
-    },
-    {
-      "id": "28f059de92a49474",
-      "source": "Hacker News Official",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51115843\">Comments</a>"
-    },
-    {
-      "id": "102a4389d96c081f",
-      "source": "Hacker News Official",
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51115249\">Comments</a>"
-    },
-    {
-      "id": "072678a098938342",
-      "source": "Hacker News Official",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51119282\">Comments</a>"
-    },
-    {
-      "id": "c8c4d7fcfaf9b36e",
-      "source": "Hacker News Official",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51114459\">Comments</a>"
-    },
-    {
-      "id": "f48955f9525dc8eb",
-      "source": "Hacker News Official",
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "link": "https://danluu.com/nothing-works/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51102019\">Comments</a>"
-    },
-    {
-      "id": "f58461bea72bd68c",
-      "source": "Hacker News Official",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51111927\">Comments</a>"
-    },
-    {
-      "id": "b345ae8afff4c4ef",
-      "source": "Hacker News Official",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51076195\">Comments</a>"
-    },
-    {
-      "id": "552c0ae5b98dca62",
-      "source": "Hacker News Official",
-      "title": "The next wave of software innovation will come from removing layers",
-      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51105149\">Comments</a>"
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51122864\">Comments</a>"
     }
   ]
 }
