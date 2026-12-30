@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29 22:34 UTC",
-  "count": 26,
-  "html": "<b><a href=\"https://wakefield.co/research/glibc-local-privilege-escalation\">A 26‑year‑old glibc bug that gives you root without a password</a></b> – критическая уязвимость в библиотеке glibc, позволяющая локальному пользователю получить привилегии root без пароля, что требует немедленного патча в системных образах.  \n\n<b><a href=\"https://www.openwall.com/lists/oss-security/2026/12/29/9\">ConfusedTCP: Linux remote kernel memory corruption on default configuration</a></b> – исследование показывает, как некорректно обработанные TCP‑пакеты могут привести к удалённому переполнению памяти ядра Linux даже при стандартных настройках, важное для hardening серверов.  \n\n<b><a href=\"https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns\">Ethereum to pause attester slashing amid AI security concerns</a></b> – после обнаружения потенциальных атак, использующих ИИ, сообщество Ethereum отложило механизм «attester slashing», что влияет на планирование валидаторов и разработку клиентского ПО.  \n\n<b><a href=\"https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks\">Solana lender Save to shut down after exploit, citing AI security risks</a></b> – платформа Save закрылась после эксплойта, позволившего украсть средства; в постмортеме подчёркнуты новые угрозы, связанные с генеративным ИИ в смарт‑контрактах.  \n\n<b><a href=\"https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments\">Polygon’s $1 T stablecoin year follows shift toward payments</a></b> – Polygon достиг объёма транзакций в 2,4 млрд за 2026 год, активно развивая инфраструктуру для массовых платежей и интеграцию stablecoin‑протоколов, что важно для разработчиков DeFi‑приложений.",
+  "updated_at": "2026-12-30 14:52 UTC",
+  "count": 27,
+  "html": "<b><a href=\"https://wakefield.co/research/glibc-local-privilege-escalation\">26‑летний баг в glibc, дающий root без пароля</a></b> – критическая уязвимость локального повышения привилегий, позволяющая атакующим получить root‑доступ на любой системе с уязвимой версией библиотеки.<br>\n<b><a href=\"https://arxiv.org/abs/2612.42643\">Быстрый, формально верифицированный и надёжный Wasm‑компилятор</a></b> – исследование представляет новый компилятор WebAssembly, построенный с использованием формальных методов доказательства корректности и оптимизированный для высокой скорости.<br>\n<b><a href=\"https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks\">Со‑основатель Zcash планирует сделать приватные доказательства квантово‑устойчивыми за недели</a></b> – анонс проекта Hinoki, который заменит текущие zk‑SNARK‑протоколы Zcash на постквантовые доказательства, повышая долгосрочную безопасность сети.<br>\n<b><a href=\"https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit\">Bittensor приостановил производство блоков из‑за подозрения на крипто‑эксплойт</a></b> – в сети обнаружена утечка около $39 млн TAO, что привело к экстренной остановке блокчейна и расследованию потенциального векторa атаки.<br>\n<b><a href=\"https://news.ycombinator.com/item?id=51109070\">A 26‑year‑old glibc bug that gives you root without a password</a></b> – подробный разбор уязвимости, её эксплойт‑цепочка и рекомендации по миграции на безопасные версии библиотеки.",
   "items": [
     {
       "id": "18178198455fb52a",
@@ -11,11 +11,25 @@
       "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "8c186eb719112569",
+      "id": "3dd9cc9590681b79",
       "source": "Habr Лучшее за сутки",
-      "title": "Сколько я заработал в RuStore за год",
-      "link": "https://habr.com/ru/articles/1125544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125544",
-      "desc": "<img src=\"https://habrastorage.org/extt/f9/5b/18/f95b18c8dc9d9fee3c78d280a01deb0e.jpg\" /><p>Полгода назад я опубликовал статью «Сколько я заработал в&nbsp;RuStore за 6&nbsp;месяцев», где похвастался ошеломительным заработком в 10 131&nbsp;рубль за 6&nbsp;месяцев работы. Казалось, после таких «успехов» я должен был бросить идею с&nbsp;заработком на&nbsp;мобильных приложениях. Но&nbsp;я не&nbsp;брос"
+      "title": "Вероятно, я доживу до 50-х, и это меня пугает больше, чем апокалипсис…",
+      "link": "https://habr.com/ru/articles/1126346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126346",
+      "desc": "<img src=\"https://habrastorage.org/extt/d5/26/8e/d5268ee3ade2c509a182d063fdfea225.png\" /><p>…потому что он уже наступил.</p><p>На носу конец 20-х годов XXI века. Мне 33 года.</p><p>Кем я вижу себя через десять лет? Думаю, сегодня за такой вопрос можно бить в морду. Правда, этот вопрос все чаще я задаю себе сам.</p><p>Думая о 2050-х годах, среди прочего на ум приходят летающие машины, а куда мы, со"
+    },
+    {
+      "id": "b56ff3b636e32c4d",
+      "source": "Hacker News Official",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "link": "https://news.ycombinator.com/item?id=51090202",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51090202\">Comments</a>"
+    },
+    {
+      "id": "16a96d1370c9cc20",
+      "source": "Hacker News Official",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51117176\">Comments</a>"
     },
     {
       "id": "124e652b244193b5",
@@ -25,88 +39,74 @@
       "desc": "<a href=\"https://news.ycombinator.com/item?id=51109070\">Comments</a>"
     },
     {
-      "id": "06faff96d109c16e",
+      "id": "542cfd84c15b0480",
       "source": "Hacker News Official",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51104011\">Comments</a>"
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51118740\">Comments</a>"
     },
     {
-      "id": "5f58fa730940db2c",
+      "id": "fc261f44ef4278fd",
       "source": "Hacker News Official",
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51109767\">Comments</a>"
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51077779\">Comments</a>"
     },
     {
-      "id": "b632104c08e37fb8",
+      "id": "28f059de92a49474",
       "source": "Hacker News Official",
-      "title": "Europe's Electricity, Live",
-      "link": "https://380kv.eu/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51106419\">Comments</a>"
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51115843\">Comments</a>"
     },
     {
-      "id": "93be99a61526971a",
+      "id": "102a4389d96c081f",
       "source": "Hacker News Official",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51109304\">Comments</a>"
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51115249\">Comments</a>"
     },
     {
-      "id": "baca2b7d9f90a958",
+      "id": "072678a098938342",
       "source": "Hacker News Official",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51106581\">Comments</a>"
+      "title": "Debunking the cats vs. snakes response time myth",
+      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51119282\">Comments</a>"
     },
     {
-      "id": "64097935d1203ba4",
+      "id": "c8c4d7fcfaf9b36e",
       "source": "Hacker News Official",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51108394\">Comments</a>"
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51114459\">Comments</a>"
     },
     {
-      "id": "4d446709ec089601",
+      "id": "f48955f9525dc8eb",
       "source": "Hacker News Official",
-      "title": "EWM – Emacs Wayland Manager",
-      "link": "https://codeberg.org/ezemtsov/ewm",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51099258\">Comments</a>"
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "link": "https://danluu.com/nothing-works/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51102019\">Comments</a>"
     },
     {
-      "id": "123a25d231950b96",
+      "id": "f58461bea72bd68c",
       "source": "Hacker News Official",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "link": "https://github.com/simeronAI/marlin",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51105330\">Comments</a>"
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51111927\">Comments</a>"
     },
     {
-      "id": "40ca5041fcdd22ae",
+      "id": "b345ae8afff4c4ef",
       "source": "Hacker News Official",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51106023\">Comments</a>"
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51076195\">Comments</a>"
     },
     {
-      "id": "e37a7ef576f08852",
+      "id": "552c0ae5b98dca62",
       "source": "Hacker News Official",
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51104263\">Comments</a>"
-    },
-    {
-      "id": "2ca769a3e3086593",
-      "source": "Hacker News Official",
-      "title": "I have been working on P vs. NP for 35 years",
-      "link": "https://twitter.com/LH/status/2137695738570449094",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51101111\">Comments</a>"
-    },
-    {
-      "id": "03065ba63c12c470",
-      "source": "Hacker News Official",
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51102377\">Comments</a>"
+      "title": "The next wave of software innovation will come from removing layers",
+      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51105149\">Comments</a>"
     }
   ]
 }
