@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31 15:03 UTC",
-  "count": 26,
-  "html": "<b>NoDPI: мы снова на шаг впереди, а также другие итоги 2026 года</b> – <a href=\"https://habr.com/ru/articles/1127134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127134\">источник</a> – обзор новых возможностей обхода DPI и практических примеров их применения.  \n\n<b>Performance Prompts</b> – <a href=\"https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\">источник</a> – методика создания запросов, ускоряющих диагностику и оптимизацию производительности систем.  \n\n<b>Cryptographic Algorithm Transitions</b> – <a href=\"https://csrc.nist.gov/projects/crypto-transitions\">источник</a> – план NIST по миграции от устаревших криптографических схем к постквантовым алгоритмам.  \n\n<b>NSA names cryptographic algorithms at risk from AI advances</b> – <a href=\"https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances\">источник</a> – список алгоритмов, которые, по мнению агентства, могут стать уязвимыми из‑за развития искусственного интеллекта.  \n\n<b>Bitcoin dev stands by Waystone compromise despite NSA warning</b> – <a href=\"https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning\">источник</a> – обсуждение спорного компромисса в протоколе Waystone и рекомендаций по безопасному использованию новых Bitcoin‑кошельков.",
+  "updated_at": "2026-12-31 22:28 UTC",
+  "count": 18,
+  "html": "<b>River-1-Base: 2.66 T‑parameter open‑weight model</b> – <a href=\"https://river.ai/river-1-base\">источник</a>. Новый открытый LLM с 2,66 трлн параметров, доступный для дообучения и интеграции в собственные сервисы.  \n\n<b>Anchorsort: Simple Stable In‑Place O(n log n) Sorting</b> – <a href=\"https://orlp.net/blog/anchorsort/\">источник</a>. Описание простого, стабильного и полностью in‑place алгоритма сортировки, который может заменить quicksort в системных библиотеках.  \n\n<b>Niri 26.12 Released</b> – <a href=\"https://lwn.net/Articles/1117144/\">источник</a>. Обновление композитного менеджера для Wayland с улучшенной поддержкой HiDPI и новым API для кастомных анимаций, полезное для разработки UI‑приложений.  \n\n<b>Ethereum researcher urges privacy‑protocol withdrawals, warns $500 M at risk</b> – <a href=\"https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk\">источник</a>. Джастин Дрейк предупреждает, что протоколы, использующие кривую BN254, могут быть взломаны, что ставит под угрозу полумиллиард долларов средств.  \n\n<b>Bitcoin ETFs draw $53 M in inflows on penultimate trading day of 2026</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026\">источник</a>. Институциональные потоки в спотовые Bitcoin‑ETF показывают рост интереса к регулятивным продуктам, важный сигнал для разработки инфраструктуры и стратегий управления активами.",
   "items": [
     {
       "id": "18178198455fb52a",
@@ -11,102 +11,102 @@
       "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
     },
     {
-      "id": "6de4b386f28cee95",
+      "id": "2ed2e8d49cc30909",
       "source": "Habr Лучшее за сутки",
-      "title": "Легендарная «КРЕНка»",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1106002/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1106002",
-      "desc": "<img src=\"https://habrastorage.org/extt/38/b7/92/38b79292ba2f9b5bb6f0e52969422661.jpg\" /><p>Качество и надёжность любой электронной аппаратуры в значительной степени зависит от качества и надёжности источника питания. Появление на рынке интегральных стабилизаторов серии 78ХХ известных в позднем СССР как «КРЕНки» было обусловлено всеобщей потребностью в недорогих, но качественных микросхемах для ис"
+      "title": "30 фактов об ИИ в уходящем 2026-м, с которыми нам придётся жить",
+      "link": "https://habr.com/ru/companies/ods/articles/1127084/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127084",
+      "desc": "<img src=\"https://habrastorage.org/extt/da/0f/94/da0f9453746382bccf743706029af3d6.jpg\" /><p>Привет, Хабр! Давно с вами не виделись, и к концу года хотелось написать какой-то пост то ли с итогами, то ли с предсказаниями, то ли вообще про всё и сразу. Каждая новость про ИИ порождало кучу обсуждений и горячих споров. Я читал множество комментариев, и часто подмечал столкновение точек зрения ИИ-скепти"
     },
     {
-      "id": "da857f1357804ded",
-      "source": "Habr Лучшее за сутки",
-      "title": "NoDPI: мы снова на шаг впереди, а также другие итоги 2026 года",
-      "link": "https://habr.com/ru/articles/1127134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127134",
-      "desc": "<img src=\"https://habrastorage.org/extt/e2/94/99/e2949998a90417d9f39864e69fbadcb2.png\" /><p><em>Салют, Хабр!</em></p><p>Почему-то так сложилось, что все мои хоть сколько-то успешные статьи на Хабре крутятся вокруг блокировок и всего, что с ними связано. Уже два года подряд под Новый год я публикую статьи, посвящённые <a href=\"https://github.com/GVCoder09/NoDPI/\" rel=\"noopener nofollow\">NoDPI</a>. "
-    },
-    {
-      "id": "d6da1f75ced86206",
+      "id": "37ed4be5160f9311",
       "source": "Hacker News Official",
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51130170\">Comments</a>"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51136885\">Comments</a>"
     },
     {
-      "id": "a338f630c8daea14",
+      "id": "a9bb8718d103af4c",
       "source": "Hacker News Official",
-      "title": "Performance Prompts",
-      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51131787\">Comments</a>"
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51138528\">Comments</a>"
     },
     {
-      "id": "a7c2b48e80ac757d",
+      "id": "d59d8da9730c0806",
       "source": "Hacker News Official",
-      "title": "Tell HN: Happy New Year",
-      "link": "https://news.ycombinator.com/item?id=51130763",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51130763\">Comments</a>"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51133672\">Comments</a>"
     },
     {
-      "id": "7e5dfe3a1d2d9eec",
+      "id": "6503424f519c35ec",
       "source": "Hacker News Official",
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51119503\">Comments</a>"
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51139415\">Comments</a>"
     },
     {
-      "id": "b6e0c183e584e818",
+      "id": "6372b3fcb47f8bb0",
       "source": "Hacker News Official",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "link": "https://ghuntley.com/quine/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51132740\">Comments</a>"
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51138194\">Comments</a>"
     },
     {
-      "id": "527fc1b089728360",
+      "id": "61c0c50aa96cca9d",
       "source": "Hacker News Official",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51132881\">Comments</a>"
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51138850\">Comments</a>"
     },
     {
-      "id": "08818c508a99bff2",
+      "id": "72710705ecad55af",
       "source": "Hacker News Official",
-      "title": "Maybe We're All a Bit Liable?",
-      "link": "https://leejo.github.io/2026/12/31/liability/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51132243\">Comments</a>"
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51135159\">Comments</a>"
     },
     {
-      "id": "371d4dbb0460d513",
+      "id": "2943f354250201cf",
       "source": "Hacker News Official",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51129807\">Comments</a>"
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51137522\">Comments</a>"
     },
     {
-      "id": "b3c26f3e27925974",
+      "id": "28c642d6e4e645bc",
       "source": "Hacker News Official",
-      "title": "4chan has now banned real pornography site-wide",
-      "link": "https://news.ycombinator.com/item?id=51131916",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51131916\">Comments</a>"
+      "title": "Niri 26.12 Released",
+      "link": "https://lwn.net/Articles/1117144/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51133629\">Comments</a>"
     },
     {
-      "id": "3f5565af2f0afc73",
+      "id": "de8a8d3e0fca55a5",
       "source": "Hacker News Official",
-      "title": "Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51125724\">Comments</a>"
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "link": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51088569\">Comments</a>"
     },
     {
-      "id": "14b6e0c5af3e65e4",
+      "id": "b0ac4f6226aab74d",
       "source": "Hacker News Official",
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51120999\">Comments</a>"
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51103500\">Comments</a>"
     },
     {
-      "id": "ba394071d5db7f27",
-      "source": "Hacker News Official",
-      "title": "ARTEX attacks and how to stop them",
-      "link": "https://stopartex.com/ttps",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51130541\">Comments</a>"
+      "id": "4639b5ead6e2e7cd",
+      "source": "Cointelegraph",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png\" alt=\"Crypto’s New Year’s resolutions: What industry leaders want to see in 2027\" class=\"type:primaryImage\"></p><p>From making stablecoins part of everyday life to preparing blockchains for quantum"
+    },
+    {
+      "id": "8f32010c6cc6707f",
+      "source": "Cointelegraph",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp\" alt=\"Bitcoin battles for $50K as US stocks fall in last 2026 trading session\" class=\"type:primaryImage\"></p><p>Bitcoin sought to close the yearly can"
     }
   ]
 }
