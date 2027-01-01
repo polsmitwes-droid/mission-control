@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31 22:28 UTC",
-  "count": 18,
-  "html": "<b>River-1-Base: 2.66 T‑parameter open‑weight model</b> – <a href=\"https://river.ai/river-1-base\">источник</a>. Новый открытый LLM с 2,66 трлн параметров, доступный для дообучения и интеграции в собственные сервисы.  \n\n<b>Anchorsort: Simple Stable In‑Place O(n log n) Sorting</b> – <a href=\"https://orlp.net/blog/anchorsort/\">источник</a>. Описание простого, стабильного и полностью in‑place алгоритма сортировки, который может заменить quicksort в системных библиотеках.  \n\n<b>Niri 26.12 Released</b> – <a href=\"https://lwn.net/Articles/1117144/\">источник</a>. Обновление композитного менеджера для Wayland с улучшенной поддержкой HiDPI и новым API для кастомных анимаций, полезное для разработки UI‑приложений.  \n\n<b>Ethereum researcher urges privacy‑protocol withdrawals, warns $500 M at risk</b> – <a href=\"https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk\">источник</a>. Джастин Дрейк предупреждает, что протоколы, использующие кривую BN254, могут быть взломаны, что ставит под угрозу полумиллиард долларов средств.  \n\n<b>Bitcoin ETFs draw $53 M in inflows on penultimate trading day of 2026</b> – <a href=\"https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026\">источник</a>. Институциональные потоки в спотовые Bitcoin‑ETF показывают рост интереса к регулятивным продуктам, важный сигнал для разработки инфраструктуры и стратегий управления активами.",
+  "updated_at": "2027-01-01 15:34 UTC",
+  "count": 23,
+  "html": "<b>localhost имеет автоматические поддомены</b> – <a href=\"https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\">источник</a>. Статья описывает, как настроить динамические поддомены для локального окружения, упрощая тестирование микросервисов.  \n\n<b>Codex Desktop отправляет сырые Git‑diffы в аналитику при отключённой аналитике</b> – <a href=\"https://github.com/openai/codex/issues/71902\">источник</a>. Обнаружено, что IDE Codex передаёт детали изменений кода в сторонние сервисы, даже если пользователь отключил сбор данных.  \n\n<b>River‑1‑Base: открытая модель с 2,66 трлн параметров</b> – <a href=\"https://river.ai/river-1-base\">источник</a>. Предоставлена полностью открытая весовая модель, пригодная для исследований и внедрения в продакшн‑системы.  \n\n<b>Relay приостановил сервисы из‑за подозрительной уязвимости стоимостью $11 млн</b> – <a href=\"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit\">источник</a>. Протокол Relay остановил работу после обнаружения эксплойта, потенциально затронувшего крупные суммы средств.  \n\n<b>Атакующий Bittensor: кошельки связаны с 19 инцидентами</b> – <a href=\"https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents\">источник</a>. Анализ показал, что один злоумышленник использовал уязвимости Bittensor в 19 случаях, перемещая средства через связанные кошельки.",
   "items": [
     {
-      "id": "18178198455fb52a",
+      "id": "e27b5bcad20f494b",
       "source": "Habr Лучшее за сутки",
-      "title": "2026 год — последний нормальный год в истории человечества",
-      "link": "https://habr.com/ru/articles/1124948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124948",
-      "desc": "<img src=\"https://habrastorage.org/extt/32/51/5a/32515a42d32249e02b1eea824e26c8ad.jpg\" /><p>На днях я прочитал пост чувака, который работает инженером в области машинного обучения в Meta*, приведу его целиком.&nbsp;</p> <a href=\"https://habr.com/ru/articles/1124948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1124948#habracut\">Читать далее</a>"
+      "title": "Тайна самого дешёвого кнопочника с Ozon: трехъядерный процессор за 500 рублей",
+      "link": "https://habr.com/ru/articles/1127260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127260",
+      "desc": "<img src=\"https://habrastorage.org/extt/51/cf/3d/51cf3d77bd683c42dbcbd50c9b02e7eb.jpg\" /><p>Недавно я решил купить самый дешёвый трехядерный телефон на Ozon всего за 500 рублей. С виду это обычный тапок, но за примитивным корпусом скрывалось настоящее чудо инженерной мысли. </p> <a href=\"https://habr.com/ru/articles/1127260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127260#habracut"
     },
     {
       "id": "2ed2e8d49cc30909",
@@ -18,6 +18,62 @@
       "desc": "<img src=\"https://habrastorage.org/extt/da/0f/94/da0f9453746382bccf743706029af3d6.jpg\" /><p>Привет, Хабр! Давно с вами не виделись, и к концу года хотелось написать какой-то пост то ли с итогами, то ли с предсказаниями, то ли вообще про всё и сразу. Каждая новость про ИИ порождало кучу обсуждений и горячих споров. Я читал множество комментариев, и часто подмечал столкновение точек зрения ИИ-скепти"
     },
     {
+      "id": "b114e60f478d747c",
+      "source": "Habr Лучшее за сутки",
+      "title": "Пиратство оказалось удобнее легального потребления. Опять",
+      "link": "https://habr.com/ru/articles/1125548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125548",
+      "desc": "<img src=\"https://habrastorage.org/extt/74/78/09/747809f6f9a3de86b5c2c01c8f37976e.jpeg\" /><p>В далеком-далеком детстве я пиратила игры, потому что у меня не было денег. Потом г-н Маяковский рассказал мне, что такое хорошо, а что такое плохо, и я скачала себе Steam. Начала покупать игры, с возрастом потихоньку переходила на опенсорс, потому что денег на Windows, в отличие от какой-нибудь Sims 4, мн"
+    },
+    {
+      "id": "228c3fd03993758a",
+      "source": "Hacker News Official",
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51146184\">Comments</a>"
+    },
+    {
+      "id": "845a16820c0914c7",
+      "source": "Hacker News Official",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51143884\">Comments</a>"
+    },
+    {
+      "id": "f278cc717215dd2f",
+      "source": "Hacker News Official",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51137492\">Comments</a>"
+    },
+    {
+      "id": "4d7a162c8dec8876",
+      "source": "Hacker News Official",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51145835\">Comments</a>"
+    },
+    {
+      "id": "eda988d4c5bbd759",
+      "source": "Hacker News Official",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51143406\">Comments</a>"
+    },
+    {
+      "id": "f6274a23970aacb4",
+      "source": "Hacker News Official",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51144190\">Comments</a>"
+    },
+    {
+      "id": "2736e4b1813edf60",
+      "source": "Hacker News Official",
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51146010\">Comments</a>"
+    },
+    {
       "id": "37ed4be5160f9311",
       "source": "Hacker News Official",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -25,88 +81,32 @@
       "desc": "<a href=\"https://news.ycombinator.com/item?id=51136885\">Comments</a>"
     },
     {
-      "id": "a9bb8718d103af4c",
+      "id": "352237b72561a0d1",
       "source": "Hacker News Official",
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51138528\">Comments</a>"
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51139671\">Comments</a>"
     },
     {
-      "id": "d59d8da9730c0806",
+      "id": "27309b4e658de7b6",
       "source": "Hacker News Official",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51133672\">Comments</a>"
+      "title": "Lisp Interpreter in SQL (2025)",
+      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51114742\">Comments</a>"
     },
     {
-      "id": "6503424f519c35ec",
+      "id": "d6cf8dad4c1aa00e",
       "source": "Hacker News Official",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51139415\">Comments</a>"
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51146258\">Comments</a>"
     },
     {
-      "id": "6372b3fcb47f8bb0",
+      "id": "5b127232d9d9f501",
       "source": "Hacker News Official",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51138194\">Comments</a>"
-    },
-    {
-      "id": "61c0c50aa96cca9d",
-      "source": "Hacker News Official",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51138850\">Comments</a>"
-    },
-    {
-      "id": "72710705ecad55af",
-      "source": "Hacker News Official",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51135159\">Comments</a>"
-    },
-    {
-      "id": "2943f354250201cf",
-      "source": "Hacker News Official",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51137522\">Comments</a>"
-    },
-    {
-      "id": "28c642d6e4e645bc",
-      "source": "Hacker News Official",
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51133629\">Comments</a>"
-    },
-    {
-      "id": "de8a8d3e0fca55a5",
-      "source": "Hacker News Official",
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "link": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51088569\">Comments</a>"
-    },
-    {
-      "id": "b0ac4f6226aab74d",
-      "source": "Hacker News Official",
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51103500\">Comments</a>"
-    },
-    {
-      "id": "4639b5ead6e2e7cd",
-      "source": "Cointelegraph",
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png\" alt=\"Crypto’s New Year’s resolutions: What industry leaders want to see in 2027\" class=\"type:primaryImage\"></p><p>From making stablecoins part of everyday life to preparing blockchains for quantum"
-    },
-    {
-      "id": "8f32010c6cc6707f",
-      "source": "Cointelegraph",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp\" alt=\"Bitcoin battles for $50K as US stocks fall in last 2026 trading session\" class=\"type:primaryImage\"></p><p>Bitcoin sought to close the yearly can"
+      "title": "Public Domain Day 2027 in Literature",
+      "link": "https://standardebooks.org/blog/public-domain-day-2027",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51147592\">Comments</a>"
     }
   ]
 }
