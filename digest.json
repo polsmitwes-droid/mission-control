@@ -1,14 +1,21 @@
 {
-  "updated_at": "2027-01-01 15:34 UTC",
+  "updated_at": "2027-01-01 22:32 UTC",
   "count": 23,
-  "html": "<b>localhost имеет автоматические поддомены</b> – <a href=\"https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\">источник</a>. Статья описывает, как настроить динамические поддомены для локального окружения, упрощая тестирование микросервисов.  \n\n<b>Codex Desktop отправляет сырые Git‑diffы в аналитику при отключённой аналитике</b> – <a href=\"https://github.com/openai/codex/issues/71902\">источник</a>. Обнаружено, что IDE Codex передаёт детали изменений кода в сторонние сервисы, даже если пользователь отключил сбор данных.  \n\n<b>River‑1‑Base: открытая модель с 2,66 трлн параметров</b> – <a href=\"https://river.ai/river-1-base\">источник</a>. Предоставлена полностью открытая весовая модель, пригодная для исследований и внедрения в продакшн‑системы.  \n\n<b>Relay приостановил сервисы из‑за подозрительной уязвимости стоимостью $11 млн</b> – <a href=\"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit\">источник</a>. Протокол Relay остановил работу после обнаружения эксплойта, потенциально затронувшего крупные суммы средств.  \n\n<b>Атакующий Bittensor: кошельки связаны с 19 инцидентами</b> – <a href=\"https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents\">источник</a>. Анализ показал, что один злоумышленник использовал уязвимости Bittensor в 19 случаях, перемещая средства через связанные кошельки.",
+  "html": "<b>Show HN: OoOpsie – симулятор конвейера с out‑of‑order исполнением</b> – <a href=\"https://ooopsie.dev/\">источник</a>. Интерактивный веб‑инструмент, позволяющий моделировать и визуализировать работу out‑of‑order процессоров, полезен для отладки микросхем и обучения архитектуре CPU.  \n\n<b>TRELLIS.3 – открытая платформа для построения распределённых систем</b> – <a href=\"https://microsoft.github.io/TRELLIS.3/\">источник</a>. Проект от Microsoft демонстрирует модульный подход к оркестрации микросервисов с поддержкой динамического масштабирования и автоматического восстановления.  \n\n<b>Detecting speech without AI in just 18 KiB of C</b> – <a href=\"https://arxiv.org/abs/2612.49265\">источник</a>. В статье описан ультра‑лёгкий алгоритм распознавания речи, реализованный в 18 KB чистого C‑кода, что делает его пригодным для встраиваемых устройств и edge‑приложений без необходимости в нейросетях.  \n\n<b>Bitcoin mining difficulty posts first annual decline as AI reshapes the industry</b> – <a href=\"https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry\">источник</a>. Благодаря AI‑оптимизированным ASIC‑конфигурациям сложность майнинга впервые за год упала, что меняет экономику добычи и открывает новые возможности для небольших майнеров.  \n\n<b>Relay halts services as 2027 kicks off with suspected $11 M exploit</b> – <a href=\"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit\">источник</a>. Протокол Relay приостановил работу после обнаружения эксплойта, оцениваемого в 11 млн USD; статья раскрывает детали уязвимости и рекомендации по защите инфраструктуры DeFi.",
   "items": [
     {
-      "id": "e27b5bcad20f494b",
+      "id": "3dd9cc9590681b79",
       "source": "Habr Лучшее за сутки",
-      "title": "Тайна самого дешёвого кнопочника с Ozon: трехъядерный процессор за 500 рублей",
-      "link": "https://habr.com/ru/articles/1127260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127260",
-      "desc": "<img src=\"https://habrastorage.org/extt/51/cf/3d/51cf3d77bd683c42dbcbd50c9b02e7eb.jpg\" /><p>Недавно я решил купить самый дешёвый трехядерный телефон на Ozon всего за 500 рублей. С виду это обычный тапок, но за примитивным корпусом скрывалось настоящее чудо инженерной мысли. </p> <a href=\"https://habr.com/ru/articles/1127260/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1127260#habracut"
+      "title": "Вероятно, я доживу до 50-х, и это меня пугает больше, чем апокалипсис…",
+      "link": "https://habr.com/ru/articles/1126346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126346",
+      "desc": "<img src=\"https://habrastorage.org/extt/d5/26/8e/d5268ee3ade2c509a182d063fdfea225.png\" /><p>…потому что он уже наступил.</p><p>Миновала четверть XXI века. Мне 33 года.</p><p>Кем я вижу себя через десять лет? Думаю, сегодня за такой вопрос можно бить в морду. Правда, этот вопрос все чаще я задаю себе сам.</p><p>Думая о 2050-х годах, среди прочего на ум приходят летающие машины, а куда мы, собственн"
+    },
+    {
+      "id": "10a7d71696e5a528",
+      "source": "Habr Лучшее за сутки",
+      "title": "Русские — инженеры",
+      "link": "https://habr.com/ru/articles/1127240/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127240",
+      "desc": "<img src=\"https://habrastorage.org/extt/4e/99/37/4e99371576a1fbc95595778d8396d1b2.png\" /><p>В 1938 году Советский Союз отправил в заключение Сергея Королёва. Человека, которому предстояло стать одним из главных архитекторов космической эры человечества. Государство, мечтавшее о технологическом могуществе, уничтожало и калечило собственных инженеров. </p><p>В 1945 году Советский Союз представлял со"
     },
     {
       "id": "2ed2e8d49cc30909",
@@ -18,11 +25,32 @@
       "desc": "<img src=\"https://habrastorage.org/extt/da/0f/94/da0f9453746382bccf743706029af3d6.jpg\" /><p>Привет, Хабр! Давно с вами не виделись, и к концу года хотелось написать какой-то пост то ли с итогами, то ли с предсказаниями, то ли вообще про всё и сразу. Каждая новость про ИИ порождало кучу обсуждений и горячих споров. Я читал множество комментариев, и часто подмечал столкновение точек зрения ИИ-скепти"
     },
     {
-      "id": "b114e60f478d747c",
-      "source": "Habr Лучшее за сутки",
-      "title": "Пиратство оказалось удобнее легального потребления. Опять",
-      "link": "https://habr.com/ru/articles/1125548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125548",
-      "desc": "<img src=\"https://habrastorage.org/extt/74/78/09/747809f6f9a3de86b5c2c01c8f37976e.jpeg\" /><p>В далеком-далеком детстве я пиратила игры, потому что у меня не было денег. Потом г-н Маяковский рассказал мне, что такое хорошо, а что такое плохо, и я скачала себе Steam. Начала покупать игры, с возрастом потихоньку переходила на опенсорс, потому что денег на Windows, в отличие от какой-нибудь Sims 4, мн"
+      "id": "40df58faa15bc3a7",
+      "source": "Hacker News Official",
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51148915\">Comments</a>"
+    },
+    {
+      "id": "7128eb069081aad5",
+      "source": "Hacker News Official",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51146566\">Comments</a>"
+    },
+    {
+      "id": "aaa7647d93b37620",
+      "source": "Hacker News Official",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51151577\">Comments</a>"
+    },
+    {
+      "id": "526f43594b8435b9",
+      "source": "Hacker News Official",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51147917\">Comments</a>"
     },
     {
       "id": "228c3fd03993758a",
@@ -32,81 +60,53 @@
       "desc": "<a href=\"https://news.ycombinator.com/item?id=51146184\">Comments</a>"
     },
     {
-      "id": "845a16820c0914c7",
+      "id": "894a2cb32b506b6d",
       "source": "Hacker News Official",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51143884\">Comments</a>"
+      "title": "Italian Radio 1983: A technical discussion",
+      "link": "https://nihilarity.com/reconstructing-rock-time/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51147904\">Comments</a>"
     },
     {
-      "id": "f278cc717215dd2f",
+      "id": "0e36a018a7a9aeca",
       "source": "Hacker News Official",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "link": "https://thelastshelf.org/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51137492\">Comments</a>"
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51147014\">Comments</a>"
     },
     {
-      "id": "4d7a162c8dec8876",
+      "id": "a96bccb46a8cb911",
       "source": "Hacker News Official",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "link": "https://news.ycombinator.com/item?id=51145835",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51145835\">Comments</a>"
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51150413\">Comments</a>"
     },
     {
-      "id": "eda988d4c5bbd759",
+      "id": "591bfd620038d08a",
       "source": "Hacker News Official",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51143406\">Comments</a>"
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "link": "https://www.heliosinc.ai/engineer",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51152127\">Comments</a>"
     },
     {
-      "id": "f6274a23970aacb4",
+      "id": "0869366599d4b2be",
       "source": "Hacker News Official",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51144190\">Comments</a>"
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51152038\">Comments</a>"
     },
     {
-      "id": "2736e4b1813edf60",
+      "id": "0db0a9359ef4831b",
       "source": "Hacker News Official",
-      "title": "How not to release historic source code (2024)",
-      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51146010\">Comments</a>"
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51153027\">Comments</a>"
     },
     {
-      "id": "37ed4be5160f9311",
+      "id": "4db3c5b9931897c7",
       "source": "Hacker News Official",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51136885\">Comments</a>"
-    },
-    {
-      "id": "352237b72561a0d1",
-      "source": "Hacker News Official",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "link": "https://news.ycombinator.com/item?id=51139671",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51139671\">Comments</a>"
-    },
-    {
-      "id": "27309b4e658de7b6",
-      "source": "Hacker News Official",
-      "title": "Lisp Interpreter in SQL (2025)",
-      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51114742\">Comments</a>"
-    },
-    {
-      "id": "d6cf8dad4c1aa00e",
-      "source": "Hacker News Official",
-      "title": "My ears are getting worse and disk space is getting more expensive",
-      "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51146258\">Comments</a>"
-    },
-    {
-      "id": "5b127232d9d9f501",
-      "source": "Hacker News Official",
-      "title": "Public Domain Day 2027 in Literature",
-      "link": "https://standardebooks.org/blog/public-domain-day-2027",
-      "desc": "<a href=\"https://news.ycombinator.com/item?id=51147592\">Comments</a>"
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "desc": "<a href=\"https://news.ycombinator.com/item?id=51147905\">Comments</a>"
     }
   ]
 }
